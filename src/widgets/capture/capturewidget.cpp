@@ -15,6 +15,7 @@
 #include "core/flameshot.h"
 #include "core/qguiappcurrentscreen.h"
 #include "tools/copy/copytool.h"
+#include "tools/image/imagetool.h"
 #include "utils/abstractlogger.h"
 #include "utils/screengrabber.h"
 #include "utils/screenshotsaver.h"
@@ -36,6 +37,7 @@
 #include <QPaintEvent>
 #include <QPainter>
 #include <QScreen>
+#include <QClipboard>
 #include <QShortcut>
 #include <QWindow>
 
@@ -1634,6 +1636,37 @@ void CaptureWidget::selectAll()
     updateSelectionState();
 }
 
+void CaptureWidget::pasteImage()
+{
+    const QImage clip = QGuiApplication::clipboard()->image();
+    if (clip.isNull() || !m_selection->isVisible()) {
+        return;
+    }
+    // Commit whatever is being drawn first so undo order stays sane.
+    if (m_activeTool && m_toolWidget) {
+        pushToolToStack();
+    }
+    QPixmap pix = QPixmap::fromImage(clip);
+    const qreal dpr = m_context.screenshot.devicePixelRatio();
+    // 1 clipboard pixel = 1 screenshot pixel, in logical widget coordinates
+    QSizeF logical = QSizeF(pix.size()) / dpr;
+    const QRect sel = m_selection->geometry();
+    if (logical.width() > sel.width() || logical.height() > sel.height()) {
+        logical.scale(sel.size(), Qt::KeepAspectRatio);
+    }
+    const QSize size = logical.toSize().expandedTo(QSize(1, 1));
+    // Top-left of the selection, so it is always inside the capture.
+    auto* tool = new ImageTool(this);
+    tool->setImage(pix, sel.topLeft(), size);
+
+    m_captureToolObjectsBackup = m_captureToolObjects;
+    m_captureToolObjects.append(tool);
+    pushObjectsStateToUndoStack();
+    drawToolsData();
+    updateLayersPanel();
+    update();
+}
+
 void CaptureWidget::removeToolObject(int index)
 {
     --index;
@@ -1736,6 +1769,10 @@ void CaptureWidget::initShortcuts()
     newShortcut(QKeySequence(ConfigHandler().shortcut("TYPE_SELECT_ALL")),
                 this,
                 SLOT(selectAll()));
+
+    newShortcut(QKeySequence(ConfigHandler().shortcut("TYPE_PASTE_IMAGE")),
+                this,
+                SLOT(pasteImage()));
 
     newShortcut(Qt::Key_Escape, this, SLOT(deleteToolWidgetOrClose()));
 }
