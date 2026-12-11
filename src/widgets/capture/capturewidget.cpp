@@ -325,7 +325,12 @@ CaptureWidget::~CaptureWidget()
         QRect geometry(m_context.selection);
         geometry.setTopLeft(geometry.topLeft() + m_context.widgetOffset);
         Flameshot::instance()->exportCapture(
-          pixmap(), geometry, m_context.request);
+          pixmap(),
+          geometry,
+          m_context.request,
+          m_context.selection.isNull()
+            ? m_context.origScreenshot
+            : m_context.origScreenshot.copy(m_context.selection));
     } else {
         emit Flameshot::instance()->captureFailed();
     }
