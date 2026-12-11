@@ -13,6 +13,7 @@ class QDBusMessage;
 class QDBusConnection;
 class TrayIcon;
 class CaptureWidget;
+class QTimer;
 
 #if !defined(DISABLE_UPDATE_CHECKER)
 class QNetworkAccessManager;
@@ -61,6 +62,8 @@ signals:
 private:
     FlameshotDaemon();
     void quitIfIdle();
+    void startClipboardOwnershipWatch();
+    void checkClipboardOwnership();
     void attachPin(const QPixmap& pixmap, QRect geometry);
     void attachScreenshotToClipboard(const QPixmap& pixmap);
 
@@ -81,6 +84,7 @@ private:
     bool m_persist;
     bool m_hostingClipboard;
     bool m_clipboardSignalBlocked;
+    QTimer* m_clipboardWatchTimer;
     QList<QWidget*> m_widgets;
     TrayIcon* m_trayIcon;
 
