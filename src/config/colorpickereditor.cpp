@@ -7,7 +7,9 @@
 
 #include <QApplication>
 #include <QColor>
+#include <QFrame>
 #include <QGridLayout>
+#include <QPalette>
 #include <QHBoxLayout>
 #include <QLabel>
 #include <QLineEdit>
@@ -30,7 +32,7 @@ ColorPickerEditor::ColorPickerEditor(QWidget* parent)
 
     m_colorWheel = new color_widgets::ColorWheel(this);
     m_colorWheel->setColor(m_color);
-    const int size = GlobalValues::buttonBaseSize() * 3.5;
+    const int size = GlobalValues::buttonBaseSize() * 5;
     m_colorWheel->setMinimumSize(size, size);
     m_gLayout->addWidget(m_colorWheel, 1, 0);
 
@@ -102,6 +104,30 @@ ColorPickerEditor::ColorPickerEditor(QWidget* parent)
                 m_colorInput->setText(m_color.name(QColor::HexRgb));
             });
     m_vLocalLayout2->addWidget(m_colorInput);
+
+    // Large live preview of the colour typed / picked above
+    m_colorPreview = new QFrame(this);
+    m_colorPreview->setFrameShape(QFrame::Box);
+    m_colorPreview->setMinimumSize(GlobalValues::buttonBaseSize() * 2,
+                                   GlobalValues::buttonBaseSize() * 2);
+    m_colorPreview->setAutoFillBackground(true);
+    auto updatePreview = [this](const QColor& c) {
+        QPalette pal = m_colorPreview->palette();
+        pal.setColor(QPalette::Window, c);
+        m_colorPreview->setPalette(pal);
+    };
+    updatePreview(m_color);
+    connect(m_colorInput,
+            &QLineEdit::textChanged,
+            this,
+            [this, updatePreview](const QString& text) {
+                QColor c(text);
+                if (c.isValid()) {
+                    updatePreview(c);
+                    m_colorWheel->setColor(c);
+                }
+            });
+    m_vLocalLayout2->addWidget(m_colorPreview);
 
     m_addPresetButton = new QPushButton(tr("Add"), this);
     m_addPresetButton->setToolTip(tr("Press button to add preset"));
