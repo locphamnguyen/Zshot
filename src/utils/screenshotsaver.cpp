@@ -95,9 +95,50 @@ void ensureEncodedImageUtiConverter()
 } // namespace
 #endif
 
+QString originalCopyPath(const QString& savedPath)
+{
+    QFileInfo info(savedPath);
+    QString base = info.dir().absolutePath() + "/" + info.completeBaseName() +
+                   "_original";
+    QString suffix = info.suffix();
+    QString path = suffix.isEmpty() ? base : base + "." + suffix;
+    for (int n = 2; QFileInfo::exists(path); ++n) {
+        path = base + "_" + QString::number(n) +
+               (suffix.isEmpty() ? "" : "." + suffix);
+    }
+    return path;
+}
+
+namespace {
+// Writes the unannotated capture beside an already saved screenshot, only
+// when the "saveOriginalCopy" option is on and the capture differs.
+void saveOriginalBeside(const QPixmap& original,
+                        const QPixmap& edited,
+                        const QString& savedPath)
+{
+    if (original.isNull() || !ConfigHandler().saveOriginalCopy() ||
+        original.toImage() == edited.toImage()) {
+        return;
+    }
+    QString origPath = originalCopyPath(savedPath);
+    QString ext = QFileInfo(origPath).suffix().toLower();
+    bool ok = (ext == "jpg" || ext == "jpeg")
+                ? original.save(origPath, nullptr, ConfigHandler().jpegQuality())
+                : original.save(origPath);
+    if (ok) {
+        AbstractLogger::info().attachNotificationPath(origPath)
+          << QObject::tr("Original capture saved as ") + origPath;
+    } else {
+        AbstractLogger::error()
+          << QObject::tr("Error trying to save as ") + origPath;
+    }
+}
+} // namespace
+
 bool saveToFilesystem(const QPixmap& capture,
                       const QString& path,
-                      const QString& messagePrefix)
+                      const QString& messagePrefix,
+                      const QPixmap& original)
 {
     QString completePath = FileNameHandler().properScreenshotPath(
       path, ConfigHandler().saveAsFileExtension());
@@ -123,6 +164,7 @@ bool saveToFilesystem(const QPixmap& capture,
             saveMessage += QObject::tr("Capture saved as ") + completePath;
             AbstractLogger::info().attachNotificationPath(notificationPath)
               << saveMessage;
+            saveOriginalBeside(original, capture, completePath);
         } else {
             saveMessage +=
               QObject::tr("Error trying to save as ") + completePath;
@@ -357,7 +399,7 @@ bool saveToClipboardGnomeWorkaround(const QPixmap& pixmap, QWidget* keepAlive)
     return true;
 }
 
-bool saveToFilesystemGUI(const QPixmap& capture)
+bool saveToFilesystemGUI(const QPixmap& capture, const QPixmap& original)
 {
     bool okay = false;
     ConfigHandler config;
@@ -406,6 +448,7 @@ bool saveToFilesystemGUI(const QPixmap& capture)
 
             QString msg = QObject::tr("Capture saved as ") + savePath;
             AbstractLogger().attachNotificationPath(savePath) << msg;
+            saveOriginalBeside(original, capture, savePath);
 
             if (config.copyPathAfterSave()) {
 #ifdef Q_OS_WIN
