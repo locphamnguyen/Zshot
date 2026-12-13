@@ -18,10 +18,12 @@ x64, `runFullTrust`, version `a.b.c.0`. The Store signs the package, so the
 
 ## Identity
 
-`store-identity.json` is the only file to edit: copy `Name`, `Publisher`
-(`CN=...`) and `PublisherDisplayName` from Partner Center > Product
-management > Product identity once the name is reserved. `DisplayName` is
-"Zshot Screen Capture".
+`store-identity.json` holds the identity reserved in Partner Center
+(Product management > Product identity): `Zprofile.ZshotScreenCapture`,
+publisher `CN=8E590A36-76A2-4A60-B044-DCBB2576729F` ("Zprofile"), Store ID
+9P943VXML901, Package Family Name `Zprofile.ZshotScreenCapture_v5h70wkd8ymxr`.
+`DisplayName` is "Zshot Screen Capture". It is the only file to edit if
+Partner Center ever shows other values.
 
 ## Build (MSYS2 UCRT64 + PowerShell)
 

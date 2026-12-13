@@ -1,7 +1,7 @@
 {
-  "_comment": "Identity of the Microsoft Store package. Copy Name, Publisher and PublisherDisplayName from Partner Center > Product identity once the name is reserved. Until then these are PLACEHOLDERS: a package built with them is for local testing only.",
-  "Name": "PLACEHOLDER.ZshotScreenCapture",
-  "Publisher": "CN=00000000-0000-0000-0000-000000000000",
-  "PublisherDisplayName": "PLACEHOLDER Publisher",
+  "_comment": "Identity of the Microsoft Store package, from Partner Center > Product identity (Store ID 9P943VXML901, Package Family Name Zprofile.ZshotScreenCapture_v5h70wkd8ymxr).",
+  "Name": "Zprofile.ZshotScreenCapture",
+  "Publisher": "CN=8E590A36-76A2-4A60-B044-DCBB2576729F",
+  "PublisherDisplayName": "Zprofile",
   "DisplayName": "Zshot Screen Capture"
 }
