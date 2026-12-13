@@ -230,10 +230,10 @@ void ShortcutsWidget::loadShortcuts()
     // possibly it will be solved in the QHotKey library later. So it is
     // disabled for now.
 #endif
-    m_shortcuts << (QStringList()
-                    << "" << QObject::tr("Show color picker") << "Right Click");
+    m_shortcuts << (QStringList() << "" << QObject::tr("Show color picker")
+                                  << QObject::tr("Right Click"));
     m_shortcuts << (QStringList() << "" << QObject::tr("Change the tool's size")
-                                  << "Mouse Wheel");
+                                  << QObject::tr("Mouse Wheel"));
 }
 
 void ShortcutsWidget::appendShortcut(const QString& shortcutName,

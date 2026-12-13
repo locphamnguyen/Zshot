@@ -17,6 +17,10 @@ find src \( -name '*.h' -o -name '*.cpp' \) -print0 |
   xargs -0 clang-format --style=file --dry-run --Werror
 echo "::endgroup::"
 
+echo "::group::Vietnamese translation complete"
+bash ci/check_translations.sh vi
+echo "::endgroup::"
+
 echo "::group::build"
 cmake -S "$SRC" -B "$B" -G Ninja -DCMAKE_BUILD_TYPE=Release \
   -DCMAKE_INSTALL_PREFIX=/usr -DUSE_LAUNCHER_ABSOLUTE_PATH=OFF \
