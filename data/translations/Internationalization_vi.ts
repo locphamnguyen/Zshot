@@ -916,6 +916,11 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
 <context>
     <name>GeneralConf</name>
     <message>
+        <location filename="../../src/config/generalconf.cpp" line="450"/>
+        <source>Turn this on in Windows Settings &gt; Apps &gt; Startup</source>
+        <translation>Bật mục này trong Cài đặt Windows &gt; Ứng dụng &gt; Khởi động</translation>
+    </message>
+    <message>
         <location filename="../../src/config/generalconf.cpp" line="195"/>
         <location filename="../../src/config/generalconf.cpp" line="379"/>
         <source>Import</source>
@@ -1623,6 +1628,16 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
 </context>
 <context>
     <name>InfoWindow</name>
+    <message>
+        <location filename="../../src/widgets/infowindow.cpp" line="27"/>
+        <source>Based on Flameshot (Flameshot Contributors)</source>
+        <translation>Dựa trên Flameshot (các tác giả Flameshot)</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/infowindow.cpp" line="28"/>
+        <source>Source code:</source>
+        <translation>Mã nguồn:</translation>
+    </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="14"/>
         <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="116"/>

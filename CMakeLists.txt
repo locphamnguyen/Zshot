@@ -93,6 +93,13 @@ option(USE_WAYLAND_CLIPBOARD "USE KF Gui Wayland Clipboard" OFF)
 # Zshot: the update checker reads Flameshot releases, so it is off by default
 option(DISABLE_UPDATE_CHECKER "Disable check for updates" ON)
 option(ENABLE_IMGUR "Enable Imgur Uploader" OFF)
+# Zshot: build for the Microsoft Store package (packaging/msix): the Store
+# handles updates and startup, so the app does not
+option(ZSHOT_STORE_BUILD "Build for the Microsoft Store (MSIX) package" OFF)
+
+if(ZSHOT_STORE_BUILD)
+  add_compile_definitions(ZSHOT_STORE_BUILD)
+endif()
 
 if(ENABLE_IMGUR)
   add_compile_definitions(ENABLE_IMGUR)
