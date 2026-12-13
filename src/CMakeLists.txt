@@ -90,7 +90,11 @@ if (WIN32)
         PRIVATE
         windows-cli.cpp)
     set_target_properties(flameshot-cli PROPERTIES OUTPUT_NAME "flameshot-cli")
-    target_link_options(flameshot-cli PRIVATE /SUBSYSTEM:CONSOLE)
+    if (MSVC)
+        target_link_options(flameshot-cli PRIVATE /SUBSYSTEM:CONSOLE)
+    else ()
+        target_link_options(flameshot-cli PRIVATE -mconsole -municode)
+    endif ()
     set_property(TARGET flameshot PROPERTY WIN32_EXECUTABLE true)
     # Getting error D8016 - /utf-8 automatically set by current cmake/msvc ?
     #if (MSVC)
@@ -329,9 +333,9 @@ include(GNUInstallDirs)
 set(INSTALL_CONFIGDIR ${CMAKE_INSTALL_LIBDIR}/cmake/Flameshot)
 
 if(USE_LAUNCHER_ABSOLUTE_PATH)
-    set(LAUNCHER_EXECUTABLE "${CMAKE_INSTALL_FULL_BINDIR}/flameshot")
+    set(LAUNCHER_EXECUTABLE "${CMAKE_INSTALL_FULL_BINDIR}/zshot")
 else()
-    set(LAUNCHER_EXECUTABLE "flameshot")
+    set(LAUNCHER_EXECUTABLE "zshot")
 endif()
 
 # Install binary
@@ -452,6 +456,40 @@ if (WIN32)
     else ()
         message(WARNING "Unable to find executable windeployqt.")
     endif ()
+endif ()
+
+# MinGW (MSYS2) build: windeployqt copies Qt and the compiler runtime, not the
+# other DLLs of the toolchain that Qt loads (ICU, harfbuzz, zstd...). Copy
+# every DLL that the installed exe and plugins load from the compiler's bin
+# folder, so the .msi and .zip made by CPack run on a clean Windows.
+if (MINGW)
+    get_filename_component(ZSHOT_MINGW_BIN "${CMAKE_CXX_COMPILER}" DIRECTORY)
+    find_program(ZSHOT_OBJDUMP objdump HINTS "${ZSHOT_MINGW_BIN}")
+    install(CODE "
+        set(CMAKE_GET_RUNTIME_DEPENDENCIES_PLATFORM windows+pe)
+        set(CMAKE_GET_RUNTIME_DEPENDENCIES_TOOL objdump)
+        set(CMAKE_GET_RUNTIME_DEPENDENCIES_COMMAND \"${ZSHOT_OBJDUMP}\")
+        set(_bin \"\${CMAKE_INSTALL_PREFIX}/bin\")
+        file(GLOB_RECURSE _dlls \"\${_bin}/*.dll\")
+        file(GET_RUNTIME_DEPENDENCIES
+            EXECUTABLES \"\${_bin}/zshot.exe\"
+            LIBRARIES \${_dlls}
+            DIRECTORIES \"${ZSHOT_MINGW_BIN}\"
+            PRE_EXCLUDE_REGEXES \"^[Aa][Pp][Ii]-[Mm][Ss]-\" \"^[Ee][Xx][Tt]-[Mm][Ss]-\"
+            RESOLVED_DEPENDENCIES_VAR _deps
+            UNRESOLVED_DEPENDENCIES_VAR _system
+            # a DLL both in bin (windeployqt) and in the toolchain: already shipped
+            CONFLICTING_DEPENDENCIES_PREFIX _conflict)
+        string(TOLOWER \"${ZSHOT_MINGW_BIN}\" _tc)
+        foreach(_d IN LISTS _deps)
+            file(TO_CMAKE_PATH \"\${_d}\" _p)
+            string(TOLOWER \"\${_p}\" _l)
+            get_filename_component(_n \"\${_p}\" NAME)
+            if(_l MATCHES \"^\${_tc}/\" AND NOT EXISTS \"\${_bin}/\${_n}\")
+                file(INSTALL \"\${_p}\" DESTINATION \"\${_bin}\")
+            endif()
+        endforeach()
+    ")
 endif ()
 
 # macdeployqt

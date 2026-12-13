@@ -1,126 +1,68 @@
 name: Packaging(MacOS)
 
+# Self-hosted runner `zshot-mac` (anh Lộc's MacBook Pro, ~/actions-runner-zshot,
+# next to the zprofile-mac runner; tools in ~/actions-runner-zshot-tools: Qt
+# from aqtinstall, cmake/ninja in a venv). GitHub-hosted macOS runners and
+# actions/upload-artifact are not used (billing). DMGs stay in
+# ~/zshot-ci-out/<sha> on the Mac and are attached to the release for v* tags.
+# Pull requests build the Mac only with the label `ci-mac` (two builds plus
+# notarization on a laptop); main, tags and manual runs always do.
+
 on:
   push:
-    branches:
-      - main
-    tags:
-      - "v*"
-    paths-ignore:
-      - "*.md"
-      - "LICENSE"
-      - "docs/**"
-
+    branches: [main]
+    tags: ["v*"]
+    paths-ignore: ["*.md", "LICENSE", "docs/**"]
   pull_request:
-    paths-ignore:
-      - "*.md"
-      - "LICENSE"
-      - "docs/**"
-      - "data/translations/*.ts"
-
+    types: [opened, synchronize, reopened, labeled]
+    paths-ignore: ["*.md", "LICENSE", "docs/**"]
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: macos-${{ github.ref }}
+  cancel-in-progress: true
+
 env:
   PRODUCT: zshot
-  MACOSX_DEPLOYMENT_TARGET: "14.0"
 
 jobs:
   dmg-pack:
-    name: Build dmg on ${{ matrix.dist.os }} ${{ matrix.dist.arch }}
-
+    name: Build dmg ${{ matrix.arch }}
+    if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'ci-mac')
+    runs-on: [self-hosted, zshot-mac]
+    timeout-minutes: 90
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
-        dist:
-          - os: macos-26
-            arch: arm64
-          - os: macos-26-intel
-            arch: intel
-
-    runs-on: ${{ matrix.dist.os }}
+        include:
+          - arch: arm64
+            cmake_arch: arm64
+          - arch: intel
+            cmake_arch: x86_64
 
     env:
-      APP_NAME: zshot
-      DIR_BUILD: build
+      ZSHOT_MAC_TOOLS: /Users/martin/actions-runner-zshot-tools
+      DIR_BUILD: /Users/martin/actions-runner-zshot-tools/build/${{ matrix.arch }}
       # Developer ID signing + notarization only when the secrets exist
       # (pull requests from forks get none and fall back to ad hoc signing).
       CAN_SIGN: ${{ secrets.MACOS_CERT_P12_BASE64 != '' && secrets.NOTARY_KEY_P8_BASE64 != '' }}
 
     steps:
-      - name: Checkout Source code
-        if: github.event_name == 'push'
-        uses: actions/checkout@v6
-
-      - name: Checkout Source code
-        if: github.event_name == 'pull_request'
-        uses: actions/checkout@v6
+      - uses: actions/checkout@v6
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
-      - name: Checkout Source code
-        if: github.event_name == 'workflow_dispatch'
-        uses: actions/checkout@v6
-        with:
-          ref: ${{ github.sha }}
-
-      - name: Set env & Print flameshot version
-        shell: bash
+      - name: Version
         run: |
-          last_committed_tag=$(git tag -l --sort=-v:refname | head -1)
-          git_revno=$(git rev-list $(git describe --tags --abbrev=0)..HEAD --count)
-          git_hash=$(git rev-parse --short HEAD)
-          ver_info=${last_committed_tag}+git${git_revno}.${git_hash}
+          echo "VERSION=$(sed -n 's/^set(FLAMESHOT_VERSION \([0-9.]*\))/\1/p' CMakeLists.txt)" >> "$GITHUB_ENV"
+          echo "OUT=$HOME/zshot-ci-out/${GITHUB_SHA::12}" >> "$GITHUB_ENV"
 
-          echo "=======FLAMESHOT VERSION========"
-          echo ${last_committed_tag:1}
-          echo "Details: ${ver_info}"
-          echo "================================"
-
-          echo "VERSION=$(grep 'set.*(.*FLAMESHOT_VERSION' CMakeLists.txt | sed 's/[^0-9.]*//' | sed 's/)//g')" >> $GITHUB_ENV
-          echo "VER_INFO=${ver_info}" >> $GITHUB_ENV
-          echo "GIT_HASH=${git_hash}" >> $GITHUB_ENV
-
-      - name: Install Qt
-        run: brew install qt@6
-
-      - name: Print build environment
-        run: |
-          echo "Deployment target: ${MACOSX_DEPLOYMENT_TARGET}"
-          xcodebuild -version
-          xcrun --sdk macosx --show-sdk-path
-          clang --version
-          cmake --version
-          brew info qt@6
-          brew --prefix qt@6
-
-      - name: Configure
-        run: |
-          rm -rf "${DIR_BUILD}"/src/*.dmg
-          rm -rf "${DIR_BUILD}/src/zshot.app"
-
-          cmake \
-            -GNinja \
-            -S . \
-            -B "${DIR_BUILD}" \
-            -DQt6_DIR="$(brew --prefix qt@6)/lib/cmake/Qt6" \
-            -DCMAKE_OSX_DEPLOYMENT_TARGET=14.0 \
-            -DCMAKE_OSX_SYSROOT="$(xcrun --sdk macosx --show-sdk-path)"
-
-      - name: Show CMake deployment target
-        run: |
-          grep CMAKE_OSX_DEPLOYMENT_TARGET "${DIR_BUILD}/CMakeCache.txt" || true
-
-      - name: Compile
-        run: |
-          cmake --build "${DIR_BUILD}"
-
-      - name: Inspect resulting executable
-        run: |
-          otool -l "${DIR_BUILD}/src/zshot.app/Contents/MacOS/zshot" | \
-            sed -n '/LC_BUILD_VERSION/,/cmd/p'
+      - name: Build app (${{ matrix.cmake_arch }})
+        run: bash ci/macos/build.sh "${{ matrix.cmake_arch }}" "${DIR_BUILD}"
 
       - name: Import Developer ID certificate
         if: env.CAN_SIGN == 'true'
@@ -168,7 +110,7 @@ jobs:
           # Call the packaging script directly rather than `ninja create_dmg`
           # so the build cannot re-run and overwrite the Developer ID
           # signature applied above. Empty identity => ad hoc signed DMG.
-          bash packaging/macos/create_dmg.sh             "${DIR_BUILD}/src/zshot.app"             "${DIR_BUILD}/src/Zshot-${VERSION}-${{ matrix.dist.arch }}.dmg"             "${SIGN_IDENTITY}"             "${SIGN_IDENTITY}"
+          bash packaging/macos/create_dmg.sh             "${DIR_BUILD}/src/zshot.app"             "${DIR_BUILD}/src/Zshot-${VERSION}-${{ matrix.arch }}.dmg"             "${SIGN_IDENTITY}"             "${SIGN_IDENTITY}"
 
       - name: Notarize and staple dmg
         if: env.CAN_SIGN == 'true'
@@ -179,7 +121,7 @@ jobs:
         run: |
           KEY_FILE="${RUNNER_TEMP}/zshot-notary-key.p8"
           printf '%s' "${NOTARY_KEY_P8_BASE64}" | base64 --decode > "${KEY_FILE}"
-          bash packaging/macos/notarize_dmg.sh             "${DIR_BUILD}/src/Zshot-${VERSION}-${{ matrix.dist.arch }}.dmg"             "${KEY_FILE}" "${NOTARY_KEY_ID}" "${NOTARY_ISSUER_ID}"
+          bash packaging/macos/notarize_dmg.sh             "${DIR_BUILD}/src/Zshot-${VERSION}-${{ matrix.arch }}.dmg"             "${KEY_FILE}" "${NOTARY_KEY_ID}" "${NOTARY_ISSUER_ID}"
 
       - name: Remove signing keychain and keys
         if: always()
@@ -189,16 +131,16 @@ jobs:
             security delete-keychain "${SIGN_KEYCHAIN}" || true
           fi
 
-      - name: Artifact Upload
-        uses: actions/upload-artifact@v7
-        with:
-          name: ${{ env.PRODUCT }}-${{ env.VER_INFO }}-artifact-macos-${{ matrix.dist.arch }}
-          path: ${{ github.workspace }}/build/src/Zshot-${{ env.VERSION }}-${{ matrix.dist.arch }}.dmg
-          overwrite: true
+      - name: Keep the dmg on the runner
+        run: |
+          mkdir -p "$OUT"
+          cp "${DIR_BUILD}/src/Zshot-${VERSION}-${{ matrix.arch }}.dmg" "$OUT/"
+          ls -1dt "$HOME"/zshot-ci-out/*/ | tail -n +4 | while read -r d; do rm -rf "$d"; done
+          echo "DMG: $OUT/Zshot-${VERSION}-${{ matrix.arch }}.dmg"
 
       - name: Attach to the GitHub release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            ${{ github.workspace }}/build/src/Zshot-${{ env.VERSION }}-${{ matrix.dist.arch }}.dmg
+            ${{ env.OUT }}/Zshot-${{ env.VERSION }}-${{ matrix.arch }}.dmg

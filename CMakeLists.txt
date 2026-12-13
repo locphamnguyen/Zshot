@@ -79,9 +79,6 @@ endif()
 set(USE_PORTABLE_CONFIG
   ${DEFAULT_USE_PORTABLE_CONFIG}
   CACHE BOOL "Store config in application folder")
-if(USE_PORTABLE_CONFIG)
-add_compile_definitions(USE_PORTABLE_CONFIG)
-endif()
 
 option(FLAMESHOT_DEBUG_CAPTURE "Enable mode to make debugging easier" OFF)
 option(USE_MONOCHROME_ICON "Build using monochrome icon as default" OFF)
@@ -96,10 +93,6 @@ option(ENABLE_IMGUR "Enable Imgur Uploader" OFF)
 # Zshot: build for the Microsoft Store package (packaging/msix): the Store
 # handles updates and startup, so the app does not
 option(ZSHOT_STORE_BUILD "Build for the Microsoft Store (MSIX) package" OFF)
-
-if(ZSHOT_STORE_BUILD)
-  add_compile_definitions(ZSHOT_STORE_BUILD)
-endif()
 
 if(ENABLE_IMGUR)
   add_compile_definitions(ENABLE_IMGUR)
@@ -165,6 +158,21 @@ if(WIN32 OR APPLE)
 endif()
 
 add_subdirectory(src)
+
+# USE_PORTABLE_CONFIG and ZSHOT_STORE_BUILD only reach the files that read
+# them, so one build folder can switch between the installer, portable and
+# Store variants by recompiling a few files (CI builds all three in a row).
+if(USE_PORTABLE_CONFIG)
+  set_property(SOURCE ${CMAKE_SOURCE_DIR}/src/utils/confighandler.cpp
+               DIRECTORY ${CMAKE_SOURCE_DIR}/src
+               APPEND PROPERTY COMPILE_DEFINITIONS USE_PORTABLE_CONFIG)
+endif()
+if(ZSHOT_STORE_BUILD)
+  set_property(SOURCE ${CMAKE_SOURCE_DIR}/src/core/phonehome.cpp
+                      ${CMAKE_SOURCE_DIR}/src/config/generalconf.cpp
+               DIRECTORY ${CMAKE_SOURCE_DIR}/src
+               APPEND PROPERTY COMPILE_DEFINITIONS ZSHOT_STORE_BUILD)
+endif()
 
 # CPack
 set(CPACK_PACKAGE_VENDOR "Zshot")
