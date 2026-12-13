@@ -89,7 +89,8 @@ if (WIN32)
         flameshot-cli
         PRIVATE
         windows-cli.cpp)
-    set_target_properties(flameshot-cli PROPERTIES OUTPUT_NAME "flameshot-cli")
+    # console wrapper next to zshot.exe: relays its output to the terminal
+    set_target_properties(flameshot-cli PROPERTIES OUTPUT_NAME "zshot-cli")
     if (MSVC)
         target_link_options(flameshot-cli PRIVATE /SUBSYSTEM:CONSOLE)
     else ()

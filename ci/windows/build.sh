@@ -47,6 +47,11 @@ build -DUSE_PORTABLE_CONFIG=ON
 (cd "$B" && cpack -G ZIP -B "$B/pkg")
 mv "$B"/pkg/zshot-*-win64.zip "$OUT/zshot-$VERSION-win64.zip"
 
+# CLI checks on the portable build (its config stays next to the exe, in $B)
+echo "::group::tests/cli_capture.sh"
+bash tests/cli_capture.sh "$B/src/zshot.exe" "$B/cli-test" "$B/src/zshot-cli.exe"
+echo "::endgroup::"
+
 # 3. Microsoft Store (.msix, unsigned: the Store signs it)
 build -DUSE_PORTABLE_CONFIG=OFF -DZSHOT_STORE_BUILD=ON
 bash packaging/msix/stage_mingw.sh "$B" "$B/msix-stage"

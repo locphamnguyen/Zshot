@@ -77,6 +77,11 @@ constexpr const char* visibleInDockProperty = "_visibleInDock";
 #if defined(Q_OS_MACOS)
 #include <QScreen>
 #endif
+#if defined(Q_OS_WIN)
+#include <cstdio>
+#include <fcntl.h>
+#include <io.h>
+#endif
 
 Flameshot::Flameshot()
   : m_haveExternalWidget(false)
@@ -496,6 +501,12 @@ void Flameshot::exportCapture(const QPixmap& rawCapture,
         QByteArray byteArray;
         QBuffer buffer(&byteArray);
         capture.save(&buffer, "PNG");
+#if defined(Q_OS_WIN)
+        // the CRT opens stdout in text mode and turns every \n byte of the
+        // PNG into \r\n (issue #14)
+        fflush(stdout);
+        _setmode(_fileno(stdout), _O_BINARY);
+#endif
         if (QFile file; file.open(stdout, QIODevice::WriteOnly)) {
             file.write(byteArray);
             file.close();

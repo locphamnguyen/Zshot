@@ -299,11 +299,11 @@ Check out the About window to see all available shortcuts in the graphical captu
 
 ### Usage on Windows
 
-On Windows, `flameshot.exe` will behave as expected for all supported command-line arguments, 
-but it will not output any text to the console. This is problematic if, for example, you are 
-running `flameshot.exe -h`.
+On Windows, `zshot.exe` will behave as expected for all supported command-line arguments,
+but it will not output any text to the console. This is problematic if, for example, you are
+running `zshot.exe -h`.
 
-If you require console output, run `flameshot-cli.exe` instead. `flameshot-cli.exe` is a minimal wrapper around `flameshot.exe` that ensures all stdout is captured and output to the console.
+If you require console output, run `zshot-cli.exe` instead. `zshot-cli.exe` is a minimal wrapper around `zshot.exe` that ensures all stdout is captured and output to the console (byte for byte, so `zshot-cli full --raw > shot.png` gives a valid PNG).
 
 ### Usage on Hyprland / Sway / wlroots
 
