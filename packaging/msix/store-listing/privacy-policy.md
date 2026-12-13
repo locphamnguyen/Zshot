@@ -1,6 +1,6 @@
 # Zshot Screen Capture — Chính sách quyền riêng tư / Privacy policy
 
-Cập nhật / Last updated: 2026-12-13 · BẢN NHÁP, CHƯA ĐĂNG / DRAFT, NOT PUBLISHED
+Cập nhật / Last updated: 2026-12-13
 
 ## Tiếng Việt
 
