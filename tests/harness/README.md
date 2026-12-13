@@ -8,15 +8,19 @@ one, and no running Zshot is touched.
 | Harness | Checks |
 |---|---|
 | `help-region.cpp` | help box with a preset selection (`--region`): hidden, so it covers none of the buttons; shown without a selection and again once the selection is cleared (issue #16) |
+| `config-vi.cpp` | settings window in Vietnamese: visits every page and tab and lists the texts still shown in English (issue #15) |
 
 Windows (MSYS2 UCRT64 shell), after building the app with
 `-DUSE_PORTABLE_CONFIG=ON` in `<build>`:
 
 ```sh
-bash tests/harness/build-harness.sh <build>
+bash tests/harness/make-harness.sh <build> help-region
+bash tests/harness/make-harness.sh <build> config-vi
 cd tests/harness
 QT_QPA_PLATFORM=offscreen:configfile=offscreen-dpr1.json bin/help-region.exe out-dpr1
 QT_QPA_PLATFORM=offscreen:configfile=offscreen-dpr2.json bin/help-region.exe out-dpr2
+QT_QPA_PLATFORM=offscreen:configfile=offscreen-dpr1.json bin/config-vi.exe \
+  <build>/src/Internationalization_vi.qm ../../data/translations/Internationalization_vi.ts
 ```
 
 The `configfile` path must be relative (a `C:` breaks Qt's option parsing).
