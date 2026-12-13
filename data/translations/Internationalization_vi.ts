@@ -495,72 +495,72 @@
         <translation type="vanished">Không thể chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="474"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
         <source>Mouse</source>
         <translation>Chuột</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="474"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
         <source>Select screenshot area</source>
         <translation>Chọn khu vực chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="488"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
         <source>Mouse Wheel</source>
         <translation>Con lăn chuột</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="488"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
         <source>Change tool size</source>
         <translation>Thay đổi kích cỡ công cụ</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="489"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
         <source>Right Click</source>
         <translation>Nhấp chuột phải</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="489"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
         <source>Show color picker</source>
         <translation>Hiện trình chọn màu</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="491"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="496"/>
         <source>Open side panel</source>
         <translation>Mở bảng điều khiển bên</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="492"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="492"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
         <source>Exit</source>
         <translation>Thoát</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="533"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="538"/>
         <source>Quit Capture</source>
         <translation>Thoát trình chụp</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="534"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="539"/>
         <source>Are you sure you want to quit capture?</source>
         <translation>Bạn có chắc chắn muốn hủy chụp không?</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="539"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="544"/>
         <source>Do not show this again</source>
         <translation>Không bao giờ hiển thị nữa</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="782"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="787"/>
         <source>Zshot has lost focus. Keyboard shortcuts won&apos;t work until you click somewhere.</source>
         <translation>Zshot đã mất tiêu điểm. Các phím tắt sẽ không hoạt động cho đến khi bạn nhấp vào đâu đó.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="788"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="793"/>
         <source>Configuration error resolved. Launch `zshot gui` again to apply it.</source>
         <translation>Đã giải quyết lỗi cấu hình. Khởi chạy lại `zshot gui` để áp dụng.</translation>
     </message>
@@ -577,7 +577,7 @@ Use the Mouse Wheel to change the thickness of your tool.
 Press Space to open the side panel.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1227"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1232"/>
         <source>Tool Settings</source>
         <translation>Cài đặt công cụ</translation>
     </message>
@@ -1070,17 +1070,17 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
 <context>
     <name>Flameshot</name>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="166"/>
+        <location filename="../../src/core/flameshot.cpp" line="171"/>
         <source>Error</source>
         <translation>Lỗi</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="166"/>
+        <location filename="../../src/core/flameshot.cpp" line="171"/>
         <source>Unable to close active modal widgets</source>
         <translation>Không thể đóng các tiện ích dạng hộp thoại đang hoạt động</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="553"/>
+        <location filename="../../src/core/flameshot.cpp" line="564"/>
         <source>URL copied to clipboard.</source>
         <translation>Đã sao chép URL vào bộ nhớ tạm.</translation>
     </message>
@@ -2615,12 +2615,12 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation>Chào bạn, tôi ở đây nè! Nhấp vào biểu tượng trong khay để chụp ảnh màn hình hoặc nhấp bằng nút phải để xem thêm tùy chọn.</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="215"/>
+        <location filename="../../src/core/flameshot.cpp" line="220"/>
         <source>Requested screen exceeds screen count</source>
         <translation>Yêu cầu màn hình vượt quá số lượng hiện có</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="530"/>
+        <location filename="../../src/core/flameshot.cpp" line="541"/>
         <source>Full screen screenshot pinned to screen</source>
         <translation>Ảnh chụp toàn màn hình đã ghim vào màn hình</translation>
     </message>
@@ -2688,14 +2688,24 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation>Chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="233"/>
         <source>Show color picker</source>
         <translation>Hiện trình chọn màu</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
+        <source>Right Click</source>
+        <translation>Nhấp chuột phải</translation>
     </message>
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="235"/>
         <source>Change the tool&apos;s size</source>
         <translation>Thay đổi kích cỡ công cụ</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="236"/>
+        <source>Mouse Wheel</source>
+        <translation>Con lăn chuột</translation>
     </message>
     <message>
         <source>Change the tool&apos;s thickness</source>
@@ -2787,23 +2797,23 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation>Kích thước ảnh chụp qua FreeDesktop portal: %1x%2, DPR: %3</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="251"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="255"/>
         <source>Capture Active Monitor is not supported on Wayland due to Wayland security model.</source>
         <translation>Chụp màn hình đang dùng không hỗ trợ trên Wayland do mô hình bảo mật của Wayland.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="269"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="273"/>
         <source>Screenshot already in progress, please wait for the current screenshot to complete</source>
         <translation>Đang chụp màn hình, vui lòng chờ lần chụp hiện tại xong</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="296"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="300"/>
         <source>Screenshot cancelled</source>
         <translation>Đã huỷ chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="312"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="318"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="316"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="322"/>
         <source>Unable to get current screen</source>
         <translation>Không xác định được màn hình hiện tại</translation>
     </message>
@@ -2833,63 +2843,63 @@ Nếu dùng X11, hãy bật cách chụp X11 cũ trong Cài đặt › Chung</tr
         <translation>Không có portal chụp màn hình, dùng cách chụp X11 trực tiếp</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="447"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="451"/>
         <source>=== All Screen Information ===</source>
         <translation>=== Thông tin tất cả màn hình ===</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="450"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="733"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="454"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="737"/>
         <source>Screen %1: %2</source>
         <translation>Màn hình %1: %2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="451"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="455"/>
         <source>  Logical geometry: %1x%2+%3+%4</source>
         <translation>  Kích thước logic: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="456"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="460"/>
         <source>  DPR: %1</source>
         <translation>  DPR: %1</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="670"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="674"/>
         <source>Total logical dimensions: %1x%2 (min: %3,%4)</source>
         <translation>Tổng kích thước logic: %1x%2 (nhỏ nhất: %3,%4)</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="675"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="679"/>
         <source>Screenshot dimensions: %1x%2</source>
         <translation>Kích thước ảnh chụp: %1x%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="691"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="695"/>
         <source>Screenshot scale factors: X=%1 Y=%2</source>
         <translation>Hệ số tỉ lệ ảnh chụp: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="724"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="728"/>
         <source>Calculated crop position for mixed DPI: X=%1 Y=%2</source>
         <translation>Vị trí cắt tính cho DPI hỗn hợp: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="734"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="738"/>
         <source>  Logical geometry: %1x%2+%3+%4 DPR: %5</source>
         <translation>  Kích thước logic: %1x%2+%3+%4 DPR: %5</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="740"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="744"/>
         <source>  Crop rect in screenshot: %1x%2+%3+%4</source>
         <translation>  Vùng cắt trong ảnh chụp: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="753"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="757"/>
         <source>Crop rect is empty, returning full screenshot</source>
         <translation>Vùng cắt rỗng, trả về toàn bộ ảnh chụp</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="769"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="773"/>
         <source>Scaling screenshot to: %1 %2</source>
         <translation>Đổi tỉ lệ ảnh chụp thành: %1 %2</translation>
     </message>
