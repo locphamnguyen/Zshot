@@ -16,8 +16,8 @@ set -euo pipefail
 export PATH=/ucrt64/bin:/usr/bin:$PATH
 
 SRC=$(pwd)
-B=$1
-OUT=$2
+B=$(cygpath -u "$1")
+OUT=$(cygpath -u "$2")
 VERSION=$(sed -n 's/^set(FLAMESHOT_VERSION \([0-9.]*\))/\1/p' CMakeLists.txt)
 mkdir -p "$B" "$OUT"
 rm -rf "$B/pkg" "$B/msix-stage"

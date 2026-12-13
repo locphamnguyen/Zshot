@@ -45,11 +45,13 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $sha = "$env:GITHUB_SHA".Substring(0, 12)
           $out = Join-Path $env:ZSHOT_OUT $sha
-          "OUT=$out" | Out-File -Append -Encoding utf8 $env:GITHUB_ENV
+          # no BOM: Windows PowerShell's Out-File -Encoding utf8 writes one
+          [IO.File]::AppendAllText($env:GITHUB_ENV, "OUT=$out`n")
           $env:MSYSTEM = 'UCRT64'; $env:CHERE_INVOKING = '1'
           $build = ($env:ZSHOT_BUILD_ROOT -replace '\\', '/') + '/win'
           $outU = $out -replace '\\', '/'
-          & "$env:ZSHOT_MSYS2\usr\bin\bash.exe" -lc "ci/windows/build.sh `"`$(cygpath -u '$build')`" `"`$(cygpath -u '$outU')`""
+          # plain arguments: Windows PowerShell drops quotes nested in a native argument
+          & "$env:ZSHOT_MSYS2\usr\bin\bash.exe" -l ci/windows/build.sh $build $outU
           if ($LASTEXITCODE) { throw "ci/windows/build.sh failed ($LASTEXITCODE)" }
 
       - name: Attach to the GitHub release
