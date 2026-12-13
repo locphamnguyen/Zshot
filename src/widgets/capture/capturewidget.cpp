@@ -293,7 +293,12 @@ CaptureWidget::CaptureWidget(const CaptureRequest& req,
 
     if (m_config.showHelp()) {
         initHelpMessage();
-        OverlayMessage::push(m_helpMessage);
+        // with a selection already made (--region, --last-region) the help
+        // box would cover the buttons next to it (issue #16); it comes back
+        // when the selection is cleared (visibilityChanged below)
+        if (!m_selection->isVisibleTo(this)) {
+            OverlayMessage::push(m_helpMessage);
+        }
     }
 
     initQuitPrompt();
