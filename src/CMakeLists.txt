@@ -454,6 +454,38 @@ if (WIN32)
     endif ()
 endif ()
 
+# MinGW (MSYS2) build: windeployqt copies Qt and the compiler runtime, not the
+# other DLLs of the toolchain that Qt loads (ICU, harfbuzz, zstd...). Copy
+# every DLL that the installed exe and plugins load from the compiler's bin
+# folder, so the .msi and .zip made by CPack run on a clean Windows.
+if (MINGW)
+    get_filename_component(ZSHOT_MINGW_BIN "${CMAKE_CXX_COMPILER}" DIRECTORY)
+    find_program(ZSHOT_OBJDUMP objdump HINTS "${ZSHOT_MINGW_BIN}")
+    install(CODE "
+        set(CMAKE_GET_RUNTIME_DEPENDENCIES_PLATFORM windows+pe)
+        set(CMAKE_GET_RUNTIME_DEPENDENCIES_TOOL objdump)
+        set(CMAKE_GET_RUNTIME_DEPENDENCIES_COMMAND \"${ZSHOT_OBJDUMP}\")
+        set(_bin \"\${CMAKE_INSTALL_PREFIX}/bin\")
+        file(GLOB_RECURSE _dlls \"\${_bin}/*.dll\")
+        file(GET_RUNTIME_DEPENDENCIES
+            EXECUTABLES \"\${_bin}/zshot.exe\"
+            LIBRARIES \${_dlls}
+            DIRECTORIES \"${ZSHOT_MINGW_BIN}\"
+            PRE_EXCLUDE_REGEXES \"^[Aa][Pp][Ii]-[Mm][Ss]-\" \"^[Ee][Xx][Tt]-[Mm][Ss]-\"
+            RESOLVED_DEPENDENCIES_VAR _deps
+            UNRESOLVED_DEPENDENCIES_VAR _system)
+        string(TOLOWER \"${ZSHOT_MINGW_BIN}\" _tc)
+        foreach(_d IN LISTS _deps)
+            file(TO_CMAKE_PATH \"\${_d}\" _p)
+            string(TOLOWER \"\${_p}\" _l)
+            get_filename_component(_n \"\${_p}\" NAME)
+            if(_l MATCHES \"^\${_tc}/\" AND NOT EXISTS \"\${_bin}/\${_n}\")
+                file(INSTALL \"\${_p}\" DESTINATION \"\${_bin}\")
+            endif()
+        endforeach()
+    ")
+endif ()
+
 # macdeployqt
 if (APPLE)
 # Code signing settings - optional, set to empty string to skip signing
