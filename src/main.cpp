@@ -657,8 +657,7 @@ int main(int argc, char* argv[])
             AbstractLogger err = AbstractLogger::error(AbstractLogger::Stderr);
             bool ok = ConfigHandler().checkForErrors(&err);
             if (ok) {
-                AbstractLogger::info()
-                  << QStringLiteral("No errors detected.\n");
+                AbstractLogger::info() << QObject::tr("No errors detected.\n");
                 goto finish;
             } else {
                 return 1;
@@ -687,8 +686,8 @@ int main(int argc, char* argv[])
                 config.setFilenamePattern(newFilename);
                 FileNameHandler fh;
                 QTextStream(stdout)
-                  << QStringLiteral("The new pattern is '%1'\n"
-                                    "Parsed pattern example: %2\n")
+                  << QObject::tr("The new pattern is '%1'\n"
+                                 "Parsed pattern example: %2\n")
                        .arg(newFilename, fh.parsedPattern());
             }
             if (tray) {

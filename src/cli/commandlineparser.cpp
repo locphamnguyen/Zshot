@@ -19,9 +19,10 @@ AbstractLogger err = AbstractLogger::error(AbstractLogger::Stderr);
 
 auto versionOption =
   CommandOption({ "v", "version" },
-                QStringLiteral("Displays version information"));
+                QT_TRANSLATE_NOOP("QObject", "Displays version information"));
 auto helpOption =
-  CommandOption({ "h", "help" }, QStringLiteral("Displays this help"));
+  CommandOption({ "h", "help" },
+                QT_TRANSLATE_NOOP("QObject", "Displays this help"));
 
 QString optionsToString(const QList<CommandOption>& options,
                         const QList<CommandArgument>& subcommands)
@@ -57,8 +58,10 @@ QString optionsToString(const QList<CommandOption>& options,
         for (int i = 0; i < options.length(); ++i) {
             result += QStringLiteral("  %1  %2\n")
                         .arg(dashedOptionList.at(i).leftJustified(size, ' '),
-                             options.at(i).description().replace(
-                               QLatin1String("\n"), linePadding));
+                             // versionOption and helpOption are built before
+                             // the translator is installed: translate here
+                             QObject::tr(options.at(i).description().toUtf8())
+                               .replace(QLatin1String("\n"), linePadding));
         }
         if (!subcommands.isEmpty()) {
             result += QLatin1String("\n");
@@ -100,7 +103,7 @@ bool CommandLineParser::processArgs(const QStringList& args,
         --actualIt;
     } else {
         ok = false;
-        err << QStringLiteral("'%1' is not a valid argument.").arg(argument);
+        err << QObject::tr("'%1' is not a valid argument.").arg(argument);
     }
     return ok;
 }
@@ -122,7 +125,7 @@ bool CommandLineParser::processOptions(const QStringList& args,
     bool isDoubleDashed = arg.startsWith(QLatin1String("--"));
     ok = isDoubleDashed ? arg.length() > 3 : arg.length() == 2;
     if (!ok) {
-        err << QStringLiteral("the option %1 has a wrong format.").arg(arg);
+        err << QObject::tr("the option %1 has a wrong format.").arg(arg);
         return ok;
     }
     arg = isDoubleDashed ? arg.remove(0, 2) : arg.remove(0, 1);
@@ -140,8 +143,8 @@ bool CommandLineParser::processOptions(const QStringList& args,
         if (argName.isEmpty()) {
             argName = qApp->applicationName();
         }
-        err << QStringLiteral("the option '%1' is not a valid option "
-                              "for the argument '%2'.")
+        err << QObject::tr("the option '%1' is not a valid option "
+                           "for the argument '%2'.")
                  .arg(arg, argName);
         ok = false;
         return ok;
@@ -150,8 +153,8 @@ bool CommandLineParser::processOptions(const QStringList& args,
     CommandOption option = *optionIt;
     bool requiresValue = !(option.valueName().isEmpty());
     if (!requiresValue && equalsPos != -1) {
-        err << QStringLiteral("the option '%1' contains a '=' and it doesn't "
-                              "require a value.")
+        err << QObject::tr("the option '%1' contains a '=' and it doesn't "
+                           "require a value.")
                  .arg(arg);
         ok = false;
         return ok;
@@ -160,8 +163,8 @@ bool CommandLineParser::processOptions(const QStringList& args,
         if (actualIt + 1 != args.cend()) {
             ++actualIt;
         } else {
-            err << QStringLiteral("Expected value after the option '%1'.")
-                     .arg(arg);
+            err
+              << QObject::tr("Expected value after the option '%1'.").arg(arg);
             ok = false;
             return ok;
         }

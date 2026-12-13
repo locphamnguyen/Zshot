@@ -495,72 +495,72 @@
         <translation type="vanished">Không thể chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="474"/>
         <source>Mouse</source>
         <translation>Chuột</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="474"/>
         <source>Select screenshot area</source>
         <translation>Chọn khu vực chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="488"/>
         <source>Mouse Wheel</source>
         <translation>Con lăn chuột</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="488"/>
         <source>Change tool size</source>
         <translation>Thay đổi kích cỡ công cụ</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="489"/>
         <source>Right Click</source>
         <translation>Nhấp chuột phải</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="489"/>
         <source>Show color picker</source>
         <translation>Hiện trình chọn màu</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="496"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="491"/>
         <source>Open side panel</source>
         <translation>Mở bảng điều khiển bên</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="492"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="492"/>
         <source>Exit</source>
         <translation>Thoát</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="538"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="533"/>
         <source>Quit Capture</source>
         <translation>Thoát trình chụp</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="539"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="534"/>
         <source>Are you sure you want to quit capture?</source>
         <translation>Bạn có chắc chắn muốn hủy chụp không?</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="544"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="539"/>
         <source>Do not show this again</source>
         <translation>Không bao giờ hiển thị nữa</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="787"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="782"/>
         <source>Zshot has lost focus. Keyboard shortcuts won&apos;t work until you click somewhere.</source>
         <translation>Zshot đã mất tiêu điểm. Các phím tắt sẽ không hoạt động cho đến khi bạn nhấp vào đâu đó.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="793"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="788"/>
         <source>Configuration error resolved. Launch `zshot gui` again to apply it.</source>
         <translation>Đã giải quyết lỗi cấu hình. Khởi chạy lại `zshot gui` để áp dụng.</translation>
     </message>
@@ -577,7 +577,7 @@ Use the Mouse Wheel to change the thickness of your tool.
 Press Space to open the side panel.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1232"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1227"/>
         <source>Tool Settings</source>
         <translation>Cài đặt công cụ</translation>
     </message>
@@ -1070,17 +1070,17 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
 <context>
     <name>Flameshot</name>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="171"/>
+        <location filename="../../src/core/flameshot.cpp" line="166"/>
         <source>Error</source>
         <translation>Lỗi</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="171"/>
+        <location filename="../../src/core/flameshot.cpp" line="166"/>
         <source>Unable to close active modal widgets</source>
         <translation>Không thể đóng các tiện ích dạng hộp thoại đang hoạt động</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="564"/>
+        <location filename="../../src/core/flameshot.cpp" line="553"/>
         <source>URL copied to clipboard.</source>
         <translation>Đã sao chép URL vào bộ nhớ tạm.</translation>
     </message>
@@ -2458,6 +2458,22 @@ Xem zshot --help.
 </translation>
     </message>
     <message>
+        <location filename="../../src/main.cpp" line="660"/>
+        <source>No errors detected.
+</source>
+        <translation>Không phát hiện lỗi.
+</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="689"/>
+        <source>The new pattern is &apos;%1&apos;
+Parsed pattern example: %2
+</source>
+        <translation>Mẫu mới là &apos;%1&apos;
+Ví dụ sau khi xử lý mẫu: %2
+</translation>
+    </message>
+    <message>
         <source>Define the screen to capture</source>
         <translation type="vanished">Define the screen to capture</translation>
     </message>
@@ -2521,7 +2537,7 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">URL copied to clipboard.</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="54"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="55"/>
         <source>Options</source>
         <translation>Tùy chọn</translation>
     </message>
@@ -2534,27 +2550,62 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">arguments</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="68"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="22"/>
+        <source>Displays version information</source>
+        <translation>Hiện thông tin phiên bản</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="25"/>
+        <source>Displays this help</source>
+        <translation>Hiện phần trợ giúp này</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="71"/>
         <source>Subcommands</source>
         <translation>Các lệnh phụ</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="328"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="106"/>
+        <source>&apos;%1&apos; is not a valid argument.</source>
+        <translation>&apos;%1&apos; không phải là tham số hợp lệ.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="128"/>
+        <source>the option %1 has a wrong format.</source>
+        <translation>tuỳ chọn %1 sai định dạng.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="146"/>
+        <source>the option &apos;%1&apos; is not a valid option for the argument &apos;%2&apos;.</source>
+        <translation>&apos;%1&apos; không phải là tuỳ chọn hợp lệ của tham số &apos;%2&apos;.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="156"/>
+        <source>the option &apos;%1&apos; contains a &apos;=&apos; and it doesn&apos;t require a value.</source>
+        <translation>tuỳ chọn &apos;%1&apos; có dấu &apos;=&apos; nhưng không cần giá trị.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="167"/>
+        <source>Expected value after the option &apos;%1&apos;.</source>
+        <translation>Cần một giá trị sau tuỳ chọn &apos;%1&apos;.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="331"/>
         <source>subcommands</source>
         <translation>các lệnh phụ</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="329"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="332"/>
         <source>Usage</source>
         <translation>Sử dụng</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="329"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="332"/>
         <source>options</source>
         <translation>tùy chọn</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="334"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="337"/>
         <source>Per default runs Zshot in the background and adds a tray icon for configuration.</source>
         <translation>Mặc định, Zshot sẽ chạy ngầm và hiển thị biểu tượng ở khay hệ thống để cấu hình.</translation>
     </message>
@@ -2564,12 +2615,12 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation>Chào bạn, tôi ở đây nè! Nhấp vào biểu tượng trong khay để chụp ảnh màn hình hoặc nhấp bằng nút phải để xem thêm tùy chọn.</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="220"/>
+        <location filename="../../src/core/flameshot.cpp" line="215"/>
         <source>Requested screen exceeds screen count</source>
         <translation>Yêu cầu màn hình vượt quá số lượng hiện có</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="541"/>
+        <location filename="../../src/core/flameshot.cpp" line="530"/>
         <source>Full screen screenshot pinned to screen</source>
         <translation>Ảnh chụp toàn màn hình đã ghim vào màn hình</translation>
     </message>
@@ -2736,23 +2787,23 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation>Kích thước ảnh chụp qua FreeDesktop portal: %1x%2, DPR: %3</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="255"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="251"/>
         <source>Capture Active Monitor is not supported on Wayland due to Wayland security model.</source>
         <translation>Chụp màn hình đang dùng không hỗ trợ trên Wayland do mô hình bảo mật của Wayland.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="273"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="269"/>
         <source>Screenshot already in progress, please wait for the current screenshot to complete</source>
         <translation>Đang chụp màn hình, vui lòng chờ lần chụp hiện tại xong</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="300"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="296"/>
         <source>Screenshot cancelled</source>
         <translation>Đã huỷ chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="316"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="322"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="312"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="318"/>
         <source>Unable to get current screen</source>
         <translation>Không xác định được màn hình hiện tại</translation>
     </message>
@@ -2782,63 +2833,63 @@ Nếu dùng X11, hãy bật cách chụp X11 cũ trong Cài đặt › Chung</tr
         <translation>Không có portal chụp màn hình, dùng cách chụp X11 trực tiếp</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="451"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="447"/>
         <source>=== All Screen Information ===</source>
         <translation>=== Thông tin tất cả màn hình ===</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="454"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="737"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="450"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="733"/>
         <source>Screen %1: %2</source>
         <translation>Màn hình %1: %2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="455"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="451"/>
         <source>  Logical geometry: %1x%2+%3+%4</source>
         <translation>  Kích thước logic: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="460"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="456"/>
         <source>  DPR: %1</source>
         <translation>  DPR: %1</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="674"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="670"/>
         <source>Total logical dimensions: %1x%2 (min: %3,%4)</source>
         <translation>Tổng kích thước logic: %1x%2 (nhỏ nhất: %3,%4)</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="679"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="675"/>
         <source>Screenshot dimensions: %1x%2</source>
         <translation>Kích thước ảnh chụp: %1x%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="695"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="691"/>
         <source>Screenshot scale factors: X=%1 Y=%2</source>
         <translation>Hệ số tỉ lệ ảnh chụp: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="728"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="724"/>
         <source>Calculated crop position for mixed DPI: X=%1 Y=%2</source>
         <translation>Vị trí cắt tính cho DPI hỗn hợp: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="738"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="734"/>
         <source>  Logical geometry: %1x%2+%3+%4 DPR: %5</source>
         <translation>  Kích thước logic: %1x%2+%3+%4 DPR: %5</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="744"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="740"/>
         <source>  Crop rect in screenshot: %1x%2+%3+%4</source>
         <translation>  Vùng cắt trong ảnh chụp: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="757"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="753"/>
         <source>Crop rect is empty, returning full screenshot</source>
         <translation>Vùng cắt rỗng, trả về toàn bộ ảnh chụp</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="773"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="769"/>
         <source>Scaling screenshot to: %1 %2</source>
         <translation>Đổi tỉ lệ ảnh chụp thành: %1 %2</translation>
     </message>
@@ -3192,87 +3243,87 @@ Nếu dùng X11, hãy bật cách chụp X11 cũ trong Cài đặt › Chung</tr
         <translation>Tên tháng - đầy đủ (january)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="52"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="53"/>
         <source>Month (01-12)</source>
         <translation>Tháng (01-12)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="53"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="54"/>
         <source>Week Day (1-7)</source>
         <translation>Ngày trong tuần (1-7)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="54"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="55"/>
         <source>Week (01-53)</source>
         <translation>Tuần (01-53)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="57"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="58"/>
         <source>Day Name (mon)</source>
         <translation>Thứ - ngắn gọn (mon)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="58"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="59"/>
         <source>Day Name (monday)</source>
         <translation>Thứ - đầy đủ (monday)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="60"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="61"/>
         <source>Day (01-31)</source>
         <translation>Ngày (01-31)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="61"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="62"/>
         <source>Day of Month (1-31)</source>
         <translation>Day trong tháng (1-31)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="62"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="63"/>
         <source>Day (001-366)</source>
         <translation>Ngày trong năm (001-366)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="68"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="69"/>
         <source>Hour (00-23)</source>
         <translation>Giờ - định dạng 24h (00-23)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="69"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="70"/>
         <source>Hour (01-12)</source>
         <translation>Giờ - định dạng 12h (01-12)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="70"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="71"/>
         <source>Minute (00-59)</source>
         <translation>Phút (00-59)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="71"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="72"/>
         <source>Second (00-59)</source>
         <translation>Giây (00-59)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="74"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="75"/>
         <source>Full Date (%m/%d/%y)</source>
         <translation>Tháng/ngày/năm (%m/%d/%y)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="76"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="78"/>
         <source>Full Date (%Y-%m-%d)</source>
         <translation>Năm-tháng-ngày (%Y-%m-%d)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="77"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="80"/>
         <source>Full Date (%d-%m-%Y)</source>
         <translation>Ngày đầy đủ (%d-%m-%Y)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="65"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="66"/>
         <source>Time (%H-%M-%S)</source>
         <translation>Giờ-phút-giây (%H-%M-%S)</translation>
     </message>
     <message>
-        <location filename="../../src/config/strftimechooserwidget.cpp" line="66"/>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="67"/>
         <source>Time (%H-%M)</source>
         <translation>Giờ-phút (%H-%M)</translation>
     </message>
