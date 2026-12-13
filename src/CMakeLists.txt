@@ -477,7 +477,9 @@ if (MINGW)
             DIRECTORIES \"${ZSHOT_MINGW_BIN}\"
             PRE_EXCLUDE_REGEXES \"^[Aa][Pp][Ii]-[Mm][Ss]-\" \"^[Ee][Xx][Tt]-[Mm][Ss]-\"
             RESOLVED_DEPENDENCIES_VAR _deps
-            UNRESOLVED_DEPENDENCIES_VAR _system)
+            UNRESOLVED_DEPENDENCIES_VAR _system
+            # a DLL both in bin (windeployqt) and in the toolchain: already shipped
+            CONFLICTING_DEPENDENCIES_PREFIX _conflict)
         string(TOLOWER \"${ZSHOT_MINGW_BIN}\" _tc)
         foreach(_d IN LISTS _deps)
             file(TO_CMAKE_PATH \"\${_d}\" _p)
