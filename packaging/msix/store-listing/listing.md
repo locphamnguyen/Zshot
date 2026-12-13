@@ -1,86 +1,164 @@
-# Zshot Screen Capture — Microsoft Store listing (draft)
+# Zshot Screen Capture — hồ sơ Microsoft Store / Microsoft Store listing
 
-Tên hiển thị / Display name: **Zshot Screen Capture** (tên «Zshot» đã có người giữ)
-Danh mục / Category: Productivity › (hoặc Utilities & tools)
-Giá / Price: Free · Độ tuổi / Age rating: 3+ (IARC questionnaire: no user
-interaction, no shared location, no purchases)
-Chính sách quyền riêng tư / Privacy policy URL (đề xuất, chưa đăng):
-`https://github.com/locphamnguyen/Zshot/blob/main/packaging/msix/store-listing/privacy-policy.md`
-(hoặc chép sang `https://zopen.vn/zshot/privacy`)
-Website: https://github.com/locphamnguyen/Zshot
-Hỗ trợ / Support contact: locnt@locnguyendata.com
+Bản cho phiên bản 1.1.3.0. Marketing nộp trên Partner Center; tệp này chỉ là
+nội dung để chép vào. / Content for the 1.1.3.0 submission; Marketing submits it
+in Partner Center.
 
-## Capabilities (khai báo trong gói)
+## Định danh / Product identity
 
-| Capability | Lý do / Why |
+| Trường / Field | Giá trị / Value |
 |---|---|
-| `runFullTrust` (restricted) | Ứng dụng Win32 (Qt) đóng gói MSIX: cần chụp toàn màn hình, phím tắt toàn cục, biểu tượng khay. / Win32 (Qt) desktop app packaged as MSIX: full-screen capture, global hotkey, tray icon. |
+| Store ID | `9P943VXML901` |
+| Package/Identity/Name | `Zprofile.ZshotScreenCapture` |
+| Package/Identity/Publisher | `CN=8E590A36-76A2-4A60-B044-DCBB2576729F` |
+| Package/Properties/PublisherDisplayName | `Zprofile` |
+| Package Family Name | `Zprofile.ZshotScreenCapture_v5h70wkd8ymxr` |
+| Tên hiển thị / Display name | **Zshot Screen Capture** |
 
-Không khai báo internetClient, webcam, micro, vị trí, danh bạ… (ứng dụng full
-trust đã có mạng cho lệnh ping phiên bản). Extensions: `windows.startupTask`
-(tắt mặc định, người dùng bật trong Cài đặt › Ứng dụng › Khởi động),
+Các giá trị này nằm trong `packaging/msix/store-identity.json`; gói
+`Zshot_1.1.3.0_x64.msixupload` (đính trong GitHub Release v1.1.3) đã dựng với
+chúng. Gói Store không tự ký: Microsoft ký khi phát hành.
+
+## Thông tin chung / Properties
+
+| | Tiếng Việt | English |
+|---|---|---|
+| Danh mục / Category | Năng suất (Productivity) | Productivity |
+| Danh mục phụ (nếu được chọn) / Secondary | Ảnh & video (Photo & video) | Photo & video |
+| Giá / Price | Miễn phí | Free |
+| Độ tuổi / Age rating | 3+ (mọi lứa tuổi) | 3+ (IARC: everyone) |
+| Chính sách quyền riêng tư / Privacy policy | https://github.com/locphamnguyen/Zshot/blob/main/packaging/msix/store-listing/privacy-policy.md | (same) |
+| Website | https://github.com/locphamnguyen/Zshot | (same) |
+| Hỗ trợ / Support | https://github.com/locphamnguyen/Zshot/issues | (same) |
+
+Bảng hỏi IARC (độ tuổi) — trả lời «Không» cho tất cả: không bạo lực, không nội
+dung người lớn, không cho người dùng trò chuyện hay chia sẻ nội dung với nhau,
+không chia sẻ vị trí, không mua trong ứng dụng, không quảng cáo. Ứng dụng là
+công cụ (Utility/Productivity), không phải trò chơi.
+/ IARC questionnaire: answer "No" to everything — no violence, no mature
+content, no user-to-user interaction or content sharing, no location sharing,
+no in-app purchases, no ads. The app is a utility, not a game.
+
+Thiết bị / Device families: Windows 10/11 desktop, x64.
+Hệ thống tối thiểu / Minimum OS: Windows 10 1809 (build 17763).
+
+## Khả năng của gói / Package capabilities
+
+Gói chỉ khai báo **một** capability: `runFullTrust` (restricted). Không khai
+báo webcam, micro, vị trí, danh bạ hay quyền nào khác.
+Extensions: `windows.startupTask` (tắt mặc định, người dùng tự bật),
 `windows.appExecutionAlias` (`zshot.exe` trong dòng lệnh).
 
-Giải thích cho runFullTrust khi nộp (Partner Center hỏi):
-> Zshot is a Win32 desktop application (Qt) converted with the MSIX packaging
-> tool chain. It needs full trust to capture the whole screen across monitors,
-> register a global keyboard shortcut (Print Screen) and show a notification
-> area icon.
+### Ghi chú cho người duyệt / Notes for certification
+
+Dán vào ô «Notes for certification» và ô giải trình restricted capability:
+
+> Zshot Screen Capture is a Win32 desktop application (Qt 6, C++) packaged with
+> MSIX, so it declares runFullTrust. A screen capture tool cannot work inside
+> the app container because it must:
+>
+> 1. Capture the whole desktop across all monitors (not only its own window) —
+>    the user selects any area of any screen.
+> 2. Register a system-wide keyboard shortcut (Print Screen by default) so a
+>    capture can start while another application has focus.
+> 3. Keep an icon in the notification area (system tray) and run in the
+>    background, so the shortcut is always available.
+> 4. Show a full-screen, top-most overlay on every monitor to select the area
+>    and annotate it.
+>
+> Screenshots stay on the user's PC: they are copied to the clipboard or saved
+> to a folder the user chooses. Nothing is uploaded. The only network call is
+> an anonymous version check (random install id + version number) described in
+> the privacy policy.
+>
+> How to test: start Zshot from the Start menu (a tray icon appears), press
+> Print Screen or click the tray icon, drag to select an area, draw with the
+> toolbar, then press Ctrl+C to copy or Ctrl+S to save. Settings: right-click
+> the tray icon > Configuration. No account or sign-in is needed.
+
+Bản tiếng Việt (để anh Lộc/Marketing đọc, không cần dán):
+Zshot là ứng dụng Win32 (Qt) đóng gói MSIX nên cần runFullTrust. Ứng dụng chụp
+màn hình phải: (1) chụp toàn bộ màn hình trên mọi màn hình, không chỉ cửa sổ của
+nó; (2) đăng ký phím tắt toàn hệ thống (mặc định Print Screen) để chụp khi đang
+dùng ứng dụng khác; (3) chạy nền với biểu tượng ở khay hệ thống; (4) phủ lớp
+chọn vùng toàn màn hình lên trên mọi cửa sổ. Ảnh chụp ở lại trên máy; chỉ có
+lệnh kiểm tra phiên bản ẩn danh như chính sách quyền riêng tư đã nêu.
 
 ## Tiếng Việt
 
-**Mô tả ngắn:** Chụp màn hình, ghi chú và làm đẹp ảnh chụp chỉ trong vài giây.
+**Mô tả ngắn** (≤ 100 ký tự)**:**
+Chụp màn hình, ghi chú và làm đẹp ảnh chụp chỉ trong vài giây.
 
 **Mô tả:**
-Zshot Screen Capture giúp bạn chụp một vùng màn hình, ghi chú ngay trên ảnh và
-chia sẻ trong vài giây.
 
-• Chọn vùng chụp bằng chuột, chỉnh lại bằng tay cầm hoặc phím mũi tên.
+Zshot Screen Capture giúp bạn chụp một vùng màn hình, ghi chú ngay trên ảnh và
+gửi đi trong vài giây — hợp cho hướng dẫn sử dụng, báo lỗi, tài liệu, bài đăng.
+
+• Bấm Print Screen, kéo chuột chọn vùng; chỉnh lại bằng tay cầm hoặc phím mũi
+  tên. Chụp được trên nhiều màn hình.
 • Công cụ ghi chú: khung, mũi tên, đường thẳng, bút, vòng tròn, bút đánh dấu,
-  chữ, số thứ tự, làm mờ/pixel hoá thông tin nhạy cảm.
-• Nét vẽ mặc định mảnh (2 px), đổi nhanh bằng con lăn chuột.
-• Làm đẹp ảnh: đặt ảnh chụp lên nền chuyển sắc, màu hoặc ảnh, bo góc, đổ bóng,
-  chọn tỉ lệ khung (1:1, 16:9, 9:16…) cho mạng xã hội và tài liệu.
-• Sao chép vào clipboard, lưu tệp, ghim ảnh nổi trên màn hình.
-• Phím tắt tuỳ chỉnh, chạy nền ở khay hệ thống, giao diện tiếng Việt và tiếng Anh.
-• Ảnh chụp ở lại trên máy bạn — không tải lên đâu cả.
+  chữ, số thứ tự, làm mờ hoặc pixel hoá thông tin nhạy cảm.
+• Nét vẽ mặc định mảnh (2 px), đổi độ dày nhanh bằng con lăn chuột.
+• Làm đẹp ảnh: đặt ảnh chụp lên nền chuyển sắc, màu đơn hoặc ảnh; bo góc, đổ
+  bóng, chọn tỉ lệ khung 1:1, 4:5, 16:9, 9:16… cho mạng xã hội và tài liệu.
+• Sao chép vào clipboard, lưu tệp PNG/JPG, ghim ảnh nổi trên màn hình để đối
+  chiếu.
+• Phím tắt tuỳ chỉnh, chạy nền ở khay hệ thống, giao diện tiếng Việt và tiếng
+  Anh.
+• Ảnh chụp ở lại trên máy bạn — không tải lên đâu cả, không cần tài khoản.
 
 Zshot là phần mềm tự do, phát triển từ Flameshot (© Flameshot Contributors),
 phát hành theo giấy phép GNU GPL phiên bản 3 trở lên. Mã nguồn đầy đủ:
 https://github.com/locphamnguyen/Zshot
 
-**Tính năng nổi bật (Product features, tối đa 20):**
+**Tính năng nổi bật (Product features, tối đa 20, mỗi dòng ≤ 200 ký tự):**
 - Chụp vùng màn hình bằng một phím tắt
-- Khung, mũi tên, bút, chữ, số thứ tự, đánh dấu
-- Làm mờ thông tin nhạy cảm
-- Nền làm đẹp ảnh chụp với bo góc và đổ bóng
-- Sao chép, lưu, ghim ảnh nổi
-- Giao diện tiếng Việt
+- Chụp trên nhiều màn hình
+- Khung, mũi tên, bút, chữ, số thứ tự, bút đánh dấu
+- Làm mờ hoặc pixel hoá thông tin nhạy cảm
+- Nền làm đẹp ảnh chụp với bo góc, đổ bóng và tỉ lệ khung
+- Sao chép, lưu tệp, ghim ảnh nổi trên màn hình
+- Phím tắt tuỳ chỉnh, chạy nền ở khay hệ thống
+- Giao diện tiếng Việt và tiếng Anh
+- Ảnh ở lại trên máy, không cần tài khoản
 
 **Từ khoá (Search terms, tối đa 7):** chụp màn hình, screenshot, ghi chú ảnh,
-snipping, screen capture, annotate, Zshot
+screen capture, annotate, print screen, Zshot
 
-**Ghi chú phiên bản:** Nét vẽ mặc định mảnh hơn (2 px). Bản đầu tiên trên
-Microsoft Store.
+**Ghi chú phiên bản 1.1.3:**
+- Nét ghi chú mặc định mảnh hơn: 2 px.
+- Sửa lỗi nền làm đẹp bị lặp 2×2 trên màn hình độ phân giải cao.
+- Chụp bằng dòng lệnh chọn đúng màn hình; tiếng Việt đầy đủ; bảng trợ giúp
+  không che vùng đang chọn.
+- Bản đầu tiên trên Microsoft Store.
+
+**Bản quyền / Copyright:** © 2026 Zprofile. Dựa trên Flameshot © Flameshot
+Contributors. GPLv3.
 
 ## English
 
-**Short description:** Capture, annotate and beautify screenshots in seconds.
+**Short description** (≤ 100 characters)**:**
+Capture, annotate and beautify screenshots in seconds.
 
 **Description:**
-Zshot Screen Capture lets you grab any part of your screen, annotate it right
-away and share it in seconds.
 
-• Select an area with the mouse, fine-tune it with handles or arrow keys.
+Zshot Screen Capture lets you grab any part of your screen, annotate it right
+away and share it in seconds — great for how-to guides, bug reports, documents
+and posts.
+
+• Press Print Screen and drag to select an area; fine-tune it with handles or
+  arrow keys. Works across multiple monitors.
 • Annotation tools: box, arrow, line, pen, circle, highlighter, text, numbered
-  steps, blur/pixelate sensitive details.
+  steps, blur or pixelate sensitive details.
 • Thin 2 px strokes by default; change the size with the mouse wheel.
-• Beautify: place the capture on a gradient, colour or image background with
-  rounded corners, shadow and aspect ratios (1:1, 16:9, 9:16…) for social media
-  and documents.
-• Copy to clipboard, save to file, pin a floating screenshot on screen.
-• Custom shortcuts, runs in the notification area, Vietnamese and English UI.
-• Your screenshots stay on your PC — nothing is uploaded.
+• Beautify: place the capture on a gradient, solid colour or image background
+  with rounded corners, shadow and aspect ratios (1:1, 4:5, 16:9, 9:16…) for
+  social media and documents.
+• Copy to the clipboard, save as PNG/JPG, or pin a floating screenshot on
+  screen for reference.
+• Custom shortcuts, runs in the notification area, Vietnamese and English
+  interface.
+• Your screenshots stay on your PC — nothing is uploaded, no account needed.
 
 Zshot is free software based on Flameshot (© Flameshot Contributors), released
 under the GNU GPL version 3 or later. Full source code:
@@ -88,23 +166,52 @@ https://github.com/locphamnguyen/Zshot
 
 **Product features:**
 - Capture a screen area with one shortcut
+- Works across multiple monitors
 - Box, arrow, pen, text, numbered steps, highlighter
-- Blur sensitive information
-- Beautiful backgrounds with rounded corners and shadow
-- Copy, save or pin screenshots
+- Blur or pixelate sensitive information
+- Beautiful backgrounds with rounded corners, shadow and aspect ratios
+- Copy, save or pin screenshots on screen
+- Custom shortcuts, runs in the notification area
 - Vietnamese and English interface
+- Screenshots stay on your PC, no account needed
 
 **Search terms:** screenshot, screen capture, snipping tool, annotate, markup,
 print screen, Zshot
 
-**What's new:** Thinner default strokes (2 px). First Microsoft Store release.
+**What's new in 1.1.3:**
+- Thinner default annotation strokes: 2 px.
+- Fixed the beautify background repeating 2×2 on high-DPI screens.
+- Command-line capture picks the right monitor; complete Vietnamese
+  translation; the help panel no longer covers the selected area.
+- First Microsoft Store release.
 
-## Ảnh chụp / Screenshots (1920×1080, chụp bằng chính Zshot)
+**Copyright:** © 2026 Zprofile. Based on Flameshot © Flameshot Contributors.
+GPLv3.
 
-`screenshots/vi/` và `screenshots/en/`:
-1. Chọn vùng chụp / Select an area
-2. Ghi chú: khung 2 px, mũi tên, đánh dấu, số thứ tự / Annotate
-3. Làm đẹp ảnh với nền / Background editor
-4. Cài đặt / Settings
+## Ảnh chụp / Screenshots
 
-Nền là trang báo cáo dựng sẵn, không có dữ liệu thật.
+1920×1080 PNG, chụp bằng chính Zshot. Nền là trang báo cáo dựng sẵn với số
+liệu mẫu, không có dữ liệu cá nhân hay dữ liệu khách hàng (đã kiểm từng ảnh;
+đường dẫn lưu trong ảnh Cài đặt là `C:/Users/Public/Pictures`).
+/ Captured with Zshot itself over a mock report page with sample numbers; no
+personal or customer data.
+
+| # | Tiếng Việt (`screenshots/vi/`) | English (`screenshots/en/`) | Chú thích / Caption |
+|---|---|---|---|
+| 1 | `1-chon-vung.png` | `1-select-area.png` | Chọn vùng chụp / Select any area |
+| 2 | `2-ghi-chu.png` | `2-annotate.png` | Ghi chú: khung, mũi tên, số thứ tự / Annotate with boxes, arrows, steps |
+| 3 | `3-lam-dep-anh-nen.png` | `3-background.png` | Làm đẹp ảnh với nền / Beautify with backgrounds |
+| 4 | `4-cai-dat.png` | `4-settings.png` | Cài đặt, tiếng Việt và tiếng Anh / Settings |
+
+Logo cửa hàng / Store logo: Partner Center lấy từ gói (`Assets/StoreLogo`);
+nếu cần ảnh vuông 300×300 thì xuất từ `data/img/app/flameshot.svg` (icon Zshot).
+
+## Kiểm tra trước khi nộp / Before submitting
+
+- Gói: `Zshot_1.1.3.0_x64.msixupload` từ
+  https://github.com/locphamnguyen/Zshot/releases/tag/v1.1.3
+- WACK (Windows App Certification Kit) cần PowerShell quản trị: xem
+  `packaging/msix/run_wack.ps1` (anh Lộc tự chạy; Partner Center cũng tự chạy
+  kiểm tra khi nộp).
+- Giấy phép GPLv3 cho phép phát hành trên Store; mô tả đã ghi nguồn Flameshot
+  và link mã nguồn.
