@@ -41,6 +41,15 @@ no in-app purchases, no ads. The app is a utility, not a game.
 
 Thiết bị / Device families: Windows 10/11 desktop, x64.
 Hệ thống tối thiểu / Minimum OS: Windows 10 1809 (build 17763).
+RAM: tối thiểu 2 GB, khuyến nghị 4 GB / Memory: minimum 2 GB, recommended 4 GB.
+
+Câu hỏi «Ứng dụng có truy cập, thu thập hay gửi thông tin cá nhân không?» —
+trả lời **Yes**: ứng dụng gửi lệnh kiểm tra phiên bản kèm mã cài đặt ngẫu nhiên
+(`instanceId`) và số phiên bản; vì vậy bắt buộc có privacy policy URL (đã có ở
+bảng trên). / "Does your product access, collect or transmit personal
+information?" — answer **Yes**: the app sends a version check with a random
+install id (`instanceId`) and the version number, so the privacy policy URL
+above is required.
 
 ## Khả năng của gói / Package capabilities
 
@@ -49,9 +58,21 @@ báo webcam, micro, vị trí, danh bạ hay quyền nào khác.
 Extensions: `windows.startupTask` (tắt mặc định, người dùng tự bật),
 `windows.appExecutionAlias` (`zshot.exe` trong dòng lệnh).
 
+### Giải trình runFullTrust / Restricted capability justification
+
+Ô giải trình restricted capability trên Partner Center nhận **tối đa 500 ký
+tự**. Dán nguyên đoạn dưới (473 ký tự, đủ 4 lý do); nếu sửa thì đếm lại cho
+dưới 500. / The Partner Center box takes at most 500 characters; this text is
+473.
+
+```text
+Zshot is a Win32 (Qt) screen capture app packaged as MSIX, so it needs runFullTrust to: 1) capture the whole desktop on all monitors, not only its own window; 2) register a system-wide shortcut (Print Screen) that works while other apps have focus; 3) run in the background with a notification area (tray) icon; 4) show a full-screen, top-most overlay on every monitor to select and annotate. Screenshots stay on the PC; the only network call is an anonymous version check.
+```
+
 ### Ghi chú cho người duyệt / Notes for certification
 
-Dán vào ô «Notes for certification» và ô giải trình restricted capability:
+Ô «Notes for certification» không bị giới hạn 500 ký tự như trên; dán bản đầy
+đủ dưới đây:
 
 > Zshot Screen Capture is a Win32 desktop application (Qt 6, C++) packaged with
 > MSIX, so it declares runFullTrust. A screen capture tool cannot work inside
@@ -175,7 +196,7 @@ https://github.com/locphamnguyen/Zshot
 - Vietnamese and English interface
 - Screenshots stay on your PC, no account needed
 
-**Search terms:** screenshot, screen capture, snipping tool, annotate, markup,
+**Search terms:** screenshot, screen capture, screen clip, annotate, markup,
 print screen, Zshot
 
 **What's new in 1.1.3:**
