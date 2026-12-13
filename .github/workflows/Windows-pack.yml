@@ -30,13 +30,17 @@ jobs:
     name: msi + zip + MSIX
     runs-on: [self-hosted, zshot-win]
     timeout-minutes: 120
+    defaults:
+      run:
+        # the PC's execution policy refuses the runner's .ps1 step files;
+        # bypass it for these steps only (machine policy unchanged)
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command ". '{0}'"
     steps:
       - uses: actions/checkout@v6
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
       - name: Build and package
-        shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
           $sha = "$env:GITHUB_SHA".Substring(0, 12)
@@ -59,7 +63,6 @@ jobs:
 
       - name: Clean up
         if: always()
-        shell: powershell
         run: |
           # keep the packages of the last 3 commits; the build folder stays (incremental builds)
           Get-ChildItem $env:ZSHOT_OUT -Directory -ErrorAction SilentlyContinue |
