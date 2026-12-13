@@ -36,6 +36,10 @@ grep -h '^Exec=' "$ROOT"/usr/share/applications/*.desktop "$ROOT"/usr/share/dbus
     [ -x "$ROOT/usr/bin/${exe##*/}" ] || { echo "Exec names a missing binary: $exe"; exit 1; }
   done
 
+echo "::group::tests/cli_capture.sh"
+HOME=$(mktemp -d) bash tests/cli_capture.sh "$B/src/zshot" "$B/cli-test"
+echo "::endgroup::"
+
 echo "::group::deb"
 DEB="$B/deb"
 rm -rf "$DEB"
