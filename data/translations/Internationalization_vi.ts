@@ -4,24 +4,20 @@
 <context>
     <name>AbstractWidgetList</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="52"/>
         <source>Add New</source>
-        <translation>Thêm mới</translation>
+        <translation type="vanished">Thêm mới</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="103"/>
         <source>Move Up</source>
-        <translation>Di chuyển lên</translation>
+        <translation type="vanished">Di chuyển lên</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="104"/>
         <source>Move Down</source>
-        <translation>Di chuyển xuống</translation>
+        <translation type="vanished">Di chuyển xuống</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="105"/>
         <source>Remove</source>
-        <translation>Gỡ bỏ</translation>
+        <translation type="vanished">Gỡ bỏ</translation>
     </message>
 </context>
 <context>
@@ -35,6 +31,25 @@
         <location filename="../../src/tools/accept/accepttool.cpp" line="41"/>
         <source>Accept the capture</source>
         <translation>Chấp nhận ảnh chụp</translation>
+    </message>
+</context>
+<context>
+    <name>AnnouncementBanner</name>
+    <message>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="41"/>
+        <source>Announcement</source>
+        <translation>Thông báo</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="53"/>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="54"/>
+        <source>Close this announcement</source>
+        <translation>Đóng thông báo này</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="97"/>
+        <source>View details</source>
+        <translation>Xem chi tiết</translation>
     </message>
 </context>
 <context>
@@ -53,33 +68,35 @@
 <context>
     <name>AppLauncherWidget</name>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="51"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="53"/>
         <source>Open With</source>
         <translation>Mở bằng</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="80"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="82"/>
         <source>Launch in terminal</source>
         <translation>Chạy trong terminal</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="81"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="83"/>
         <source>Keep open after selection</source>
         <translation>Giữ mở sau khi lựa chọn</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="117"/>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="151"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="123"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="130"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="165"/>
         <source>Error</source>
         <translation>Lỗi</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="151"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="165"/>
         <source>Unable to launch in terminal.</source>
         <translation>Không mở khởi chạy trong terminal.</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="117"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="123"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="130"/>
         <source>Unable to write in</source>
         <translation>Không thể viết vào</translation>
     </message>
@@ -87,14 +104,280 @@
 <context>
     <name>ArrowTool</name>
     <message>
-        <location filename="../../src/tools/arrow/arrowtool.cpp" line="78"/>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="145"/>
         <source>Arrow</source>
         <translation>Mũi tên</translation>
     </message>
     <message>
-        <location filename="../../src/tools/arrow/arrowtool.cpp" line="88"/>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="155"/>
         <source>Set the Arrow as the paint tool</source>
         <translation>Chọn công cụ này để vẽ mũi tên</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="209"/>
+        <source>Arrow style:</source>
+        <translation>Kiểu mũi tên:</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="212"/>
+        <source>Default</source>
+        <translation>Mặc định</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="213"/>
+        <source>Curved</source>
+        <translation>Cong</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundConf</name>
+    <message>
+        <location filename="../../src/config/backgroundconf.cpp" line="68"/>
+        <source>Put every capture on this background</source>
+        <translation>Tự thêm nền cho mọi ảnh chụp</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/backgroundconf.cpp" line="71"/>
+        <source>When off, use the Beautify button (G) of the capture toolbar or the --background option</source>
+        <translation>Tắt thì dùng nút Làm đẹp nền (G) trên thanh công cụ, hoặc tham số --background</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/backgroundconf.cpp" line="100"/>
+        <source>Preview</source>
+        <translation>Xem trước</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundEditor</name>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="219"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="747"/>
+        <source>Auto</source>
+        <comment>output ratio</comment>
+        <translation>Auto</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="213"/>
+        <source>Output ratio</source>
+        <translation>Tỉ lệ khung</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="367"/>
+        <source>Auto</source>
+        <translation>Tự động</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="236"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="652"/>
+        <source>Background</source>
+        <translation>Nền</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Wallpaper</source>
+        <translation>Hình nền</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Gradient</source>
+        <translation>Chuyển sắc</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Color</source>
+        <translation>Màu</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Image</source>
+        <translation>Ảnh</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="311"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="322"/>
+        <source>Show all</source>
+        <translation>Xem tất cả</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="321"/>
+        <source>Show less</source>
+        <translation>Thu gọn</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="370"/>
+        <source>Average color of the capture edges</source>
+        <translation>Màu trung bình ở mép ảnh chụp</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="371"/>
+        <source>Transparent</source>
+        <translation>Trong suốt</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="411"/>
+        <source>Choose color...</source>
+        <translation>Chọn màu…</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="420"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="540"/>
+        <source>Choose a color</source>
+        <translation>Chọn màu</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="447"/>
+        <source>Drop images here or</source>
+        <translation>Kéo ảnh vào đây hoặc</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="448"/>
+        <source>choose from the computer</source>
+        <translation>chọn từ máy tính</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="449"/>
+        <source>Images are kept in the library for next time</source>
+        <translation>Ảnh được lưu vào thư viện, lần sau vẫn còn</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="457"/>
+        <source>Adjustments</source>
+        <translation>Điều chỉnh</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="460"/>
+        <source>Padding</source>
+        <translation>Lề</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="465"/>
+        <source>Corner radius</source>
+        <translation>Bo góc</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="470"/>
+        <source>Shadow</source>
+        <translation>Đổ bóng</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="475"/>
+        <source>Background blur</source>
+        <translation>Làm mờ nền</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="481"/>
+        <source>Border</source>
+        <translation>Viền</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="536"/>
+        <source>Border color</source>
+        <translation>Màu viền</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="638"/>
+        <source>Add background images</source>
+        <translation>Thêm ảnh nền</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="640"/>
+        <source>Images</source>
+        <translation>Ảnh</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="653"/>
+        <source>Unable to add %1 to the image library</source>
+        <translation>Không thêm được %1 vào thư viện ảnh</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="728"/>
+        <source>Add</source>
+        <translation>Thêm</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="730"/>
+        <source>Add images from the computer</source>
+        <translation>Thêm ảnh từ máy tính</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="781"/>
+        <source>%1 wallpapers · %2</source>
+        <translation>%1 hình có sẵn · %2</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="787"/>
+        <source>%1 wallpapers</source>
+        <translation>%1 hình có sẵn</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundLibrary</name>
+    <message>
+        <location filename="../../src/utils/backgroundlibrary.cpp" line="32"/>
+        <source>Photo by %1</source>
+        <translation>Ảnh: %1 / Unsplash</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundTool</name>
+    <message>
+        <location filename="../../src/tools/background/backgroundtool.cpp" line="23"/>
+        <source>Background</source>
+        <translation>Làm đẹp nền</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/background/backgroundtool.cpp" line="33"/>
+        <source>Put the capture on a background</source>
+        <translation>Thêm nền, bo góc, đổ bóng cho ảnh chụp</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundWindow</name>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="56"/>
+        <source>Zshot - Beautify capture</source>
+        <translation>Zshot — Làm đẹp ảnh chụp</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="110"/>
+        <source>Done</source>
+        <translation>Xong</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="117"/>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="147"/>
+        <source>close</source>
+        <translation>đóng</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="120"/>
+        <source>Pin</source>
+        <translation>Ghim</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="122"/>
+        <source>Save</source>
+        <translation>Lưu</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="124"/>
+        <source>Copy</source>
+        <translation>Sao chép</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="143"/>
+        <source>copy</source>
+        <translation>sao chép</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="145"/>
+        <source>save</source>
+        <translation>lưu</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="220"/>
+        <source>%1 x %2 px - fit - %3%</source>
+        <translation>%1 × %2 px · Vừa khung · %3%</translation>
     </message>
 </context>
 <context>
@@ -115,22 +398,22 @@
         <translation type="vanished">&lt;b&gt;Capture Mode&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="32"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="36"/>
         <source>Rectangular Region</source>
         <translation>Vùng hình chữ nhật</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="38"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="42"/>
         <source>Full Screen (Current Display)</source>
         <translation>Toàn màn hình (màn hình hiện tại)</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="41"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="45"/>
         <source>Full Screen</source>
         <translation>Toàn Màn Hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="46"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="50"/>
         <source>Monitor %1: %2 (%3x%4)</source>
         <translation>Màn hình %1: %2 (%3x%4)</translation>
     </message>
@@ -139,37 +422,33 @@
         <translation type="vanished">Toàn màn hình (tất cả các màn hình)</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="71"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="89"/>
         <source>No Delay</source>
         <translation>Không độ trễ</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="90"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="108"/>
         <source> second</source>
         <translation> giây</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="94"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="186"/>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="90"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="108"/>
         <source> seconds</source>
         <translation> giây</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="166"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="188"/>
         <source>Take new screenshot</source>
         <translation>Chụp ảnh màn hình mới</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="47"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="181"/>
         <source>Area:</source>
         <translation>Khu vực:</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="14"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="179"/>
         <source>Capture Launcher</source>
         <translation>Trình khởi chạy chụp màn hình</translation>
     </message>
@@ -179,33 +458,31 @@
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="32"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="180"/>
         <source>Capture Mode</source>
         <translation>Chế độ chụp</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="64"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="183"/>
         <source>Delay:</source>
         <translation>Độ trễ:</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="71"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="184"/>
         <source>Monitor:</source>
         <translation>Màn hình:</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="87"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="185"/>
         <source>WxH+x+y</source>
         <translation>WxH+x+y</translation>
     </message>
     <message>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="79"/>
         <source>Open the capture in the background editor</source>
         <translation>Mở ảnh chụp trong cửa sổ Làm đẹp nền</translation>
     </message>
     <message>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="81"/>
         <source>Put the capture on a background, round its corners and add a shadow before copying or saving it</source>
         <translation>Thêm nền, bo góc và đổ bóng trước khi sao chép hoặc lưu</translation>
     </message>
@@ -218,74 +495,74 @@
         <translation type="vanished">Không thể chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="468"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
         <source>Mouse</source>
         <translation>Chuột</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="468"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
         <source>Select screenshot area</source>
         <translation>Chọn khu vực chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="482"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
         <source>Mouse Wheel</source>
         <translation>Con lăn chuột</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="482"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
         <source>Change tool size</source>
         <translation>Thay đổi kích cỡ công cụ</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="483"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
         <source>Right Click</source>
         <translation>Nhấp chuột phải</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="483"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
         <source>Show color picker</source>
         <translation>Hiện trình chọn màu</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="485"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="496"/>
         <source>Open side panel</source>
         <translation>Mở bảng điều khiển bên</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="486"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="486"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
         <source>Exit</source>
         <translation>Thoát</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="527"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="538"/>
         <source>Quit Capture</source>
         <translation>Thoát trình chụp</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="528"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="539"/>
         <source>Are you sure you want to quit capture?</source>
         <translation>Bạn có chắc chắn muốn hủy chụp không?</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="533"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="544"/>
         <source>Do not show this again</source>
         <translation>Không bao giờ hiển thị nữa</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="777"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="787"/>
         <source>Zshot has lost focus. Keyboard shortcuts won&apos;t work until you click somewhere.</source>
         <translation>Zshot đã mất tiêu điểm. Các phím tắt sẽ không hoạt động cho đến khi bạn nhấp vào đâu đó.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="783"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="793"/>
         <source>Configuration error resolved. Launch `zshot gui` again to apply it.</source>
-        <translation>Đã giải quyết lỗi cấu hình. Khởi chạy lại `flameshot gui` để áp dụng.</translation>
+        <translation>Đã giải quyết lỗi cấu hình. Khởi chạy lại `zshot gui` để áp dụng.</translation>
     </message>
     <message>
         <source>Select an area with the mouse, or press Esc to exit.
@@ -300,7 +577,7 @@ Use the Mouse Wheel to change the thickness of your tool.
 Press Space to open the side panel.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1215"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1232"/>
         <source>Tool Settings</source>
         <translation>Cài đặt công cụ</translation>
     </message>
@@ -308,12 +585,12 @@ Press Space to open the side panel.</translation>
 <context>
     <name>CircleCountTool</name>
     <message>
-        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="69"/>
+        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="72"/>
         <source>Circle Counter</source>
         <translation>Bộ đếm vòng tròn</translation>
     </message>
     <message>
-        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="87"/>
+        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="90"/>
         <source>Add an autoincrementing counter bubble</source>
         <translation>Thêm các vòng tròn có ghi số theo thứ tự nhấp chuột</translation>
     </message>
@@ -334,58 +611,40 @@ Press Space to open the side panel.</translation>
 <context>
     <name>ColorDialog</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="19"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="312"/>
         <source>Select Color</source>
-        <translation>Chọn màu</translation>
+        <translation type="vanished">Chọn màu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="60"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="313"/>
         <source>Saturation</source>
-        <translation>Độ bão hòa</translation>
+        <translation type="vanished">Độ bão hòa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="67"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="314"/>
         <source>Hue</source>
-        <translation>Sắc độ màu</translation>
+        <translation type="vanished">Sắc độ màu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="84"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="315"/>
         <source>Hex</source>
-        <translation>Hex</translation>
+        <translation type="vanished">Hex</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="91"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="316"/>
         <source>Blue</source>
-        <translation>Xanh dương</translation>
+        <translation type="vanished">Xanh dương</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="128"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="317"/>
         <source>Value</source>
-        <translation>Giá trị</translation>
+        <translation type="vanished">Giá trị</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="135"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="318"/>
         <source>Green</source>
-        <translation>Xanh lá</translation>
+        <translation type="vanished">Xanh lá</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="142"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="319"/>
         <source>Alpha</source>
-        <translation>Độ trong suốt</translation>
+        <translation type="vanished">Độ trong suốt</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="149"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="320"/>
         <source>Red</source>
-        <translation>Đỏ</translation>
+        <translation type="vanished">Đỏ</translation>
     </message>
 </context>
 <context>
@@ -511,45 +770,45 @@ Press Space to open the side panel.</translation>
 <context>
     <name>ConfigHandler</name>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="600"/>
+        <location filename="../../src/utils/confighandler.cpp" line="643"/>
         <source>Unrecognized setting: &apos;%1&apos;
 </source>
         <translation>Cài đặt không dược nhận dạng: &apos;%1&apos;
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="608"/>
+        <location filename="../../src/utils/confighandler.cpp" line="651"/>
         <source>Unrecognized shortcut name: &apos;%1&apos;.
 </source>
         <translation>Tên phím tắt không được nhận dạng: &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="651"/>
+        <location filename="../../src/utils/confighandler.cpp" line="694"/>
         <source>Shortcut conflict: &apos;%1&apos; and &apos;%2&apos; have the same shortcut: %3
 </source>
         <translation>Xung đột phím tắt: &apos;%1&apos; vè &apos;%2&apos; có cùng phím tắt: %3
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="689"/>
+        <location filename="../../src/utils/confighandler.cpp" line="732"/>
         <source>Bad value in &apos;%1&apos;. Expected: %2
 </source>
         <translation>Giá trị không hợp lệ ở &apos;%1&apos;. Dự định: %2
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="738"/>
+        <location filename="../../src/utils/confighandler.cpp" line="781"/>
         <source>You have successfully resolved the configuration error.</source>
         <translation>Bạn đã giải quyết thành công được lỗi cấu hình.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="761"/>
+        <location filename="../../src/utils/confighandler.cpp" line="804"/>
         <source>The configuration contains an error. Open configuration to resolve.</source>
         <translation>Cấu hình có lỗi. Mở cấu hình để giải quyết.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="816"/>
+        <location filename="../../src/utils/confighandler.cpp" line="859"/>
         <source>Bad config key &apos;%1&apos; in ConfigHandler. Please report this as a bug.</source>
         <translation>Khóa cấu hình không hợp lệ &apos;%1&apos; trong ConfigHandler. Vui lòng báo cáo lỗi này.</translation>
     </message>
@@ -614,49 +873,52 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
 <context>
     <name>ConfigWindow</name>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="39"/>
+        <location filename="../../src/config/configwindow.cpp" line="94"/>
         <source>Configuration</source>
         <translation>Zshot — Cài đặt</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="67"/>
+        <location filename="../../src/config/configwindow.cpp" line="122"/>
         <source>Interface</source>
         <translation>Giao diện</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="77"/>
+        <location filename="../../src/config/configwindow.cpp" line="132"/>
         <source>Filename Editor</source>
         <translation>Tên tệp</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="58"/>
+        <location filename="../../src/config/configwindow.cpp" line="113"/>
         <source>General</source>
         <translation>Chung</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="86"/>
+        <location filename="../../src/config/configwindow.cpp" line="151"/>
         <source>Shortcuts</source>
         <translation>Phím tắt</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="119"/>
+        <location filename="../../src/config/configwindow.cpp" line="209"/>
         <source>Resolve</source>
         <translation>Giải quyết</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="123"/>
+        <location filename="../../src/config/configwindow.cpp" line="213"/>
         <source>&lt;b&gt;Configuration file has errors. Resolve them before continuing.&lt;/b&gt;</source>
         <translation>&lt;b&gt;Tệp cấu hình có lỗi. Vui lòng giải quyết chúng trước khi tiếp tục&lt;/b&gt;</translation>
     </message>
     <message>
+        <location filename="../../src/config/configwindow.cpp" line="142"/>
         <source>Background</source>
         <translation>Nền ảnh</translation>
     </message>
     <message>
+        <location filename="../../src/config/configwindow.cpp" line="60"/>
         <source>version %1</source>
         <translation>phiên bản %1</translation>
     </message>
     <message>
+        <location filename="../../src/config/configwindow.cpp" line="70"/>
         <source>Based on Flameshot - GPLv3</source>
         <translation>Dựa trên Flameshot · GPLv3</translation>
     </message>
@@ -808,17 +1070,17 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
 <context>
     <name>Flameshot</name>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="122"/>
+        <location filename="../../src/core/flameshot.cpp" line="171"/>
         <source>Error</source>
         <translation>Lỗi</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="122"/>
+        <location filename="../../src/core/flameshot.cpp" line="171"/>
         <source>Unable to close active modal widgets</source>
         <translation>Không thể đóng các tiện ích dạng hộp thoại đang hoạt động</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="441"/>
+        <location filename="../../src/core/flameshot.cpp" line="564"/>
         <source>URL copied to clipboard.</source>
         <translation>Đã sao chép URL vào bộ nhớ tạm.</translation>
     </message>
@@ -830,18 +1092,18 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Đã có phiên bản mới %1</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="272"/>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="436"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="278"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="438"/>
         <source>You have the latest version</source>
         <translation>Bạn đã dùng phiên bản mới nhất</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="445"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="446"/>
         <source>Failed to get information about the latest version.</source>
         <translation>Không thể lấy được thông tin về phiên bản mới.</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="468"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="469"/>
         <source>Unable to connect via DBus</source>
         <translation>Không thể kết nối thông qua DBus</translation>
     </message>
@@ -921,47 +1183,47 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation>Bật mục này trong Cài đặt Windows &gt; Ứng dụng &gt; Khởi động</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="195"/>
-        <location filename="../../src/config/generalconf.cpp" line="379"/>
+        <location filename="../../src/config/generalconf.cpp" line="198"/>
+        <location filename="../../src/config/generalconf.cpp" line="380"/>
         <source>Import</source>
         <translation>Nhập</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="201"/>
-        <location filename="../../src/config/generalconf.cpp" line="210"/>
-        <location filename="../../src/config/generalconf.cpp" line="235"/>
-        <location filename="../../src/config/generalconf.cpp" line="754"/>
+        <location filename="../../src/config/generalconf.cpp" line="204"/>
+        <location filename="../../src/config/generalconf.cpp" line="213"/>
+        <location filename="../../src/config/generalconf.cpp" line="238"/>
+        <location filename="../../src/config/generalconf.cpp" line="778"/>
         <source>Error</source>
         <translation>Lỗi</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="201"/>
+        <location filename="../../src/config/generalconf.cpp" line="204"/>
         <source>Unable to read file.</source>
         <translation>Không thể đọc tệp.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="210"/>
-        <location filename="../../src/config/generalconf.cpp" line="235"/>
+        <location filename="../../src/config/generalconf.cpp" line="213"/>
+        <location filename="../../src/config/generalconf.cpp" line="238"/>
         <source>Unable to write file.</source>
         <translation>Không thể ghi tệp.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="222"/>
+        <location filename="../../src/config/generalconf.cpp" line="225"/>
         <source>Save File</source>
         <translation>Lưu tệp</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="244"/>
+        <location filename="../../src/config/generalconf.cpp" line="247"/>
         <source>Confirm Reset</source>
         <translation>Xác nhận đặt lại</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="245"/>
+        <location filename="../../src/config/generalconf.cpp" line="248"/>
         <source>Are you sure you want to reset the configuration?</source>
         <translation>Bạn có chắc chắn muốn đặt lại cấu hình không?</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="276"/>
+        <location filename="../../src/config/generalconf.cpp" line="279"/>
         <source>Show help message</source>
         <translation>Hiển thị bảng trợ giúp</translation>
     </message>
@@ -970,7 +1232,7 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Show the help message at the beginning in the capture mode.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="301"/>
+        <location filename="../../src/config/generalconf.cpp" line="304"/>
         <source>Show the side panel button</source>
         <translation>Hiển thị nút bảng điều khiển bên</translation>
     </message>
@@ -979,12 +1241,12 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Show the side panel toggle button in the capture mode.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="314"/>
+        <location filename="../../src/config/generalconf.cpp" line="317"/>
         <source>Show desktop notifications</source>
         <translation>Hiển thị thông báo máy tính</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="339"/>
+        <location filename="../../src/config/generalconf.cpp" line="341"/>
         <source>Show tray icon</source>
         <translation>Hiển thị biểu tượng trong khay</translation>
     </message>
@@ -993,32 +1255,32 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Show the systemtray icon</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="352"/>
+        <location filename="../../src/config/generalconf.cpp" line="353"/>
         <source>Confirmation required to delete screenshot from the latest uploads</source>
         <translation>Cần xác nhận để xóa ảnh chụp màn hình khỏi các lần tải lên gần đây</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="367"/>
+        <location filename="../../src/config/generalconf.cpp" line="368"/>
         <source>Configuration File</source>
         <translation>Tệp cấu hình</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="372"/>
+        <location filename="../../src/config/generalconf.cpp" line="373"/>
         <source>Export</source>
         <translation>Xuất ra</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="386"/>
+        <location filename="../../src/config/generalconf.cpp" line="387"/>
         <source>Reset</source>
         <translation>Đặt lại</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="397"/>
+        <location filename="../../src/config/generalconf.cpp" line="398"/>
         <source>Automatic check for updates</source>
         <translation>Tự động kiểm tra cập nhật mới</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="411"/>
+        <location filename="../../src/config/generalconf.cpp" line="412"/>
         <source>Allow multiple zshot GUI instances simultaneously</source>
         <translation>Cho phép nhiều phiên bản giao diện đồ họa Zshot chạy đồng thời</translation>
     </message>
@@ -1035,17 +1297,17 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Launch Zshot</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="448"/>
+        <location filename="../../src/config/generalconf.cpp" line="457"/>
         <source>Show welcome message on launch</source>
         <translation>Hiện thông báo chào mừng khi khởi chạy</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="476"/>
+        <location filename="../../src/config/generalconf.cpp" line="485"/>
         <source>Use large predefined color palette</source>
         <translation>Sử dụng bảng màu với nhiều màu hơn</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="500"/>
+        <location filename="../../src/config/generalconf.cpp" line="509"/>
         <source>Copy URL after upload</source>
         <translation>Sao chép URL sau khi đăng tải</translation>
     </message>
@@ -1054,7 +1316,7 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Copy URL and close window after upload</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="512"/>
+        <location filename="../../src/config/generalconf.cpp" line="521"/>
         <source>Save image after copy</source>
         <translation>Lưu lại ảnh sau khi sao chép</translation>
     </message>
@@ -1063,42 +1325,42 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Save image file after copying it</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="277"/>
+        <location filename="../../src/config/generalconf.cpp" line="280"/>
         <source>Show the help message at the beginning in the capture mode</source>
         <translation>Hiển thị ô hỗ trợ khi bắt đầu chế độ chụp</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="287"/>
+        <location filename="../../src/config/generalconf.cpp" line="290"/>
         <source>Use last region for GUI mode</source>
         <translation>Giữ định dạng của trước đó khi chụp</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="289"/>
+        <location filename="../../src/config/generalconf.cpp" line="292"/>
         <source>Use the last region as the default selection for the next screenshot in GUI mode</source>
         <translation>Sử dụng định dạng giao diện trước thành mặc định cho lần chụp tiếp theo</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="303"/>
+        <location filename="../../src/config/generalconf.cpp" line="306"/>
         <source>Show the side panel toggle button in the capture mode</source>
         <translation>Hiển thị nút mở bảng điều khiển bên trong chế độ chụp</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="315"/>
+        <location filename="../../src/config/generalconf.cpp" line="318"/>
         <source>Enable desktop notifications</source>
         <translation>Bật thông báo trên màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="326"/>
+        <location filename="../../src/config/generalconf.cpp" line="329"/>
         <source>Show abort notifications</source>
         <translation>Hiện thông báo hủy</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="327"/>
+        <location filename="../../src/config/generalconf.cpp" line="330"/>
         <source>Enable abort notifications</source>
         <translation>Hiện thông báo hủy</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="340"/>
+        <location filename="../../src/config/generalconf.cpp" line="342"/>
         <source>Show icon in the system tray</source>
         <translation>Hiển thị biểu tượng trong khay</translation>
     </message>
@@ -1111,17 +1373,17 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Grim là tiện ích chỉ dành cho Wayland để chụp màn hình dựa trên giao thức screencopy. Nhìn chung, chỉ bật trên các trình quản lý cửa sổ Wayland tối thiểu như sway, hyprland, v.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="355"/>
+        <location filename="../../src/config/generalconf.cpp" line="356"/>
         <source>Ask for confirmation to delete screenshot from the latest uploads</source>
         <translation>Yêu cầu xác nhận để xóa ảnh chụp màn hình khỏi các lần tải lên gần đây nhất</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="398"/>
+        <location filename="../../src/config/generalconf.cpp" line="399"/>
         <source>Check for updates automatically</source>
         <translation>Kiểm tra cập nhật mới một cách tự động</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="412"/>
+        <location filename="../../src/config/generalconf.cpp" line="414"/>
         <source>This allows you to take screenshots of Zshot itself for example</source>
         <translation>Cái này cho phép bạn chụp ảnh màn hình của Zshot chẳng hạn</translation>
     </message>
@@ -1130,17 +1392,17 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Launch Zshot daemon when computer is booted</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="451"/>
+        <location filename="../../src/config/generalconf.cpp" line="460"/>
         <source>Show the welcome message box in the middle of the screen while taking a screenshot</source>
         <translation>Hiển thị thông báo chào mừng ở giữa màn hình trong khi chụp ảnh</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="478"/>
+        <location filename="../../src/config/generalconf.cpp" line="487"/>
         <source>Use a large predefined color palette</source>
         <translation>Sử dụng một bảng màu gồm nhiều màu sắc hơn</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="488"/>
+        <location filename="../../src/config/generalconf.cpp" line="497"/>
         <source>Copy on double click</source>
         <translation>Sao chép khi nháy đúp chuột</translation>
     </message>
@@ -1153,250 +1415,284 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
         <translation type="vanished">Copy URL and close window after uploading was successful</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="424"/>
+        <location filename="../../src/config/generalconf.cpp" line="425"/>
         <source>Automatically unload from memory when it is not needed</source>
         <translation>Giải phóng bộ nhớ tự động khi không cần thiết</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="425"/>
+        <location filename="../../src/config/generalconf.cpp" line="426"/>
         <source>Automatically close daemon (background process) when it is not needed</source>
         <translation>Tự động đóng daemon (tác vụ nền) khi không cần thiết</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="436"/>
+        <location filename="../../src/config/generalconf.cpp" line="437"/>
         <source>Launch in background at startup</source>
         <translation>Tự động chạy trong nền khi khởi động</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="437"/>
+        <location filename="../../src/config/generalconf.cpp" line="439"/>
         <source>Launch Zshot daemon (background process) when computer is booted</source>
         <translation>Khởi chạy Zshot daemon (tác vụ nền) khi máy tính đang khởi động</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="462"/>
+        <location filename="../../src/config/generalconf.cpp" line="471"/>
         <source>Ask before quit capture</source>
         <translation>Hỏi trước khi thoát trình chụp</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="465"/>
+        <location filename="../../src/config/generalconf.cpp" line="474"/>
         <source>Show the confirmation prompt before ESC quit</source>
         <translation>Hiện thị lời nhắc xác nhận trước khi thoát bằng nút Esc</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="490"/>
+        <location filename="../../src/config/generalconf.cpp" line="499"/>
         <source>Enable Copy to clipboard on Double Click</source>
         <translation>Cho phép sao chép vào bảng tạm bằng cách nháy đúp chuột</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="502"/>
+        <location filename="../../src/config/generalconf.cpp" line="511"/>
         <source>Copy URL after uploading was successful</source>
         <translation>Sao chép URL sau khi đăng tải thành công</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="514"/>
+        <location filename="../../src/config/generalconf.cpp" line="523"/>
         <source>After copying the screenshot, save it to a file as well</source>
         <translation>Sau khi sao chép ảnh chụp màn hình, ứng dụng sẽ tự động lưu nó thành tệp</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="521"/>
+        <location filename="../../src/config/generalconf.cpp" line="530"/>
+        <source>Copy to clipboard when saving</source>
+        <translation>Sao chép vào clipboard khi lưu</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="532"/>
+        <source>Copy the image to the clipboard before asking where to save it. Ignored when &quot;Save image after copy&quot; is on.</source>
+        <translation>Sao chép ảnh vào clipboard trước khi hỏi nơi lưu. Bỏ qua khi bật «Lưu lại ảnh sau khi sao chép».</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="540"/>
         <source>Save Path</source>
         <translation>Đường dẫn để lưu</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="537"/>
+        <location filename="../../src/config/generalconf.cpp" line="556"/>
         <source>Change...</source>
         <translation>Thay đổi...</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="545"/>
+        <location filename="../../src/config/generalconf.cpp" line="564"/>
         <source>Use fixed path for screenshots to save</source>
         <translation>Sử dụng đường dẫn cố định để lưu ảnh chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="557"/>
+        <location filename="../../src/config/generalconf.cpp" line="576"/>
         <source>Preferred save file extension:</source>
         <translation>Đuôi tệp cần ưu tiên:</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="586"/>
+        <location filename="../../src/config/generalconf.cpp" line="605"/>
         <source>Latest Uploads Max Size</source>
         <translation>Giới hạn kích thước tối đa cho các tệp vừa tải lên</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="608"/>
+        <location filename="../../src/config/generalconf.cpp" line="627"/>
         <source>Imgur Application Client ID</source>
         <translation>ID ứng dụng Imgur</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="639"/>
+        <location filename="../../src/config/generalconf.cpp" line="658"/>
         <source>Undo limit</source>
         <translation>Giới hạn lần hoàn tác</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="668"/>
+        <location filename="../../src/config/generalconf.cpp" line="687"/>
         <source>Use JPG format for clipboard (PNG default)</source>
         <translation>Sử dụng định dạng JPG cho bảng tạm (mặc định là PNG)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="675"/>
+        <location filename="../../src/config/generalconf.cpp" line="694"/>
         <source>Use lossy JPG format for clipboard (lossless PNG default)</source>
         <translation>Sử dụng định dạng JPG &quot;chất lượng tệ hơn&quot; cho bảng tạm (mặc định là định dạng PNG &quot;chất lượng tốt hơn&quot;)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="702"/>
+        <location filename="../../src/config/generalconf.cpp" line="726"/>
         <source>Copy file path after save</source>
         <translation>Sao chép đường dẫn tệp sau khi lưu</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="703"/>
+        <location filename="../../src/config/generalconf.cpp" line="727"/>
         <source>Copy the file path to clipboard after the file is saved</source>
         <translation>Sao chép đường dẫn tệp vào bảng tạm khi tệp đã được lưu</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="714"/>
+        <location filename="../../src/config/generalconf.cpp" line="738"/>
         <source>Anti-aliasing image when zoom the pinned image</source>
         <translation>Làm mịn ảnh khi phóng to ảnh đang ghim</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="716"/>
+        <location filename="../../src/config/generalconf.cpp" line="740"/>
         <source>After zooming the pinned image, should the image get smoothened or stay pixelated</source>
         <translation>Sau khi phóng to ảnh đã ghim, ảnh sẽ trở nên mượt mà hơn thay vì nguyên dạng pixel</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="727"/>
-        <location filename="../../src/config/generalconf.cpp" line="729"/>
+        <location filename="../../src/config/generalconf.cpp" line="751"/>
+        <location filename="../../src/config/generalconf.cpp" line="753"/>
         <source>Upload image without confirmation</source>
         <translation>Đăng tải hình ảnh mà không cần xác nhận</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="745"/>
+        <location filename="../../src/config/generalconf.cpp" line="769"/>
         <source>Choose a Folder</source>
         <translation>Chọn thư mục</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="754"/>
+        <location filename="../../src/config/generalconf.cpp" line="778"/>
         <source>Unable to write to directory.</source>
         <translation>Không thể ghi vào thư mục.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="763"/>
+        <location filename="../../src/config/generalconf.cpp" line="787"/>
         <source>Show magnifier</source>
         <translation>Hiển thị kính lúp</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="764"/>
+        <location filename="../../src/config/generalconf.cpp" line="788"/>
         <source>Enable a magnifier while selecting the screenshot area</source>
         <translation>Cho phép kính lúp khi chọn khu vực để chụp ảnh</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="775"/>
+        <location filename="../../src/config/generalconf.cpp" line="799"/>
         <source>Square shaped magnifier</source>
         <translation>Kính lúp hình vuông</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="776"/>
+        <location filename="../../src/config/generalconf.cpp" line="800"/>
         <source>Make the magnifier to be square-shaped</source>
         <translation>Làm cho kính lúp có hình vuông</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="792"/>
+        <location filename="../../src/config/generalconf.cpp" line="816"/>
         <source>Milliseconds before geometry display hides; 0 means do not hide</source>
         <translation>Mili giây trước khi trình kích thước ẩn đi; giá trị 0 sẽ không ẩn</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="795"/>
+        <location filename="../../src/config/generalconf.cpp" line="819"/>
         <source>Set geometry display timeout (ms)</source>
         <translation>Điều chỉnh thời gian chờ của trình kích thước (ms)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="803"/>
+        <location filename="../../src/config/generalconf.cpp" line="827"/>
         <source>Selection Geometry Display</source>
         <translation>Lựa chọn của Trình kích thước</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="810"/>
+        <location filename="../../src/config/generalconf.cpp" line="834"/>
         <source>Display Location</source>
         <translation>Vị trí hiển thị</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="813"/>
+        <location filename="../../src/config/generalconf.cpp" line="837"/>
         <source>None</source>
         <translation>Không có</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="814"/>
+        <location filename="../../src/config/generalconf.cpp" line="838"/>
         <source>Top Left</source>
         <translation>Ở trên bên trái</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="816"/>
+        <location filename="../../src/config/generalconf.cpp" line="840"/>
         <source>Top Right</source>
         <translation>Ở trên bên phải</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="818"/>
+        <location filename="../../src/config/generalconf.cpp" line="842"/>
         <source>Bottom Left</source>
         <translation>Ở dưới bên trái</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="820"/>
+        <location filename="../../src/config/generalconf.cpp" line="844"/>
         <source>Bottom Right</source>
         <translation>Ở dưới bên phải</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="822"/>
+        <location filename="../../src/config/generalconf.cpp" line="846"/>
         <source>Center</source>
         <translation>Trung tâm</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="847"/>
+        <location filename="../../src/config/generalconf.cpp" line="871"/>
         <source>Quality range of 0-100; Higher number is better quality and larger file size</source>
         <translation>Tùy chỉnh chất lượng với phạm vi từ 0 -100; Số càng cao thì chất lượng và dung lượng càng cao</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="851"/>
+        <location filename="../../src/config/generalconf.cpp" line="875"/>
         <source>JPEG Quality</source>
         <translation>Chất lượng ảnh JPEG</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="862"/>
+        <location filename="../../src/config/generalconf.cpp" line="886"/>
         <source>Reverse arrow</source>
         <translation>Mũi tên ngược</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="863"/>
+        <location filename="../../src/config/generalconf.cpp" line="887"/>
         <source>Draw the arrow head first</source>
         <translation>Khi vẽ sẽ vẽ đầu của mũi tên trước</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="872"/>
+        <location filename="../../src/config/generalconf.cpp" line="897"/>
+        <source>Draw outline around circle counter</source>
+        <translation>Viền quanh số đếm hình tròn</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="899"/>
+        <source>Draw a contrasting ring around the counter bubble so it stays visible on any background</source>
+        <translation>Vẽ một vòng viền tương phản quanh bong bóng số đếm để luôn nhìn rõ trên mọi nền</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="910"/>
         <source>Insecure Pixelate</source>
         <translation>Pixelate không an toàn</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="874"/>
+        <location filename="../../src/config/generalconf.cpp" line="912"/>
         <source>Draw the pixelation effect in an insecure but more asethetic way.</source>
         <translation>Vẽ hiệu ứng pixel theo cách không an toàn nhưng thẩm mỹ hơn.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="929"/>
+        <location filename="../../src/config/generalconf.cpp" line="967"/>
+        <source>Capture active monitor in X11 and Windows (skip monitor selection)</source>
+        <translation>Chụp màn hình đang dùng trên X11 và Windows (bỏ qua bước chọn màn hình)</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="970"/>
+        <source>Automatically capture the monitor where the cursor is located instead of showing the monitor selection dialog. This feature is not supported on macOS and Wayland.</source>
+        <translation>Tự động chụp màn hình đang có con trỏ chuột thay vì hiện hộp chọn màn hình. Không hỗ trợ trên macOS và Wayland.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="991"/>
+        <source>Use native fullscreen for capture overlay</source>
+        <translation>Dùng toàn màn hình gốc cho lớp chụp</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="993"/>
+        <source>Use macOS native fullscreen mode for the capture overlay. When disabled (default), the overlay avoids the fullscreen desktop animation.</source>
+        <translation>Dùng chế độ toàn màn hình gốc của macOS cho lớp chụp. Khi tắt (mặc định), lớp chụp tránh hiệu ứng chuyển sang màn hình toàn màn hình.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="1014"/>
+        <source>Use legacy X11 screenshot method</source>
+        <translation>Dùng cách chụp X11 cũ</translation>
+    </message>
+    <message>
         <source>Capture active monitor (skip monitor selection)</source>
-        <translation>Chụp màn hình đang hoạt động (bỏ quả bước chọn màn hình)</translation>
+        <translation type="vanished">Chụp màn hình đang hoạt động (bỏ quả bước chọn màn hình)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="931"/>
-        <source>Automatically capture the monitor where the cursor is located instead of showing the monitor selection dialog. This feature is not supported on Wayland.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/config/generalconf.cpp" line="952"/>
-        <source>Use legacy X11 screenshot method (deprecated)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/config/generalconf.cpp" line="954"/>
+        <location filename="../../src/config/generalconf.cpp" line="1016"/>
         <source>Bypass the freedesktop portal and use Qt&apos;s native X11 screen capture. Enable this if your window manager lacks xdg-desktop-portal (e.g. xmonad, i3). Only effective on X11; ignored on Wayland.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bỏ qua freedesktop portal và dùng cách chụp X11 gốc của Qt. Bật nếu trình quản lý cửa sổ không có xdg-desktop-portal (vd xmonad, i3). Chỉ có tác dụng trên X11; bỏ qua trên Wayland.</translation>
     </message>
 </context>
 <context>
@@ -1640,49 +1936,41 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="14"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="116"/>
         <source>About</source>
         <translation>Giới thiệu về</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="26"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="117"/>
         <source>Icon</source>
         <translation>Biểu tượng</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="43"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="118"/>
         <source>License</source>
         <translation>Giấy phép</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="56"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="119"/>
         <source>GPLv3+</source>
         <translation>GPLv3+</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="89"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="120"/>
         <source>Version</source>
         <translation>Phiên bản</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="102"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="121"/>
         <source>Zshot v</source>
         <translation>Zshot v</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="115"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="122"/>
         <source>OS Info</source>
         <translation>Thông tin OS</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="128"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="123"/>
         <source>Copy Info</source>
         <translation>Sao chép thông tin</translation>
     </message>
@@ -1793,10 +2081,18 @@ Vui lòng xử lí chúng thủ công trong tệp cấu hình.</translation>
 <context>
     <name>MonitorPreview</name>
     <message>
-        <location filename="../../src/utils/monitorpreview.cpp" line="31"/>
+        <location filename="../../src/utils/monitorpreview.cpp" line="45"/>
+        <source>Monitor %1: %2
+Click or press %1 to select</source>
+        <translation>Màn hình %1: %2
+Nhấp hoặc nhấn %1 để chọn</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/monitorpreview.cpp" line="48"/>
         <source>Monitor %1: %2
 Click to select</source>
-        <translation type="unfinished"></translation>
+        <translation>Màn hình %1: %2
+Nhấp để chọn</translation>
     </message>
 </context>
 <context>
@@ -1841,42 +2137,42 @@ Click to select</source>
 <context>
     <name>PinWidget</name>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="282"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="278"/>
         <source>Context menu</source>
         <translation>Menu ngữ cảnh</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="284"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="280"/>
         <source>Copy to clipboard</source>
         <translation>Sao chép vào bộ nhớ tạm</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="291"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="287"/>
         <source>Save to file</source>
         <translation>Lưu thành tệp tin</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="298"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="294"/>
         <source>Rotate Right</source>
         <translation>Xoay phải</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="303"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="299"/>
         <source>Rotate Left</source>
         <translation>Xoay trái</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="308"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="304"/>
         <source>Increase Opacity</source>
         <translation>Tăng độ mờ nhạt</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="315"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="311"/>
         <source>Decrease Opacity</source>
         <translation>Giảm độ mờ nhạt</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="322"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="318"/>
         <source>Close</source>
         <translation>Đóng</translation>
     </message>
@@ -1901,14 +2197,12 @@ Click to select</source>
 <context>
     <name>PrimaryInstanceWidget</name>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/primaryinstancewidget.cpp" line="21"/>
         <source>Primary instance</source>
-        <translation>Ví dụ chính</translation>
+        <translation type="vanished">Ví dụ chính</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/primaryinstancewidget.cpp" line="22"/>
         <source>&lt;b&gt;Primary instance.&lt;/b&gt; Messages received from secondaries:</source>
-        <translation>&lt;b&gt;Phiên bản chính.&lt;/b&gt; Tin nhắn nhận được từ phiên bản phụ:</translation>
+        <translation type="vanished">&lt;b&gt;Phiên bản chính.&lt;/b&gt; Tin nhắn nhận được từ phiên bản phụ:</translation>
     </message>
 </context>
 <context>
@@ -1925,24 +2219,24 @@ Click to select</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="204"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="206"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="270"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="260"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="262"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="328"/>
         <source>Capture saved to clipboard.</source>
         <translation>Đã lưu ảnh chụp vào bảng tạm.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="190"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="246"/>
         <source>Error while saving to clipboard</source>
         <translation>Xảy ra lỗi khi lưu vào bảng tạm</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="326"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="384"/>
         <source>Save screenshot</source>
         <translation>Lưu ảnh chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="358"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="416"/>
         <source>Path copied to clipboard as </source>
         <translation>Đường dẫn đã được sao chép vào bảng tạm dưới dạng </translation>
     </message>
@@ -1959,55 +2253,53 @@ Click to select</source>
         <translation type="vanished">Capture is saved and copied to the clipboard as </translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="369"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="427"/>
         <source>Save Error</source>
         <translation>Lưu lỗi</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="64"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="349"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="123"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="407"/>
         <source>Capture saved as </source>
         <translation>Đã lưu ảnh chụp dưới dạng </translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="69"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="362"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="128"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="420"/>
         <source>Error trying to save as </source>
         <translation>Lỗi khi thử lưu ảnh dưới dạng </translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="251"/>
+        <location filename="../../src/main.cpp" line="264"/>
         <source>Unable to connect via DBus</source>
         <translation>Không thể kết nối thông qua DBus</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="268"/>
+        <location filename="../../src/main.cpp" line="281"/>
         <source>Powerful yet simple to use screenshot software.</source>
         <translation>Phần mềm chụp ảnh màn hình mạnh mẽ nhưng dễ sử dụng.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="269"/>
         <source>See</source>
-        <translation>Thấy</translation>
+        <translation type="vanished">Thấy</translation>
     </message>
     <message>
         <source>Capture the entire desktop.</source>
         <translation type="vanished">Capture the entire desktop.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="275"/>
+        <location filename="../../src/main.cpp" line="288"/>
         <source>Open the capture launcher.</source>
         <translation>Mở trình chụp.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="278"/>
+        <location filename="../../src/main.cpp" line="291"/>
         <source>Start a manual capture in GUI mode.</source>
         <translation>Bắt đầu chụp thủ công ở chế độ giao diện.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="280"/>
         <source>Configure</source>
-        <translation>Cấu hình</translation>
+        <translation type="vanished">Cấu hình</translation>
     </message>
     <message>
         <source>Capture a single screen.</source>
@@ -2018,27 +2310,27 @@ Click to select</source>
         <translation type="vanished">Path where the capture will be saved</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="273"/>
+        <location filename="../../src/main.cpp" line="286"/>
         <source>Capture screenshot of all monitors at the same time.</source>
         <translation>Chụp màn hình tất cả màn hình cùng lúc.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="283"/>
+        <location filename="../../src/main.cpp" line="296"/>
         <source>Capture a screenshot of the specified monitor.</source>
         <translation>Chụp ảnh màn hình của màn hình được chỉ định.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="288"/>
+        <location filename="../../src/main.cpp" line="301"/>
         <source>Existing directory or new file to save to</source>
         <translation>Thư mục hiện có hoặc tệp mới để lưu vào</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="291"/>
+        <location filename="../../src/main.cpp" line="304"/>
         <source>Save the capture to the clipboard</source>
         <translation>Lưu ảnh chụp vào bộ nhớ tạm</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="293"/>
+        <location filename="../../src/main.cpp" line="306"/>
         <source>Pin the capture to the screen</source>
         <translation>Ghim ảnh chụp trên màn hình</translation>
     </message>
@@ -2047,116 +2339,140 @@ Click to select</source>
         <translation type="vanished">Đăng tải ảnh chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="295"/>
+        <location filename="../../src/main.cpp" line="89"/>
+        <source>Screenshot aborted.</source>
+        <translation>Đã huỷ chụp màn hình.</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="282"/>
+        <source>See zshot --help.</source>
+        <translation>Xem zshot --help.</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="293"/>
+        <source>Configure Zshot.</source>
+        <translation>Cấu hình Zshot.</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="311"/>
         <source>Delay time in milliseconds</source>
         <translation>Thời gian trễ tính bằng mili giây</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="300"/>
+        <location filename="../../src/main.cpp" line="316"/>
         <source>Repeat screenshot with previously selected region</source>
         <translation>Lặp lại ảnh chụp màn hình với vùng đã chọn trước đó</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="303"/>
+        <location filename="../../src/main.cpp" line="319"/>
         <source>Screenshot region to select</source>
         <translation>Vùng ảnh chụp để chọn</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="306"/>
+        <location filename="../../src/main.cpp" line="322"/>
         <source>Set the filename pattern</source>
         <translation>Đặt mẫu tên tệp</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="310"/>
+        <location filename="../../src/main.cpp" line="326"/>
         <source>Accept capture as soon as a selection is made</source>
         <translation>Chấp nhận chụp ngay khi lựa chọn được thực hiện</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="312"/>
+        <location filename="../../src/main.cpp" line="328"/>
         <source>Enable or disable the trayicon</source>
         <translation>Bật hoặc tắt biểu tượng trong khay</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="316"/>
+        <location filename="../../src/main.cpp" line="332"/>
         <source>Enable or disable run at startup</source>
         <translation>Bật hoặc tắt chạy khi khởi động</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="320"/>
+        <location filename="../../src/main.cpp" line="336"/>
         <source>Enable or disable the notifications</source>
         <translation>Bật hoặc tắt thông báo</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="323"/>
+        <location filename="../../src/main.cpp" line="339"/>
         <source>Check the configuration for errors</source>
         <translation>Kiểm tra cấu hình để tim lỗi</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="326"/>
+        <location filename="../../src/main.cpp" line="342"/>
         <source>Show the help message in the capture mode</source>
         <translation>Hiển thị ô trợ giúp khi ở chế độ chụp</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="329"/>
+        <location filename="../../src/main.cpp" line="345"/>
         <source>Define the main UI color</source>
         <translation>Chọn màu chính cho giao diện</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="333"/>
+        <location filename="../../src/main.cpp" line="349"/>
         <source>Define the contrast UI color</source>
         <translation>Chọn màu sắc tương phản cho giao diện</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="336"/>
+        <location filename="../../src/main.cpp" line="352"/>
         <source>Print raw PNG capture</source>
         <translation>In ảnh chụp PNG gốc</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="339"/>
+        <location filename="../../src/main.cpp" line="355"/>
         <source>Print geometry of the selection in the format WxH+X+Y. Does nothing if raw is specified</source>
         <translation>In thông số của vùng chọn theo định dạng WxH+X+Y. Không thực hiện gì nếu đã chọn chế độ raw</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="343"/>
+        <location filename="../../src/main.cpp" line="359"/>
         <source>Define the screen to capture (starting from 0)</source>
         <translation>Chọn màn hình cần chụp (bắt đầu từ 0)</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="349"/>
+        <location filename="../../src/main.cpp" line="365"/>
         <source>Interactively select and edit the screenshot region</source>
-        <translation type="unfinished"></translation>
+        <translation>Chọn và chỉnh vùng chụp trực tiếp</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="366"/>
+        <location filename="../../src/main.cpp" line="382"/>
         <source>Invalid delay, it must be a number greater than 0</source>
         <translation>Độ trễ không hợp lệ, nó cần phải là một con số lớn hơn 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="369"/>
+        <location filename="../../src/main.cpp" line="385"/>
         <source>Invalid region, use &apos;WxH+X+Y&apos; or &apos;all&apos; or &apos;screen0/screen1/...&apos;.</source>
         <translation>Vùng không hợp lệ, sử dụng &apos;WxH+X+Y&apos; hoặc &apos;all&apos; hoặc &apos;screen0/screen1/...&apos;.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="382"/>
+        <location filename="../../src/main.cpp" line="398"/>
         <source>Invalid path, must be an existing directory or a new file in an existing directory</source>
         <translation>Đường dẫn không hợp lệ, phải là một thư mục hiện có hoặc một tệp mới trong một thư mục hiện có</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="617"/>
+        <source>The &apos;screen&apos; command does not support &apos;--region screen&lt;N&gt;&apos;.
+See zshot --help.
+</source>
+        <translation>Lệnh &apos;screen&apos; không hỗ trợ &apos;--region screen&lt;N&gt;&apos;.
+Xem zshot --help.
+</translation>
     </message>
     <message>
         <source>Define the screen to capture</source>
         <translation type="vanished">Define the screen to capture</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="344"/>
+        <location filename="../../src/main.cpp" line="360"/>
         <source>default: screen containing the cursor</source>
         <translation>mặc định: màn hình chứa con trỏ chuột</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="345"/>
+        <location filename="../../src/main.cpp" line="361"/>
         <source>Screen number</source>
         <translation>Số màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="357"/>
+        <location filename="../../src/main.cpp" line="373"/>
         <source>Invalid color, this flag supports the following formats:
 - #RGB (each of R, G, and B is a single hex digit)
 - #RRGGBB
@@ -2177,7 +2493,7 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">Invalid delay, it must be higher than 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="368"/>
+        <location filename="../../src/main.cpp" line="384"/>
         <source>Invalid screen number, it must be non negative</source>
         <translation>Số màn hình không hợp lệ, nó cần phải là một số không âm</translation>
     </message>
@@ -2186,7 +2502,7 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">Invalid path, it must be a real path in the system</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="395"/>
+        <location filename="../../src/main.cpp" line="411"/>
         <source>Invalid value, it must be defined as &apos;true&apos; or &apos;false&apos;</source>
         <translation>Giá trị không hợp lệ, phải được định nghĩa là &apos;true&apos; (đúng) hoặc &apos;false&apos; (sai)</translation>
     </message>
@@ -2243,17 +2559,17 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation>Mặc định, Zshot sẽ chạy ngầm và hiển thị biểu tượng ở khay hệ thống để cấu hình.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="83"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="89"/>
         <source>Hello, I&apos;m here! Click icon in the tray to take a screenshot or click with a right button to see more options.</source>
         <translation>Chào bạn, tôi ở đây nè! Nhấp vào biểu tượng trong khay để chụp ảnh màn hình hoặc nhấp bằng nút phải để xem thêm tùy chọn.</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="168"/>
+        <location filename="../../src/core/flameshot.cpp" line="220"/>
         <source>Requested screen exceeds screen count</source>
         <translation>Yêu cầu màn hình vượt quá số lượng hiện có</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="418"/>
+        <location filename="../../src/core/flameshot.cpp" line="541"/>
         <source>Full screen screenshot pinned to screen</source>
         <translation>Ảnh chụp toàn màn hình đã ghim vào màn hình</translation>
     </message>
@@ -2306,27 +2622,27 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">Delete current tool</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="208"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="209"/>
         <source>Quit capture</source>
         <translation>Thoát chụp</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="224"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="225"/>
         <source>Screenshot history</source>
         <translation>Lịch sử chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="219"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="220"/>
         <source>Capture screen</source>
         <translation>Chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="233"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
         <source>Show color picker</source>
         <translation>Hiện trình chọn màu</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="235"/>
         <source>Change the tool&apos;s size</source>
         <translation>Thay đổi kích cỡ công cụ</translation>
     </message>
@@ -2335,6 +2651,7 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">Change the tool&apos;s thickness</translation>
     </message>
     <message>
+        <location filename="../../src/main.cpp" line="309"/>
         <source>Put the capture on the background set in the config</source>
         <translation>Đặt ảnh chụp lên nền đã cấu hình</translation>
     </message>
@@ -2409,141 +2726,148 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">Gợi ý: hãy thử thiết lập biến môi trường XDG_CURRENT_DESKTOP.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="61"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="65"/>
         <source>Could not locate the `org.freedesktop.portal.Desktop` service</source>
-        <translation type="unfinished"></translation>
+        <translation>Không tìm thấy dịch vụ `org.freedesktop.portal.Desktop`</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="109"/>
-        <source>Screenshot portal timed out after 30 seconds</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="132"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="176"/>
         <source>FreeDesktop portal screenshot size: %1x%2, DPR: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Kích thước ảnh chụp qua FreeDesktop portal: %1x%2, DPR: %3</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="159"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="255"/>
         <source>Capture Active Monitor is not supported on Wayland due to Wayland security model.</source>
-        <translation type="unfinished"></translation>
+        <translation>Chụp màn hình đang dùng không hỗ trợ trên Wayland do mô hình bảo mật của Wayland.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="177"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="273"/>
         <source>Screenshot already in progress, please wait for the current screenshot to complete</source>
-        <translation type="unfinished"></translation>
+        <translation>Đang chụp màn hình, vui lòng chờ lần chụp hiện tại xong</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="202"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="300"/>
         <source>Screenshot cancelled</source>
-        <translation type="unfinished"></translation>
+        <translation>Đã huỷ chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="218"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="316"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="322"/>
         <source>Unable to get current screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Không xác định được màn hình hiện tại</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="237"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="243"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="299"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="304"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="198"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="221"/>
         <source>Unable to capture screen</source>
         <translation>Không thể chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="373"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="150"/>
+        <source>The `org.freedesktop.portal.Screenshot` request failed: %1</source>
+        <translation>Yêu cầu `org.freedesktop.portal.Screenshot` thất bại: %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/screengrabber.cpp" line="163"/>
+        <source>The xdg-desktop-portal backend did not respond If you are on wayland make sure an xdg-desktop-portal backend for your desktop is installed and properly configured.
+ 
+If on X11 enable Legacy X11 method in the General Settings</source>
+        <translation>Backend xdg-desktop-portal không phản hồi. Nếu dùng Wayland, hãy chắc chắn đã cài và cấu hình đúng một backend xdg-desktop-portal cho môi trường desktop.
+ 
+Nếu dùng X11, hãy bật cách chụp X11 cũ trong Cài đặt › Chung</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/screengrabber.cpp" line="212"/>
+        <source>Screenshot portal unavailable, using direct X11 capture</source>
+        <translation>Không có portal chụp màn hình, dùng cách chụp X11 trực tiếp</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/screengrabber.cpp" line="451"/>
         <source>=== All Screen Information ===</source>
-        <translation type="unfinished"></translation>
+        <translation>=== Thông tin tất cả màn hình ===</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="376"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="551"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="454"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="737"/>
         <source>Screen %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Màn hình %1: %2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="377"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="455"/>
         <source>  Logical geometry: %1x%2+%3+%4</source>
-        <translation type="unfinished"></translation>
+        <translation>  Kích thước logic: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="382"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="460"/>
         <source>  DPR: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>  DPR: %1</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="488"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="674"/>
         <source>Total logical dimensions: %1x%2 (min: %3,%4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tổng kích thước logic: %1x%2 (nhỏ nhất: %3,%4)</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="493"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="679"/>
         <source>Screenshot dimensions: %1x%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Kích thước ảnh chụp: %1x%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="509"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="695"/>
         <source>Screenshot scale factors: X=%1 Y=%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Hệ số tỉ lệ ảnh chụp: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="542"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="728"/>
         <source>Calculated crop position for mixed DPI: X=%1 Y=%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Vị trí cắt tính cho DPI hỗn hợp: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="552"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="738"/>
         <source>  Logical geometry: %1x%2+%3+%4 DPR: %5</source>
-        <translation type="unfinished"></translation>
+        <translation>  Kích thước logic: %1x%2+%3+%4 DPR: %5</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="558"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="744"/>
         <source>  Crop rect in screenshot: %1x%2+%3+%4</source>
-        <translation type="unfinished"></translation>
+        <translation>  Vùng cắt trong ảnh chụp: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="571"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="757"/>
         <source>Crop rect is empty, returning full screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>Vùng cắt rỗng, trả về toàn bộ ảnh chụp</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="587"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="773"/>
         <source>Scaling screenshot to: %1 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Đổi tỉ lệ ảnh chụp thành: %1 %2</translation>
     </message>
 </context>
 <context>
     <name>SecondaryInstanceWidget</name>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="26"/>
         <source>Secondary instance</source>
-        <translation>Phiên bản phụ</translation>
+        <translation type="vanished">Phiên bản phụ</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="27"/>
         <source>&lt;b&gt;Secondary instance.&lt;/b&gt; Send message to primary:</source>
-        <translation>&lt;b&gt;Phiên bản phụ.&lt;/b&gt; Gửi tin nhắn tới phiên bản chính:</translation>
+        <translation type="vanished">&lt;b&gt;Phiên bản phụ.&lt;/b&gt; Gửi tin nhắn tới phiên bản chính:</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="29"/>
         <source>Type something here...</source>
-        <translation>Nhập nội dung nào đó vào đây...</translation>
+        <translation type="vanished">Nhập nội dung nào đó vào đây...</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="31"/>
         <source>&amp;Send</source>
-        <translation>&amp;Gửi</translation>
+        <translation type="vanished">&amp;Gửi</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="54"/>
         <source>Error sending message</source>
-        <translation>Lỗi gửi tin nhắn</translation>
+        <translation type="vanished">Lỗi gửi tin nhắn</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="55"/>
         <source>The message &apos;%1&apos; could not be sent to the primary.</source>
-        <translation>Không thể gửi tin nhắn &apos;%1&apos; tới địa chỉ chính.</translation>
+        <translation type="vanished">Không thể gửi tin nhắn &apos;%1&apos; tới địa chỉ chính.</translation>
     </message>
 </context>
 <context>
@@ -2582,8 +2906,8 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation>Nhấn Esc để hủy hoặc Phím cách để vô hiệu hóa phím tắt.</translation>
     </message>
     <message>
-        <location filename="../../src/config/setshortcutwidget.cpp" line="50"/>
-        <location filename="../../src/config/setshortcutwidget.cpp" line="55"/>
+        <location filename="../../src/config/setshortcutwidget.cpp" line="49"/>
+        <location filename="../../src/config/setshortcutwidget.cpp" line="53"/>
         <source>Zshot must be restarted for changes to take effect.</source>
         <translation>Cần khởi động lại Zshot để những thay đổi có hiệu lực.</translation>
     </message>
@@ -2706,55 +3030,60 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation>Hủy lựa chọn hiện tại</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="268"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="206"/>
+        <source>Close Active Pinned Window</source>
+        <translation>Đóng cửa sổ ghim đang chọn</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="269"/>
         <source>It seems, that Windows forces to open its screenshot tool when the &apos;Print Screen&apos; key is pressed. Would you like to disable this so that Zshot can use the &apos;Print Screen&apos; key?</source>
-        <translation type="unfinished"></translation>
+        <translation>Có vẻ Windows luôn mở công cụ chụp màn hình của nó khi nhấn phím &apos;Print Screen&apos;. Bạn có muốn tắt việc này để Zshot dùng được phím &apos;Print Screen&apos; không?</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="273"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="274"/>
         <source>Zshot must be restarted for changes to take effect.</source>
-        <translation type="unfinished">Cần khởi động lại Zshot để những thay đổi có hiệu lực.</translation>
+        <translation>Cần khởi động lại Zshot để những thay đổi có hiệu lực.</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="278"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="279"/>
         <source>No, don&apos;t ask again</source>
-        <translation type="unfinished"></translation>
+        <translation>Không, đừng hỏi lại</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="286"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="333"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="343"/>
-        <source>The registry could not be changed!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="317"/>
-        <source>Register Zshot as MS-SCREENCLIP application (administrator privileges required)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="321"/>
-        <source>After registering, you can select Zshot as the default screenshot application in Windows Settings.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="287"/>
         <location filename="../../src/config/shortcutswidget.cpp" line="334"/>
         <location filename="../../src/config/shortcutswidget.cpp" line="344"/>
+        <source>The registry could not be changed!</source>
+        <translation>Không đổi được registry!</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="318"/>
+        <source>Register Zshot as MS-SCREENCLIP application (administrator privileges required)</source>
+        <translation>Đăng ký Zshot làm ứng dụng MS-SCREENCLIP (cần quyền quản trị)</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="322"/>
+        <source>After registering, you can select Zshot as the default screenshot application in Windows Settings.</source>
+        <translation>Sau khi đăng ký, bạn có thể chọn Zshot làm ứng dụng chụp màn hình mặc định trong Cài đặt Windows.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="335"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="345"/>
         <source>You may start Zshot as administrator ONCE and try again!</source>
-        <translation type="unfinished"></translation>
+        <translation>Hãy chạy Zshot với quyền quản trị MỘT LẦN rồi thử lại!</translation>
     </message>
     <message>
         <source>Delete current tool</source>
         <translation type="obsolete">Delete current tool</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="213"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="222"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="214"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="223"/>
         <source>Capture screen</source>
         <translation>Chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="215"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="216"/>
         <source>Screenshot history</source>
         <translation>Lịch sử chụp màn hình</translation>
     </message>
@@ -2838,92 +3167,114 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
 <context>
     <name>StrftimeChooserWidget</name>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="44"/>
         <source>Century (00-99)</source>
-        <translation type="vanished">Thế kỉ (00-99)</translation>
+        <translation>Thế kỉ (00-99)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="45"/>
         <source>Year (00-99)</source>
-        <translation type="vanished">Năm - ngắn gọn (00-99)</translation>
+        <translation>Năm - ngắn gọn (00-99)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="46"/>
         <source>Year (2000)</source>
-        <translation type="vanished">Năm - đầy đủ (2000)</translation>
+        <translation>Năm - đầy đủ (2000)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="49"/>
         <source>Month Name (jan)</source>
-        <translation type="vanished">Tên tháng - ngắn gọn (jan)</translation>
+        <translation>Tên tháng - ngắn gọn (jan)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="50"/>
         <source>Month Name (january)</source>
-        <translation type="vanished">Tên tháng - đầy đủ (january)</translation>
+        <translation>Tên tháng - đầy đủ (january)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="52"/>
         <source>Month (01-12)</source>
-        <translation type="vanished">Tháng (01-12)</translation>
+        <translation>Tháng (01-12)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="53"/>
         <source>Week Day (1-7)</source>
-        <translation type="vanished">Ngày trong tuần (1-7)</translation>
+        <translation>Ngày trong tuần (1-7)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="54"/>
         <source>Week (01-53)</source>
-        <translation type="vanished">Tuần (01-53)</translation>
+        <translation>Tuần (01-53)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="57"/>
         <source>Day Name (mon)</source>
-        <translation type="vanished">Thứ - ngắn gọn (mon)</translation>
+        <translation>Thứ - ngắn gọn (mon)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="58"/>
         <source>Day Name (monday)</source>
-        <translation type="vanished">Thứ - đầy đủ (monday)</translation>
+        <translation>Thứ - đầy đủ (monday)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="60"/>
         <source>Day (01-31)</source>
-        <translation type="vanished">Ngày (01-31)</translation>
+        <translation>Ngày (01-31)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="61"/>
         <source>Day of Month (1-31)</source>
-        <translation type="vanished">Day trong tháng (1-31)</translation>
+        <translation>Day trong tháng (1-31)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="62"/>
         <source>Day (001-366)</source>
-        <translation type="vanished">Ngày trong năm (001-366)</translation>
+        <translation>Ngày trong năm (001-366)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="68"/>
         <source>Hour (00-23)</source>
-        <translation type="vanished">Giờ - định dạng 24h (00-23)</translation>
+        <translation>Giờ - định dạng 24h (00-23)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="69"/>
         <source>Hour (01-12)</source>
-        <translation type="vanished">Giờ - định dạng 12h (01-12)</translation>
+        <translation>Giờ - định dạng 12h (01-12)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="70"/>
         <source>Minute (00-59)</source>
-        <translation type="vanished">Phút (00-59)</translation>
+        <translation>Phút (00-59)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="71"/>
         <source>Second (00-59)</source>
-        <translation type="vanished">Giây (00-59)</translation>
+        <translation>Giây (00-59)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="74"/>
         <source>Full Date (%m/%d/%y)</source>
-        <translation type="vanished">Tháng/ngày/năm (%m/%d/%y)</translation>
+        <translation>Tháng/ngày/năm (%m/%d/%y)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="76"/>
         <source>Full Date (%Y-%m-%d)</source>
-        <translation type="vanished">Năm-tháng-ngày (%Y-%m-%d)</translation>
+        <translation>Năm-tháng-ngày (%Y-%m-%d)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="77"/>
         <source>Full Date (%d-%m-%Y)</source>
-        <translation type="vanished">Ngày đầy đủ (%d-%m-%Y)</translation>
+        <translation>Ngày đầy đủ (%d-%m-%Y)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="65"/>
         <source>Time (%H-%M-%S)</source>
-        <translation type="vanished">Giờ-phút-giây (%H-%M-%S)</translation>
+        <translation>Giờ-phút-giây (%H-%M-%S)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="66"/>
         <source>Time (%H-%M)</source>
-        <translation type="vanished">Giờ-phút (%H-%M)</translation>
+        <translation>Giờ-phút (%H-%M)</translation>
     </message>
 </context>
 <context>
@@ -2931,7 +3282,7 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
     <message>
         <location filename="../../src/utils/systemnotification.cpp" line="43"/>
         <source>No DBus System Notification service found</source>
-        <translation type="unfinished"></translation>
+        <translation>Không tìm thấy dịch vụ thông báo hệ thống qua DBus</translation>
     </message>
     <message>
         <location filename="../../src/utils/systemnotification.cpp" line="51"/>
@@ -2942,37 +3293,37 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
 <context>
     <name>TextConfig</name>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="45"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="47"/>
         <source>StrikeOut</source>
         <translation>Đường gạch xóa</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="54"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="56"/>
         <source>Underline</source>
         <translation>Gạch chân</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="63"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="65"/>
         <source>Bold</source>
         <translation>Bôi đen</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="72"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="74"/>
         <source>Italic</source>
         <translation>In nghiêng</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="82"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="84"/>
         <source>Left Align</source>
         <translation>Căn trái</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="91"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="93"/>
         <source>Center Align</source>
         <translation>Căn giữa</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="100"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="102"/>
         <source>Right Align</source>
         <translation>Căn phải</translation>
     </message>
@@ -2990,12 +3341,12 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
 <context>
     <name>TextTool</name>
     <message>
-        <location filename="../../src/tools/text/texttool.cpp" line="73"/>
+        <location filename="../../src/tools/text/texttool.cpp" line="97"/>
         <source>Text</source>
         <translation>Văn Bản</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/texttool.cpp" line="97"/>
+        <location filename="../../src/tools/text/texttool.cpp" line="121"/>
         <source>Add text to your capture</source>
         <translation>Thêm kí tự vào ảnh chụp của bạn</translation>
     </message>
@@ -3003,70 +3354,72 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
 <context>
     <name>TrayIcon</name>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="112"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="118"/>
         <source>&amp;Take Screenshot</source>
         <translation>&amp;Chụp ảnh màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="133"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="139"/>
         <source>&amp;Open Launcher</source>
         <translation>&amp;Mở trình khởi chạy</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="138"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="144"/>
         <source>&amp;Configuration</source>
         <translation>&amp;Cấu hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="143"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="149"/>
         <source>&amp;About</source>
         <translation>&amp;Về chúng tôi</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="150"/>
-        <location filename="../../src/widgets/trayicon.cpp" line="237"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="156"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="283"/>
         <source>Check for updates</source>
         <translation>Kiểm tra các bản cập nhật</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="162"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="168"/>
         <source>Download version %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tải phiên bản %1</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="250"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="296"/>
         <source>Select Screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Chọn màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="266"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="312"/>
         <source>Monitor %1: %2 (%3x%4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Màn hình %1: %2 (%3x%4)</translation>
     </message>
     <message>
         <source>New version %1 is available</source>
         <translation type="vanished">Đã có phiên bản mới %1</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="176"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="182"/>
         <source>&amp;Quit</source>
         <translation>&amp;Thoát</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="181"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="187"/>
         <source>&amp;Latest Uploads</source>
         <translation>&amp;Tải lên mới nhất</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="187"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="193"/>
         <source>&amp;Open Save Path</source>
         <translation>&amp;Mở đường dẫn lưu</translation>
     </message>
     <message>
+        <location filename="../../src/widgets/trayicon.cpp" line="201"/>
         <source>&amp;Beautify the clipboard image</source>
         <translation>&amp;Làm đẹp ảnh trong clipboard</translation>
     </message>
     <message>
+        <location filename="../../src/widgets/trayicon.cpp" line="206"/>
         <source>The clipboard has no image to beautify.</source>
         <translation>Clipboard không có ảnh để làm đẹp.</translation>
     </message>
@@ -3078,34 +3431,45 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">UI Color Editor</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="89"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="104"/>
         <source>Change the color moving the selectors and see the changes in the preview buttons.</source>
         <translation>Thay đổi màu sắc bằng cách di chuyển các thanh chọn và xem sự thay đổi trong các nút xem trước.</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="100"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="115"/>
         <source>Select a Button to modify it</source>
         <translation>Chọn nút cần sửa đổi</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="110"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="125"/>
         <source>Main Color</source>
         <translation>Màu chính</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="114"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="129"/>
         <source>Click on this button to set the edition mode of the main color.</source>
         <translation>Nhấn vào nút này để chỉnh sửa màu chính của giao diện.</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="125"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="140"/>
         <source>Contrast Color</source>
         <translation>Màu tương phản</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="130"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="145"/>
         <source>Click on this button to set the edition mode of the contrast color.</source>
         <translation>Nhấn vào nút này để thay đổi màu tương phản.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/uicoloreditor.cpp" line="169"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="196"/>
+        <source>Hex for Main Color</source>
+        <translation>Mã hex của màu chính</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/uicoloreditor.cpp" line="201"/>
+        <source>Hex for Contrast Color</source>
+        <translation>Mã hex của màu tương phản</translation>
     </message>
 </context>
 <context>
@@ -3233,391 +3597,140 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
     <message>
         <location filename="../../src/config/visualseditor.cpp" line="101"/>
         <source>UI language</source>
-        <translation type="unfinished"></translation>
+        <translation>Ngôn ngữ giao diện</translation>
     </message>
     <message>
         <location filename="../../src/config/visualseditor.cpp" line="141"/>
         <source>Configuration</source>
-        <translation type="unfinished">Cấu hình</translation>
+        <translation>Cấu hình</translation>
     </message>
     <message>
         <location filename="../../src/config/visualseditor.cpp" line="142"/>
         <source>Zshot must be restarted to apply these changes!</source>
-        <translation type="unfinished"></translation>
+        <translation>Cần khởi động lại Zshot để áp dụng các thay đổi này!</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorDialog</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.cpp" line="63"/>
         <source>Pick</source>
-        <translation>Chọn</translation>
+        <translation type="vanished">Chọn</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorPalette</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette.cpp" line="422"/>
         <source>Unnamed</source>
-        <translation>Không tên</translation>
+        <translation type="vanished">Không tên</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorPaletteModel</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_model.cpp" line="55"/>
         <source>Unnamed</source>
-        <translation>Không tên</translation>
+        <translation type="vanished">Không tên</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_model.cpp" line="130"/>
         <source>%1 (%2 colors)</source>
-        <translation>%1 (%2 màu)</translation>
+        <translation type="vanished">%1 (%2 màu)</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorPaletteWidget</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="64"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="231"/>
         <source>Open a new palette from file</source>
-        <translation>Mở một bảng màu mới từ tệp</translation>
+        <translation type="vanished">Mở một bảng màu mới từ tệp</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="75"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="234"/>
         <source>Create a new palette</source>
-        <translation>Tạo một bảng màu mới</translation>
+        <translation type="vanished">Tạo một bảng màu mới</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="86"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="237"/>
         <source>Duplicate the current palette</source>
-        <translation>Nhân đôi bảng màu hiện tại</translation>
+        <translation type="vanished">Nhân đôi bảng màu hiện tại</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="170"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="240"/>
         <source>Delete the current palette</source>
-        <translation>Xóa bảng màu hiện tại</translation>
+        <translation type="vanished">Xóa bảng màu hiện tại</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="181"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="243"/>
         <source>Revert changes to the current palette</source>
-        <translation>Đặt lại các thay đổi của bảng màu hiện tại</translation>
+        <translation type="vanished">Đặt lại các thay đổi của bảng màu hiện tại</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="192"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="246"/>
         <source>Save changes to the current palette</source>
-        <translation>Lưu lại thay đối của bảng màu hiện tại</translation>
+        <translation type="vanished">Lưu lại thay đối của bảng màu hiện tại</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="216"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="249"/>
         <source>Add a color to the palette</source>
-        <translation>Thêm màu vào bảng màu</translation>
+        <translation type="vanished">Thêm màu vào bảng màu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="227"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="252"/>
         <source>Remove the selected color from the palette</source>
-        <translation>Gỡ bỏ màu đang chọn trong bảng màu</translation>
+        <translation type="vanished">Gỡ bỏ màu đang chọn trong bảng màu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="181"/>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="196"/>
         <source>New Palette</source>
-        <translation>Bảng màu mới</translation>
+        <translation type="vanished">Bảng màu mới</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="182"/>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="197"/>
         <source>Name</source>
-        <translation>Tên</translation>
+        <translation type="vanished">Tên</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="223"/>
         <source>GIMP Palettes (*.gpl)</source>
-        <translation>Bảng màu GIMP (*.gpl)</translation>
+        <translation type="vanished">Bảng màu GIMP (*.gpl)</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="224"/>
         <source>Palette Image (%1)</source>
-        <translation>Ảnh bảng màu (%1)</translation>
+        <translation type="vanished">Ảnh bảng màu (%1)</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="225"/>
         <source>All Files (*)</source>
-        <translation>Mọi tập tin (*)</translation>
+        <translation type="vanished">Mọi tập tin (*)</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="226"/>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="239"/>
         <source>Open Palette</source>
-        <translation>Mở bảng màu</translation>
+        <translation type="vanished">Mở bảng màu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="240"/>
         <source>Failed to load the palette file
 %1</source>
-        <translation>Không thể tải được tệp bảng màu
+        <translation type="vanished">Không thể tải được tệp bảng màu
 %1</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::GradientEditor</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_editor.cpp" line="321"/>
         <source>Add Color</source>
-        <translation>Thêm màu</translation>
+        <translation type="vanished">Thêm màu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_editor.cpp" line="330"/>
         <source>Remove Color</source>
-        <translation>Loại bỏ màu</translation>
+        <translation type="vanished">Loại bỏ màu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_editor.cpp" line="338"/>
         <source>Edit Color...</source>
-        <translation>Chỉnh sửa màu...</translation>
+        <translation type="vanished">Chỉnh sửa màu...</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::GradientListModel</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_list_model.cpp" line="215"/>
         <source>%1 (%2 colors)</source>
-        <translation>%1 (%2 màu)</translation>
+        <translation type="vanished">%1 (%2 màu)</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::Swatch</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/swatch.cpp" line="855"/>
         <source>Clear Color</source>
-        <translation>Xóa màu</translation>
+        <translation type="vanished">Xóa màu</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/swatch.cpp" line="864"/>
         <source>%1 (%2)</source>
-        <translation>%1 (%2)</translation>
-    </message>
-</context>
-<context>
-    <name>BackgroundEditor</name>
-    <message>
-        <source>Auto</source>
-        <comment>output ratio</comment>
-        <translation>Auto</translation>
-    </message>
-    <message>
-        <source>Output ratio</source>
-        <translation>Tỉ lệ khung</translation>
-    </message>
-    <message>
-        <source>Auto</source>
-        <translation>Tự động</translation>
-    </message>
-    <message>
-        <source>Background</source>
-        <translation>Nền</translation>
-    </message>
-    <message>
-        <source>Wallpaper</source>
-        <translation>Hình nền</translation>
-    </message>
-    <message>
-        <source>Gradient</source>
-        <translation>Chuyển sắc</translation>
-    </message>
-    <message>
-        <source>Color</source>
-        <translation>Màu</translation>
-    </message>
-    <message>
-        <source>Image</source>
-        <translation>Ảnh</translation>
-    </message>
-    <message>
-        <source>Show all</source>
-        <translation>Xem tất cả</translation>
-    </message>
-    <message>
-        <source>Show less</source>
-        <translation>Thu gọn</translation>
-    </message>
-    <message>
-        <source>Average color of the capture edges</source>
-        <translation>Màu trung bình ở mép ảnh chụp</translation>
-    </message>
-    <message>
-        <source>Transparent</source>
-        <translation>Trong suốt</translation>
-    </message>
-    <message>
-        <source>Choose color...</source>
-        <translation>Chọn màu…</translation>
-    </message>
-    <message>
-        <source>Choose a color</source>
-        <translation>Chọn màu</translation>
-    </message>
-    <message>
-        <source>Drop images here or</source>
-        <translation>Kéo ảnh vào đây hoặc</translation>
-    </message>
-    <message>
-        <source>choose from the computer</source>
-        <translation>chọn từ máy tính</translation>
-    </message>
-    <message>
-        <source>Images are kept in the library for next time</source>
-        <translation>Ảnh được lưu vào thư viện, lần sau vẫn còn</translation>
-    </message>
-    <message>
-        <source>Adjustments</source>
-        <translation>Điều chỉnh</translation>
-    </message>
-    <message>
-        <source>Padding</source>
-        <translation>Lề</translation>
-    </message>
-    <message>
-        <source>Corner radius</source>
-        <translation>Bo góc</translation>
-    </message>
-    <message>
-        <source>Shadow</source>
-        <translation>Đổ bóng</translation>
-    </message>
-    <message>
-        <source>Background blur</source>
-        <translation>Làm mờ nền</translation>
-    </message>
-    <message>
-        <source>Border</source>
-        <translation>Viền</translation>
-    </message>
-    <message>
-        <source>Border color</source>
-        <translation>Màu viền</translation>
-    </message>
-    <message>
-        <source>Add background images</source>
-        <translation>Thêm ảnh nền</translation>
-    </message>
-    <message>
-        <source>Images</source>
-        <translation>Ảnh</translation>
-    </message>
-    <message>
-        <source>Unable to add %1 to the image library</source>
-        <translation>Không thêm được %1 vào thư viện ảnh</translation>
-    </message>
-    <message>
-        <source>Add</source>
-        <translation>Thêm</translation>
-    </message>
-    <message>
-        <source>Add images from the computer</source>
-        <translation>Thêm ảnh từ máy tính</translation>
-    </message>
-    <message>
-        <source>%1 wallpapers · %2</source>
-        <translation>%1 hình có sẵn · %2</translation>
-    </message>
-    <message>
-        <source>%1 wallpapers</source>
-        <translation>%1 hình có sẵn</translation>
-    </message>
-</context>
-<context>
-    <name>BackgroundWindow</name>
-    <message>
-        <source>Zshot - Beautify capture</source>
-        <translation>Zshot — Làm đẹp ảnh chụp</translation>
-    </message>
-    <message>
-        <source>Done</source>
-        <translation>Xong</translation>
-    </message>
-    <message>
-        <source>close</source>
-        <translation>đóng</translation>
-    </message>
-    <message>
-        <source>Pin</source>
-        <translation>Ghim</translation>
-    </message>
-    <message>
-        <source>Save</source>
-        <translation>Lưu</translation>
-    </message>
-    <message>
-        <source>Copy</source>
-        <translation>Sao chép</translation>
-    </message>
-    <message>
-        <source>copy</source>
-        <translation>sao chép</translation>
-    </message>
-    <message>
-        <source>save</source>
-        <translation>lưu</translation>
-    </message>
-    <message>
-        <source>%1 x %2 px - fit - %3%</source>
-        <translation>%1 × %2 px · Vừa khung · %3%</translation>
-    </message>
-</context>
-<context>
-    <name>BackgroundConf</name>
-    <message>
-        <source>Put every capture on this background</source>
-        <translation>Tự thêm nền cho mọi ảnh chụp</translation>
-    </message>
-    <message>
-        <source>When off, use the Beautify button (G) of the capture toolbar or the --background option</source>
-        <translation>Tắt thì dùng nút Làm đẹp nền (G) trên thanh công cụ, hoặc tham số --background</translation>
-    </message>
-    <message>
-        <source>Preview</source>
-        <translation>Xem trước</translation>
-    </message>
-</context>
-<context>
-    <name>BackgroundTool</name>
-    <message>
-        <source>Background</source>
-        <translation>Làm đẹp nền</translation>
-    </message>
-    <message>
-        <source>Put the capture on a background</source>
-        <translation>Thêm nền, bo góc, đổ bóng cho ảnh chụp</translation>
-    </message>
-</context>
-<context>
-    <name>BackgroundLibrary</name>
-    <message>
-        <source>Photo by %1</source>
-        <translation>Ảnh: %1 / Unsplash</translation>
-    </message>
-</context>
-<context>
-    <name>AnnouncementBanner</name>
-    <message>
-        <source>Announcement</source>
-        <translation>Thông báo</translation>
-    </message>
-    <message>
-        <source>Close this announcement</source>
-        <translation>Đóng thông báo này</translation>
-    </message>
-    <message>
-        <source>View details</source>
-        <translation>Xem chi tiết</translation>
+        <translation type="vanished">%1 (%2)</translation>
     </message>
 </context>
 </TS>

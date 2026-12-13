@@ -86,7 +86,7 @@ int requestCaptureAndWait(const CaptureRequest& req)
             ? AbstractLogger::Target::Default
             : AbstractLogger::Target::Default &
                 ~AbstractLogger::Target::Notification);
-        AbstractLogger::info(logTarget) << "Screenshot aborted.";
+        AbstractLogger::info(logTarget) << QObject::tr("Screenshot aborted.");
         qApp->exit(E_ABORTED);
     });
     return qApp->exec();
@@ -279,7 +279,7 @@ int main(int argc, char* argv[])
     // Add description
     parser.setDescription(
       QObject::tr("Powerful yet simple to use screenshot software."));
-    parser.setGeneralErrorMessage(QObject::tr("See") + " flameshot --help.");
+    parser.setGeneralErrorMessage(QObject::tr("See zshot --help."));
     // Arguments
     CommandArgument fullArgument(
       QStringLiteral("full"),
@@ -290,7 +290,7 @@ int main(int argc, char* argv[])
       QStringLiteral("gui"),
       QObject::tr("Start a manual capture in GUI mode."));
     CommandArgument configArgument(QStringLiteral("config"),
-                                   QObject::tr("Configure") + " flameshot.");
+                                   QObject::tr("Configure Zshot."));
     CommandArgument screenArgument(
       QStringLiteral("screen"),
       QObject::tr("Capture a screenshot of the specified monitor."));
@@ -614,9 +614,9 @@ int main(int argc, char* argv[])
         if (!region.isEmpty()) {
             if (region.startsWith("screen")) {
                 AbstractLogger::error()
-                  << "The 'screen' command does not support "
-                     "'--region screen<N>'.\n"
-                     "See flameshot --help.\n";
+                  << QObject::tr("The 'screen' command does not support "
+                                 "'--region screen<N>'.\n"
+                                 "See zshot --help.\n");
                 exit(1);
             }
             req.setInitialSelection(Region().value(region).toRect());
