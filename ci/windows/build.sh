@@ -19,6 +19,12 @@ SRC=$(pwd)
 B=$(cygpath -u "$1")
 OUT=$(cygpath -u "$2")
 VERSION=$(sed -n 's/^set(FLAMESHOT_VERSION \([0-9.]*\))/\1/p' CMakeLists.txt)
+# a cache made from another checkout cannot be reused: start the folder over
+if [ -f "$B/CMakeCache.txt" ] &&
+  ! grep -qixF "CMAKE_HOME_DIRECTORY:INTERNAL=$(cygpath -m "$SRC")" "$B/CMakeCache.txt"; then
+  echo "build folder belongs to another checkout: cleaning $B"
+  rm -rf "$B"
+fi
 mkdir -p "$B" "$OUT"
 rm -rf "$B/pkg" "$B/msix-stage"
 
