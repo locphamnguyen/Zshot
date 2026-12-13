@@ -185,6 +185,7 @@ public:
     void setAllTheButtons();
     void setToolSize(CaptureTool::Type toolType, int size);
     int toolSize(CaptureTool::Type toolType);
+    void migrateDrawThickness();
 
     // DEFAULTS
     QString filenamePatternDefault();

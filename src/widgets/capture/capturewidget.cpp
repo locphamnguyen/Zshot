@@ -1207,6 +1207,7 @@ void CaptureWidget::initContext(bool fullscreen, const CaptureRequest& req)
     m_context.color = m_config.drawColor();
     m_context.widgetOffset = mapToGlobal(QPoint(0, 0));
     m_context.mousePos = mapFromGlobal(QCursor::pos());
+    m_config.migrateDrawThickness();
     m_context.toolSize = m_config.drawThickness();
     m_context.fullscreen = fullscreen;
 

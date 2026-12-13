@@ -135,7 +135,9 @@ static QMap<class QString, QSharedPointer<ValueHandler>>
     OPTION("announcementDismissed"       ,String             ( ""            )),
     // Others
     // drawThickness shared by Pencil, Line, Arrow, Rectangular Selection, Circle
-    OPTION("drawThickness"               ,LowerBoundedInt    ( 1, 3          )),
+    OPTION("drawThickness"               ,LowerBoundedInt    ( 1, 2          )),
+    // Set once the old default drawThickness 3 has been moved to 2
+    OPTION("drawThicknessMigrated"       ,Bool               ( false         )),
     OPTION("drawFontSize"                ,LowerBoundedInt    ( 1, 8          )),
     OPTION("drawCircleCounterSize"       ,LowerBoundedInt    ( 1, 1          )),
     OPTION("drawCircleCounterOutline"    ,Bool               ( true          )),
@@ -404,6 +406,21 @@ void ConfigHandler::setToolSize(CaptureTool::Type toolType, int size)
         // the shared bucket, which is what toolSize() returns for NONE.
         setDrawThickness(size);
     }
+}
+
+void ConfigHandler::migrateDrawThickness()
+{
+    // Zshot lowered the default drawThickness from 3 to 2. The capture widget
+    // writes the size it starts with to the config as soon as a tool is
+    // picked, so most configs hold the old default 3 although the user never
+    // chose it: move those to 2, once, and leave any other value alone.
+    if (m_settings.value(QStringLiteral("drawThicknessMigrated")).toBool()) {
+        return;
+    }
+    if (m_settings.value(QStringLiteral("drawThickness")).toInt() == 3) {
+        m_settings.setValue(QStringLiteral("drawThickness"), 2);
+    }
+    m_settings.setValue(QStringLiteral("drawThicknessMigrated"), true);
 }
 
 int ConfigHandler::toolSize(CaptureTool::Type toolType)

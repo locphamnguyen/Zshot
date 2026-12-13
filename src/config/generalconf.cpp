@@ -441,6 +441,14 @@ void GeneralConf::initAutostart()
 
     connect(
       m_autostart, &QCheckBox::clicked, this, &GeneralConf::autostartChanged);
+#if defined(ZSHOT_STORE_BUILD)
+    // A packaged app's writes to the Run key are virtualized, so Windows never
+    // sees them: the Store package declares a startup task instead, which the
+    // user turns on in Windows Settings
+    m_autostart->setEnabled(false);
+    m_autostart->setToolTip(
+      tr("Turn this on in Windows Settings > Apps > Startup"));
+#endif
 }
 
 void GeneralConf::initShowStartupLaunchMessage()

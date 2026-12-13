@@ -21,6 +21,17 @@ InfoWindow::InfoWindow(QWidget* parent)
     ui->VersionDetails->setText(GlobalValues::versionInfo());
     ui->OperatingSystemDetails->setText(generateKernelString());
 
+    // GPLv3: say where the program comes from and where its source code is
+    ui->LicenseDetails->setText(
+      QStringLiteral("GPLv3+<br>") +
+      tr("Based on Flameshot (Flameshot Contributors)") +
+      QStringLiteral("<br>") + tr("Source code:") +
+      QStringLiteral(" <a href=\"https://github.com/locphamnguyen/Zshot\">"
+                     "github.com/locphamnguyen/Zshot</a>"));
+    ui->LicenseDetails->setTextFormat(Qt::RichText);
+    ui->LicenseDetails->setOpenExternalLinks(true);
+    ui->LicenseDetails->setTextInteractionFlags(Qt::TextBrowserInteraction);
+
     connect(
       ui->CopyInfoButton, &QPushButton::clicked, this, &InfoWindow::copyInfo);
 

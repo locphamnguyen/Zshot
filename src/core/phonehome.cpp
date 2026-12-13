@@ -221,6 +221,11 @@ void PhoneHome::ping()
 
 Announcement PhoneHome::current() const
 {
+#if defined(ZSHOT_STORE_BUILD)
+    // The Microsoft Store updates the Store package: announcements, which
+    // point to new versions outside the Store, are not shown in it
+    return {};
+#endif
     ConfigHandler config;
     const QByteArray stored =
       config.value(KEY_ANNOUNCEMENT).toString().toUtf8();

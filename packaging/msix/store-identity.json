@@ -1,0 +1,7 @@
+{
+  "_comment": "Identity of the Microsoft Store package. Copy Name, Publisher and PublisherDisplayName from Partner Center > Product identity once the name is reserved. Until then these are PLACEHOLDERS: a package built with them is for local testing only.",
+  "Name": "PLACEHOLDER.ZshotScreenCapture",
+  "Publisher": "CN=00000000-0000-0000-0000-000000000000",
+  "PublisherDisplayName": "PLACEHOLDER Publisher",
+  "DisplayName": "Zshot Screen Capture"
+}
