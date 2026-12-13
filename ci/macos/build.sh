@@ -11,6 +11,7 @@ T=${ZSHOT_MAC_TOOLS:?set ZSHOT_MAC_TOOLS}
 QT=$(ls -d "$T"/qt/6.*/macos | sort -V | tail -1)
 export PATH="$T/venv/bin:$QT/bin:$PATH"
 
+mkdir -p "$B"
 rm -rf "$B/src/zshot.app" "$B"/src/*.dmg
 cmake -G Ninja -S . -B "$B" -DCMAKE_BUILD_TYPE=Release \
   -DCMAKE_PREFIX_PATH="$QT" -DQt6_DIR="$QT/lib/cmake/Qt6" \

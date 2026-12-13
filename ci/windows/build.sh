@@ -27,7 +27,7 @@ build() {
   cmake -S "$SRC" -B "$B" -G Ninja -DCMAKE_BUILD_TYPE=Release \
     -DENABLE_IMGUR=OFF "$@" > "$B/configure.log" ||
     { cat "$B/configure.log"; exit 1; }
-  cmake --build "$B" --target flameshot -j "${ZSHOT_JOBS:-6}"
+  cmake --build "$B" -j "${ZSHOT_JOBS:-6}"
   echo "::endgroup::"
 }
 

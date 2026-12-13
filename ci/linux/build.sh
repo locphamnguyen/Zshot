@@ -30,6 +30,11 @@ rm -rf "$ROOT"
 DESTDIR="$ROOT" cmake --install "$B" > /dev/null
 # static helper libraries (KDSingleApplication...) and their headers
 rm -rf "$ROOT/usr/include" "$ROOT/usr/lib"
+# every Exec= of the desktop and D-Bus files must name an installed binary
+grep -h '^Exec=' "$ROOT"/usr/share/applications/*.desktop "$ROOT"/usr/share/dbus-1/services/*.service |
+  awk '{sub(/^Exec=/, ""); print $1}' | sort -u | while read -r exe; do
+    [ -x "$ROOT/usr/bin/${exe##*/}" ] || { echo "Exec names a missing binary: $exe"; exit 1; }
+  done
 
 echo "::group::deb"
 DEB="$B/deb"
