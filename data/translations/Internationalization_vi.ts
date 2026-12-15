@@ -2217,6 +2217,44 @@ Nhấp để chọn</translation>
     </message>
 </context>
 <context>
+    <name>QLineEdit</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="27"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Hoàn tác</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="28"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Làm lại</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="29"/>
+        <source>Cu&amp;t</source>
+        <translation>Cắ&amp;t</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="30"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Sao chép</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="31"/>
+        <source>&amp;Paste</source>
+        <translation>&amp;Dán</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="32"/>
+        <source>Delete</source>
+        <translation>Xóa</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="33"/>
+        <source>Select All</source>
+        <translation>Chọn tất cả</translation>
+    </message>
+</context>
+<context>
     <name>QObject</name>
     <message>
         <location filename="../../src/utils/screenshotsaver.cpp" line="260"/>
@@ -2270,12 +2308,12 @@ Nhấp để chọn</translation>
         <translation>Lỗi khi thử lưu ảnh dưới dạng </translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="264"/>
+        <location filename="../../src/main.cpp" line="224"/>
         <source>Unable to connect via DBus</source>
         <translation>Không thể kết nối thông qua DBus</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="281"/>
+        <location filename="../../src/main.cpp" line="241"/>
         <source>Powerful yet simple to use screenshot software.</source>
         <translation>Phần mềm chụp ảnh màn hình mạnh mẽ nhưng dễ sử dụng.</translation>
     </message>
@@ -2288,12 +2326,12 @@ Nhấp để chọn</translation>
         <translation type="vanished">Capture the entire desktop.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="288"/>
+        <location filename="../../src/main.cpp" line="248"/>
         <source>Open the capture launcher.</source>
         <translation>Mở trình chụp.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="291"/>
+        <location filename="../../src/main.cpp" line="251"/>
         <source>Start a manual capture in GUI mode.</source>
         <translation>Bắt đầu chụp thủ công ở chế độ giao diện.</translation>
     </message>
@@ -2310,27 +2348,27 @@ Nhấp để chọn</translation>
         <translation type="vanished">Path where the capture will be saved</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="286"/>
+        <location filename="../../src/main.cpp" line="246"/>
         <source>Capture screenshot of all monitors at the same time.</source>
         <translation>Chụp màn hình tất cả màn hình cùng lúc.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="296"/>
+        <location filename="../../src/main.cpp" line="256"/>
         <source>Capture a screenshot of the specified monitor.</source>
         <translation>Chụp ảnh màn hình của màn hình được chỉ định.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="301"/>
+        <location filename="../../src/main.cpp" line="261"/>
         <source>Existing directory or new file to save to</source>
         <translation>Thư mục hiện có hoặc tệp mới để lưu vào</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="304"/>
+        <location filename="../../src/main.cpp" line="264"/>
         <source>Save the capture to the clipboard</source>
         <translation>Lưu ảnh chụp vào bộ nhớ tạm</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="306"/>
+        <location filename="../../src/main.cpp" line="266"/>
         <source>Pin the capture to the screen</source>
         <translation>Ghim ảnh chụp trên màn hình</translation>
     </message>
@@ -2339,117 +2377,117 @@ Nhấp để chọn</translation>
         <translation type="vanished">Đăng tải ảnh chụp màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="89"/>
+        <location filename="../../src/main.cpp" line="90"/>
         <source>Screenshot aborted.</source>
         <translation>Đã huỷ chụp màn hình.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="282"/>
+        <location filename="../../src/main.cpp" line="242"/>
         <source>See zshot --help.</source>
         <translation>Xem zshot --help.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="293"/>
+        <location filename="../../src/main.cpp" line="253"/>
         <source>Configure Zshot.</source>
         <translation>Cấu hình Zshot.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="311"/>
+        <location filename="../../src/main.cpp" line="271"/>
         <source>Delay time in milliseconds</source>
         <translation>Thời gian trễ tính bằng mili giây</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="316"/>
+        <location filename="../../src/main.cpp" line="276"/>
         <source>Repeat screenshot with previously selected region</source>
         <translation>Lặp lại ảnh chụp màn hình với vùng đã chọn trước đó</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="319"/>
+        <location filename="../../src/main.cpp" line="279"/>
         <source>Screenshot region to select</source>
         <translation>Vùng ảnh chụp để chọn</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="322"/>
+        <location filename="../../src/main.cpp" line="282"/>
         <source>Set the filename pattern</source>
         <translation>Đặt mẫu tên tệp</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="326"/>
+        <location filename="../../src/main.cpp" line="286"/>
         <source>Accept capture as soon as a selection is made</source>
         <translation>Chấp nhận chụp ngay khi lựa chọn được thực hiện</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="328"/>
+        <location filename="../../src/main.cpp" line="288"/>
         <source>Enable or disable the trayicon</source>
         <translation>Bật hoặc tắt biểu tượng trong khay</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="332"/>
+        <location filename="../../src/main.cpp" line="292"/>
         <source>Enable or disable run at startup</source>
         <translation>Bật hoặc tắt chạy khi khởi động</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="336"/>
+        <location filename="../../src/main.cpp" line="296"/>
         <source>Enable or disable the notifications</source>
         <translation>Bật hoặc tắt thông báo</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="339"/>
+        <location filename="../../src/main.cpp" line="299"/>
         <source>Check the configuration for errors</source>
         <translation>Kiểm tra cấu hình để tim lỗi</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="342"/>
+        <location filename="../../src/main.cpp" line="302"/>
         <source>Show the help message in the capture mode</source>
         <translation>Hiển thị ô trợ giúp khi ở chế độ chụp</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="345"/>
+        <location filename="../../src/main.cpp" line="305"/>
         <source>Define the main UI color</source>
         <translation>Chọn màu chính cho giao diện</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="349"/>
+        <location filename="../../src/main.cpp" line="309"/>
         <source>Define the contrast UI color</source>
         <translation>Chọn màu sắc tương phản cho giao diện</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="352"/>
+        <location filename="../../src/main.cpp" line="312"/>
         <source>Print raw PNG capture</source>
         <translation>In ảnh chụp PNG gốc</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="355"/>
+        <location filename="../../src/main.cpp" line="315"/>
         <source>Print geometry of the selection in the format WxH+X+Y. Does nothing if raw is specified</source>
         <translation>In thông số của vùng chọn theo định dạng WxH+X+Y. Không thực hiện gì nếu đã chọn chế độ raw</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="359"/>
+        <location filename="../../src/main.cpp" line="319"/>
         <source>Define the screen to capture (starting from 0)</source>
         <translation>Chọn màn hình cần chụp (bắt đầu từ 0)</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="365"/>
+        <location filename="../../src/main.cpp" line="325"/>
         <source>Interactively select and edit the screenshot region</source>
         <translation>Chọn và chỉnh vùng chụp trực tiếp</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="382"/>
+        <location filename="../../src/main.cpp" line="342"/>
         <source>Invalid delay, it must be a number greater than 0</source>
         <translation>Độ trễ không hợp lệ, nó cần phải là một con số lớn hơn 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="385"/>
+        <location filename="../../src/main.cpp" line="345"/>
         <source>Invalid region, use &apos;WxH+X+Y&apos; or &apos;all&apos; or &apos;screen0/screen1/...&apos;.</source>
         <translation>Vùng không hợp lệ, sử dụng &apos;WxH+X+Y&apos; hoặc &apos;all&apos; hoặc &apos;screen0/screen1/...&apos;.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="398"/>
+        <location filename="../../src/main.cpp" line="358"/>
         <source>Invalid path, must be an existing directory or a new file in an existing directory</source>
         <translation>Đường dẫn không hợp lệ, phải là một thư mục hiện có hoặc một tệp mới trong một thư mục hiện có</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="617"/>
+        <location filename="../../src/main.cpp" line="577"/>
         <source>The &apos;screen&apos; command does not support &apos;--region screen&lt;N&gt;&apos;.
 See zshot --help.
 </source>
@@ -2458,14 +2496,14 @@ Xem zshot --help.
 </translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="660"/>
+        <location filename="../../src/main.cpp" line="620"/>
         <source>No errors detected.
 </source>
         <translation>Không phát hiện lỗi.
 </translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="689"/>
+        <location filename="../../src/main.cpp" line="649"/>
         <source>The new pattern is &apos;%1&apos;
 Parsed pattern example: %2
 </source>
@@ -2478,17 +2516,17 @@ Ví dụ sau khi xử lý mẫu: %2
         <translation type="vanished">Define the screen to capture</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="360"/>
+        <location filename="../../src/main.cpp" line="320"/>
         <source>default: screen containing the cursor</source>
         <translation>mặc định: màn hình chứa con trỏ chuột</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="361"/>
+        <location filename="../../src/main.cpp" line="321"/>
         <source>Screen number</source>
         <translation>Số màn hình</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="373"/>
+        <location filename="../../src/main.cpp" line="333"/>
         <source>Invalid color, this flag supports the following formats:
 - #RGB (each of R, G, and B is a single hex digit)
 - #RRGGBB
@@ -2509,7 +2547,7 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">Invalid delay, it must be higher than 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="384"/>
+        <location filename="../../src/main.cpp" line="344"/>
         <source>Invalid screen number, it must be non negative</source>
         <translation>Số màn hình không hợp lệ, nó cần phải là một số không âm</translation>
     </message>
@@ -2518,7 +2556,7 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">Invalid path, it must be a real path in the system</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="411"/>
+        <location filename="../../src/main.cpp" line="371"/>
         <source>Invalid value, it must be defined as &apos;true&apos; or &apos;false&apos;</source>
         <translation>Giá trị không hợp lệ, phải được định nghĩa là &apos;true&apos; (đúng) hoặc &apos;false&apos; (sai)</translation>
     </message>
@@ -2712,9 +2750,145 @@ Bạn có thể cần phải thoát khỏi dấu &apos;#&apos; như trong &apos;
         <translation type="vanished">Change the tool&apos;s thickness</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="309"/>
+        <location filename="../../src/main.cpp" line="269"/>
         <source>Put the capture on the background set in the config</source>
         <translation>Đặt ảnh chụp lên nền đã cấu hình</translation>
+    </message>
+</context>
+<context>
+    <name>QPlatformTheme</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="9"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="10"/>
+        <source>Save</source>
+        <translation>Lưu</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="11"/>
+        <source>Save All</source>
+        <translation>Lưu tất cả</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="12"/>
+        <source>Open</source>
+        <translation>Mở</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="13"/>
+        <source>&amp;Yes</source>
+        <translation>&amp;Có</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="14"/>
+        <source>Yes to &amp;All</source>
+        <translation>Có cho &amp;tất cả</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="15"/>
+        <source>&amp;No</source>
+        <translation>&amp;Không</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="16"/>
+        <source>N&amp;o to All</source>
+        <translation>Khôn&amp;g cho tất cả</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="17"/>
+        <source>Abort</source>
+        <translation>Dừng</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="18"/>
+        <source>Retry</source>
+        <translation>Thử lại</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="19"/>
+        <source>Ignore</source>
+        <translation>Bỏ qua</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="20"/>
+        <source>Close</source>
+        <translation>Đóng</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="21"/>
+        <source>Cancel</source>
+        <translation>Hủy</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="22"/>
+        <source>Discard</source>
+        <translation>Không lưu</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="23"/>
+        <source>Help</source>
+        <translation>Trợ giúp</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="24"/>
+        <source>Apply</source>
+        <translation>Áp dụng</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="25"/>
+        <source>Reset</source>
+        <translation>Đặt lại</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="26"/>
+        <source>Restore Defaults</source>
+        <translation>Khôi phục mặc định</translation>
+    </message>
+</context>
+<context>
+    <name>QWidgetTextControl</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="34"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Hoàn tác</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="35"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Làm lại</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="36"/>
+        <source>Cu&amp;t</source>
+        <translation>Cắ&amp;t</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="37"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Sao chép</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="38"/>
+        <source>Copy &amp;Link Location</source>
+        <translation>Sao chép địa chỉ &amp;liên kết</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="39"/>
+        <source>&amp;Paste</source>
+        <translation>&amp;Dán</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="40"/>
+        <source>Delete</source>
+        <translation>Xóa</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="41"/>
+        <source>Select All</source>
+        <translation>Chọn tất cả</translation>
     </message>
 </context>
 <context>
@@ -3631,42 +3805,47 @@ Nếu dùng X11, hãy bật cách chụp X11 cũ trong Cài đặt › Chung</tr
 <context>
     <name>VisualsEditor</name>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="44"/>
+        <location filename="../../src/config/visualseditor.cpp" line="46"/>
         <source>Opacity of area outside selection:</source>
         <translation>Độ mờ của vùng bên ngoài vùng chọn:</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="73"/>
+        <location filename="../../src/config/visualseditor.cpp" line="75"/>
         <source>UI Color Editor</source>
         <translation>Trình chỉnh sửa màu giao diện</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="79"/>
+        <location filename="../../src/config/visualseditor.cpp" line="81"/>
         <source>Colorpicker Editor</source>
         <translation>Trình chọn màu</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="84"/>
+        <location filename="../../src/config/visualseditor.cpp" line="86"/>
         <source>Button Selection</source>
         <translation>Lựa chọn nút</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="90"/>
+        <location filename="../../src/config/visualseditor.cpp" line="92"/>
         <source>Select All</source>
         <translation>Chọn tất cả</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="101"/>
+        <location filename="../../src/config/visualseditor.cpp" line="103"/>
         <source>UI language</source>
         <translation>Ngôn ngữ giao diện</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="141"/>
+        <location filename="../../src/config/visualseditor.cpp" line="110"/>
+        <source>System language (%1)</source>
+        <translation>Ngôn ngữ của máy (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/visualseditor.cpp" line="130"/>
         <source>Configuration</source>
         <translation>Cấu hình</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="142"/>
+        <location filename="../../src/config/visualseditor.cpp" line="131"/>
         <source>Zshot must be restarted to apply these changes!</source>
         <translation>Cần khởi động lại Zshot để áp dụng các thay đổi này!</translation>
     </message>

@@ -159,7 +159,7 @@
         <location filename="../../src/widgets/backgroundeditor.cpp" line="747"/>
         <source>Auto</source>
         <comment>output ratio</comment>
-        <translation>Automático</translation>
+        <translation>Auto</translation>
     </message>
     <message>
         <location filename="../../src/widgets/backgroundeditor.cpp" line="236"/>
@@ -201,7 +201,7 @@
     <message>
         <location filename="../../src/widgets/backgroundeditor.cpp" line="367"/>
         <source>Auto</source>
-        <translation>Automático</translation>
+        <translation>Auto</translation>
     </message>
     <message>
         <location filename="../../src/widgets/backgroundeditor.cpp" line="370"/>
@@ -839,7 +839,7 @@ Pressione espaço para abrir o painel lateral.</translation>
     <message>
         <location filename="../../src/config/configresolver.cpp" line="60"/>
         <source>Reset</source>
-        <translation>Reset</translation>
+        <translation>Redefinir</translation>
     </message>
     <message>
         <location filename="../../src/config/configresolver.cpp" line="62"/>
@@ -878,7 +878,7 @@ Por favor, resolva-os manualmente no arquivo de configuração.</translation>
     <message>
         <location filename="../../src/config/configresolver.cpp" line="124"/>
         <source>Details</source>
-        <translation>Details</translation>
+        <translation>Detalhes</translation>
     </message>
 </context>
 <context>
@@ -1887,7 +1887,7 @@ Por favor, resolva-os manualmente no arquivo de configuração.</translation>
     <message>
         <location filename="../../src/tools/imgupload/storages/imguploaderbase.cpp" line="38"/>
         <source>Upload image</source>
-        <translation>Upload image</translation>
+        <translation>Enviar imagem</translation>
     </message>
     <message>
         <location filename="../../src/tools/imgupload/storages/imguploaderbase.cpp" line="50"/>
@@ -2019,7 +2019,7 @@ Por favor, resolva-os manualmente no arquivo de configuração.</translation>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="26"/>
         <source>Icon</source>
-        <translation>Icon</translation>
+        <translation>Ícone</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="43"/>
@@ -2034,7 +2034,7 @@ Por favor, resolva-os manualmente no arquivo de configuração.</translation>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="89"/>
         <source>Version</source>
-        <translation>Version</translation>
+        <translation>Versão</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="102"/>
@@ -2048,7 +2048,7 @@ Por favor, resolva-os manualmente no arquivo de configuração.</translation>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="115"/>
         <source>OS Info</source>
-        <translation>OS Info</translation>
+        <translation>Informações do sistema</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="128"/>
@@ -2238,7 +2238,7 @@ Clique para selecionar</translation>
     <message>
         <location filename="../../src/tools/pin/pinwidget.cpp" line="278"/>
         <source>Context menu</source>
-        <translation>Context menu</translation>
+        <translation>Menu de contexto</translation>
     </message>
     <message>
         <location filename="../../src/tools/pin/pinwidget.cpp" line="280"/>
@@ -2316,6 +2316,44 @@ Clique para selecionar</translation>
     </message>
 </context>
 <context>
+    <name>QLineEdit</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="27"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Desfazer</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="28"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Refazer</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="29"/>
+        <source>Cu&amp;t</source>
+        <translation>Recor&amp;tar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="30"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Copiar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="31"/>
+        <source>&amp;Paste</source>
+        <translation>C&amp;olar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="32"/>
+        <source>Delete</source>
+        <translation>Excluir</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="33"/>
+        <source>Select All</source>
+        <translation>Selecionar tudo</translation>
+    </message>
+</context>
+<context>
     <name>QObject</name>
     <message>
         <location filename="../../src/utils/screenshotsaver.cpp" line="427"/>
@@ -2373,12 +2411,12 @@ Clique para selecionar</translation>
         <translation type="vanished">A captura é salva e copiada para a área de transferência como </translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="264"/>
+        <location filename="../../src/main.cpp" line="224"/>
         <source>Unable to connect via DBus</source>
         <translation>Não foi possível conectar via DBus</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="281"/>
+        <location filename="../../src/main.cpp" line="241"/>
         <source>Powerful yet simple to use screenshot software.</source>
         <translation>Software de captura de tela poderoso, mas simples de usar.</translation>
     </message>
@@ -2391,12 +2429,12 @@ Clique para selecionar</translation>
         <translation type="vanished">Capture toda a área de trabalho.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="288"/>
+        <location filename="../../src/main.cpp" line="248"/>
         <source>Open the capture launcher.</source>
         <translation>Abrir a ferramente de captura.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="291"/>
+        <location filename="../../src/main.cpp" line="251"/>
         <source>Start a manual capture in GUI mode.</source>
         <translation>Iniciar uma captura manual no modo GUI.</translation>
     </message>
@@ -2413,27 +2451,27 @@ Clique para selecionar</translation>
         <translation type="vanished">Caminho onde a captura será salva</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="286"/>
+        <location filename="../../src/main.cpp" line="246"/>
         <source>Capture screenshot of all monitors at the same time.</source>
         <translation>Capturar a tela de todos os monitores ao mesmo tempo.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="296"/>
+        <location filename="../../src/main.cpp" line="256"/>
         <source>Capture a screenshot of the specified monitor.</source>
         <translation>Capture a tela do monitor especificado.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="301"/>
+        <location filename="../../src/main.cpp" line="261"/>
         <source>Existing directory or new file to save to</source>
         <translation>Diretório existente ou novo arquivo para salvar</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="304"/>
+        <location filename="../../src/main.cpp" line="264"/>
         <source>Save the capture to the clipboard</source>
         <translation>Salvar a captura na Área de Transferência</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="306"/>
+        <location filename="../../src/main.cpp" line="266"/>
         <source>Pin the capture to the screen</source>
         <translation>Fixar a captura na tela</translation>
     </message>
@@ -2442,122 +2480,122 @@ Clique para selecionar</translation>
         <translation type="vanished">Upload screenshot</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="89"/>
+        <location filename="../../src/main.cpp" line="90"/>
         <source>Screenshot aborted.</source>
         <translation>Captura de tela cancelada.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="282"/>
+        <location filename="../../src/main.cpp" line="242"/>
         <source>See zshot --help.</source>
         <translation>Veja zshot --help.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="293"/>
+        <location filename="../../src/main.cpp" line="253"/>
         <source>Configure Zshot.</source>
         <translation>Configurar o Zshot.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="309"/>
+        <location filename="../../src/main.cpp" line="269"/>
         <source>Put the capture on the background set in the config</source>
         <translation>Colocar a captura sobre o fundo definido na configuração</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="311"/>
+        <location filename="../../src/main.cpp" line="271"/>
         <source>Delay time in milliseconds</source>
         <translation>Tempo do atraso em milissegundos</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="316"/>
+        <location filename="../../src/main.cpp" line="276"/>
         <source>Repeat screenshot with previously selected region</source>
         <translation>Repetir captura de tela com a região selecionada anteriormente</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="319"/>
+        <location filename="../../src/main.cpp" line="279"/>
         <source>Screenshot region to select</source>
         <translation>Região da captura de tela a ser selecionada</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="322"/>
+        <location filename="../../src/main.cpp" line="282"/>
         <source>Set the filename pattern</source>
         <translation>Defina o padrão do nome do arquivo</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="326"/>
+        <location filename="../../src/main.cpp" line="286"/>
         <source>Accept capture as soon as a selection is made</source>
         <translation>Aceitar captura assim que uma seleção for feita</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="328"/>
+        <location filename="../../src/main.cpp" line="288"/>
         <source>Enable or disable the trayicon</source>
         <translation>Ativar ou desativar o ícone de bandeja</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="332"/>
+        <location filename="../../src/main.cpp" line="292"/>
         <source>Enable or disable run at startup</source>
         <translation>Ativar ou desativar a execução na inicialização</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="336"/>
+        <location filename="../../src/main.cpp" line="296"/>
         <source>Enable or disable the notifications</source>
         <translation>Habilitar ou desabilitar as notificações</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="339"/>
+        <location filename="../../src/main.cpp" line="299"/>
         <source>Check the configuration for errors</source>
         <translation>Verifique se há erros na configuração</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="342"/>
+        <location filename="../../src/main.cpp" line="302"/>
         <source>Show the help message in the capture mode</source>
         <translation>Mostrar a mensagem de ajuda no modo captura</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="345"/>
+        <location filename="../../src/main.cpp" line="305"/>
         <source>Define the main UI color</source>
         <translation>Defina a cor principal da IU</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="349"/>
+        <location filename="../../src/main.cpp" line="309"/>
         <source>Define the contrast UI color</source>
         <translation>Defina a cor de contraste da IU</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="352"/>
+        <location filename="../../src/main.cpp" line="312"/>
         <source>Print raw PNG capture</source>
         <translation>Imprimir captura PNG bruta</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="355"/>
+        <location filename="../../src/main.cpp" line="315"/>
         <source>Print geometry of the selection in the format WxH+X+Y. Does nothing if raw is specified</source>
         <translation>Imprime a geometria da seleção no formato WxH+X+Y. Não faz nada se raw for especificado</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="359"/>
+        <location filename="../../src/main.cpp" line="319"/>
         <source>Define the screen to capture (starting from 0)</source>
         <translation>Definir a tela a ser capturada (a partir de 0)</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="365"/>
+        <location filename="../../src/main.cpp" line="325"/>
         <source>Interactively select and edit the screenshot region</source>
         <translation>Selecionar e editar interativamente a região da captura de tela</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="382"/>
+        <location filename="../../src/main.cpp" line="342"/>
         <source>Invalid delay, it must be a number greater than 0</source>
         <translation>Atraso inválido, deve ser um número maior que 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="385"/>
+        <location filename="../../src/main.cpp" line="345"/>
         <source>Invalid region, use &apos;WxH+X+Y&apos; or &apos;all&apos; or &apos;screen0/screen1/...&apos;.</source>
         <translation>Região inválida, use &apos;WxH+X+Y&apos; ou &apos;all&apos; ou &apos;screen0/screen1/...&apos;.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="398"/>
+        <location filename="../../src/main.cpp" line="358"/>
         <source>Invalid path, must be an existing directory or a new file in an existing directory</source>
         <translation>Caminho inválido, deve ser um diretório existente ou um novo arquivo em um diretório existente</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="617"/>
+        <location filename="../../src/main.cpp" line="577"/>
         <source>The &apos;screen&apos; command does not support &apos;--region screen&lt;N&gt;&apos;.
 See zshot --help.
 </source>
@@ -2566,14 +2604,14 @@ Veja zshot --help.
 </translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="660"/>
+        <location filename="../../src/main.cpp" line="620"/>
         <source>No errors detected.
 </source>
         <translation>Nenhum erro encontrado.
 </translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="689"/>
+        <location filename="../../src/main.cpp" line="649"/>
         <source>The new pattern is &apos;%1&apos;
 Parsed pattern example: %2
 </source>
@@ -2586,17 +2624,17 @@ Exemplo do padrão interpretado: %2
         <translation type="vanished">Defina a tela a ser capturada</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="360"/>
+        <location filename="../../src/main.cpp" line="320"/>
         <source>default: screen containing the cursor</source>
         <translation>padrão: tela contendo o cursor</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="361"/>
+        <location filename="../../src/main.cpp" line="321"/>
         <source>Screen number</source>
         <translation>Número da tela</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="373"/>
+        <location filename="../../src/main.cpp" line="333"/>
         <source>Invalid color, this flag supports the following formats:
 - #RGB (each of R, G, and B is a single hex digit)
 - #RRGGBB
@@ -2617,7 +2655,7 @@ Você pode ter que invalidar o sinal &apos;#&apos;, por exemplo &apos;\#FFF&apos
         <translation type="vanished">Atraso inválido, deve ser maior que 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="384"/>
+        <location filename="../../src/main.cpp" line="344"/>
         <source>Invalid screen number, it must be non negative</source>
         <translation>Número de tela inválido, deve ser maior que zero</translation>
     </message>
@@ -2626,7 +2664,7 @@ Você pode ter que invalidar o sinal &apos;#&apos;, por exemplo &apos;\#FFF&apos
         <translation type="vanished">Caminho inválido, deve ser um caminho real no sistema</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="411"/>
+        <location filename="../../src/main.cpp" line="371"/>
         <source>Invalid value, it must be defined as &apos;true&apos; or &apos;false&apos;</source>
         <translation>Valor inválido, deve ser definido como &apos;verdadeiro&apos; ou &apos;falso&apos;</translation>
     </message>
@@ -2826,6 +2864,142 @@ Você pode ter que invalidar o sinal &apos;#&apos;, por exemplo &apos;\#FFF&apos
     <message>
         <source>Change the tool&apos;s thickness</source>
         <translation type="vanished">Alterar a espessura da ferramenta</translation>
+    </message>
+</context>
+<context>
+    <name>QPlatformTheme</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="9"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="10"/>
+        <source>Save</source>
+        <translation>Salvar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="11"/>
+        <source>Save All</source>
+        <translation>Salvar tudo</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="12"/>
+        <source>Open</source>
+        <translation>Abrir</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="13"/>
+        <source>&amp;Yes</source>
+        <translation>&amp;Sim</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="14"/>
+        <source>Yes to &amp;All</source>
+        <translation>Sim par&amp;a tudo</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="15"/>
+        <source>&amp;No</source>
+        <translation>&amp;Não</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="16"/>
+        <source>N&amp;o to All</source>
+        <translation>Nã&amp;o para tudo</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="17"/>
+        <source>Abort</source>
+        <translation>Cancelar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="18"/>
+        <source>Retry</source>
+        <translation>Repetir</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="19"/>
+        <source>Ignore</source>
+        <translation>Ignorar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="20"/>
+        <source>Close</source>
+        <translation>Fechar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="21"/>
+        <source>Cancel</source>
+        <translation>Cancelar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="22"/>
+        <source>Discard</source>
+        <translation>Descartar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="23"/>
+        <source>Help</source>
+        <translation>Ajuda</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="24"/>
+        <source>Apply</source>
+        <translation>Aplicar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="25"/>
+        <source>Reset</source>
+        <translation>Restaurar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="26"/>
+        <source>Restore Defaults</source>
+        <translation>Restaurar padrões</translation>
+    </message>
+</context>
+<context>
+    <name>QWidgetTextControl</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="34"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Desfazer</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="35"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Refazer</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="36"/>
+        <source>Cu&amp;t</source>
+        <translation>Recor&amp;tar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="37"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Copiar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="38"/>
+        <source>Copy &amp;Link Location</source>
+        <translation>Copiar localização do &amp;link</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="39"/>
+        <source>&amp;Paste</source>
+        <translation>Co&amp;lar</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="40"/>
+        <source>Delete</source>
+        <translation>Excluir</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="41"/>
+        <source>Select All</source>
+        <translation>Selecionar tudo</translation>
     </message>
 </context>
 <context>
@@ -3305,12 +3479,12 @@ Se usa X11, ative o método antigo do X11 nas configurações gerais</translatio
     <message>
         <location filename="../../src/widgets/panel/sidepanelwidget.cpp" line="37"/>
         <source>Active tool size: </source>
-        <translation>Tamanho ativo da ferramenta: </translation>
+        <translation>Tamanho da ferramenta: </translation>
     </message>
     <message>
         <location filename="../../src/widgets/panel/sidepanelwidget.cpp" line="57"/>
         <source>Active Color: </source>
-        <translation>Active Color: </translation>
+        <translation>Cor ativa: </translation>
     </message>
     <message>
         <location filename="../../src/widgets/panel/sidepanelwidget.cpp" line="78"/>
@@ -3320,7 +3494,7 @@ Se usa X11, ative o método antigo do X11 nas configurações gerais</translatio
     <message>
         <location filename="../../src/widgets/panel/sidepanelwidget.cpp" line="85"/>
         <source>Display grid</source>
-        <translation>Grade de exibição</translation>
+        <translation>Exibir grade</translation>
     </message>
 </context>
 <context>
@@ -3749,7 +3923,7 @@ Se usa X11, ative o método antigo do X11 nas configurações gerais</translatio
     <message>
         <location filename="../../src/widgets/uploadlineitem.ui" line="95"/>
         <source>Open In Browser</source>
-        <translation>Open In Browser</translation>
+        <translation>Abrir no navegador</translation>
     </message>
     <message>
         <location filename="../../src/widgets/uploadlineitem.cpp" line="50"/>
@@ -3778,42 +3952,47 @@ Se usa X11, ative o método antigo do X11 nas configurações gerais</translatio
 <context>
     <name>VisualsEditor</name>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="44"/>
+        <location filename="../../src/config/visualseditor.cpp" line="46"/>
         <source>Opacity of area outside selection:</source>
         <translation>Opacidade da área fora da seleção:</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="73"/>
+        <location filename="../../src/config/visualseditor.cpp" line="75"/>
         <source>UI Color Editor</source>
         <translation>Interface de Edição de Cores</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="79"/>
+        <location filename="../../src/config/visualseditor.cpp" line="81"/>
         <source>Colorpicker Editor</source>
         <translation>Editor do Seletor de Cores</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="84"/>
+        <location filename="../../src/config/visualseditor.cpp" line="86"/>
         <source>Button Selection</source>
         <translation>Botão de seleção</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="90"/>
+        <location filename="../../src/config/visualseditor.cpp" line="92"/>
         <source>Select All</source>
         <translation>Selecionar Todos</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="101"/>
+        <location filename="../../src/config/visualseditor.cpp" line="103"/>
         <source>UI language</source>
         <translation>Idioma</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="141"/>
+        <location filename="../../src/config/visualseditor.cpp" line="110"/>
+        <source>System language (%1)</source>
+        <translation>Idioma do sistema (%1)</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/visualseditor.cpp" line="130"/>
         <source>Configuration</source>
         <translation>Configuração</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="142"/>
+        <location filename="../../src/config/visualseditor.cpp" line="131"/>
         <source>Zshot must be restarted to apply these changes!</source>
         <translation>É preciso reiniciar o Zshot para aplicar estas alterações!</translation>
     </message>
