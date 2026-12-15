@@ -21,6 +21,8 @@ cmake -G Ninja -S . -B "$B" -DCMAKE_BUILD_TYPE=Release \
 nice -n 10 cmake --build "$B" -j "${ZSHOT_JOBS:-4}"
 
 APP="$B/src/zshot.app"
+cmake --build "$B" --target ui_language_test
+"$B/src/ui_language_test" "$APP/Contents/Resources/translations"
 # macdeployqt copies the universal Qt frameworks: keep only this architecture
 find "$APP/Contents" -type f \( -perm -u+x -o -name '*.dylib' \) -print0 |
   while IFS= read -r -d '' f; do

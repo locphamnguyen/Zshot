@@ -7,8 +7,10 @@
 #include "config/extendedslider.h"
 #include "config/uicoloreditor.h"
 #include "utils/confighandler.h"
+#include "utils/pathinfo.h"
+#include "utils/uilanguage.h"
 
-#include <QDirIterator>
+#include <QComboBox>
 #include <QHBoxLayout>
 #include <QLabel>
 #include <QMessageBox>
@@ -101,40 +103,26 @@ void VisualsEditor::initTranslations()
     localLayout->addWidget(new QLabel(tr("UI language")));
     m_selectTranslation = new QComboBox(this);
 
-    QStringList translations;
-    QString tmpFilename;
-    for (const QString& path : PathInfo::translationsPaths()) {
-        QDirIterator it(path,
-                        QStringList() << QStringLiteral("*.qm"),
-                        QDir::NoDotAndDotDot | QDir::Files);
-        while (it.hasNext()) {
-            it.next();
-            tmpFilename = it.fileName();
-
-            if (tmpFilename.startsWith(
-                  QStringLiteral("Internationalization_"))) {
-                tmpFilename =
-                  tmpFilename.remove(QStringLiteral("Internationalization_"))
-                    .remove(QStringLiteral(".qm"));
-                if (!translations.contains(tmpFilename)) {
-                    translations << tmpFilename;
-                }
-            }
-        }
+    const QStringList translations =
+      UiLanguage::available(PathInfo::translationsPaths());
+    // Say which language "auto" gives on this computer
+    m_selectTranslation->addItem(
+      tr("System language (%1)")
+        .arg(UiLanguage::resolve(UiLanguage::systemLanguages(), translations)),
+      UiLanguage::automatic());
+    for (const QString& code : translations) {
+        m_selectTranslation->addItem(code, code);
     }
-    translations.sort();
-    translations.push_front(QStringLiteral("auto"));
-    m_selectTranslation->addItems(translations);
 
-    QString language = ConfigHandler().value("uiLanguage").toString();
     m_selectTranslation->setCurrentIndex(
-      m_selectTranslation->findText(language));
+      m_selectTranslation->findData(ConfigHandler().uiLanguage()));
 
     connect(m_selectTranslation,
-            &QComboBox::currentTextChanged,
+            &QComboBox::currentIndexChanged,
             this,
-            [this](const QString& text) {
-                ConfigHandler().setUiLanguage(text);
+            [this](int index) {
+                ConfigHandler().setUiLanguage(
+                  m_selectTranslation->itemData(index).toString());
                 // TODO: Retranslate UI without restart
                 QMessageBox::information(
                   this,

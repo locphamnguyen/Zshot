@@ -108,7 +108,7 @@ static QMap<class QString, QSharedPointer<ValueHandler>>
     OPTION("uploadHistoryMax"            ,LowerBoundedInt    ( 0, 25         )),
     OPTION("undoLimit"                   ,BoundedInt         ( 0, 999, 100   )),
     // Interface tab
-    OPTION("uiLanguage"                  ,String             ( "vi"          )),
+    OPTION("uiLanguage"                  ,String             ( "auto"        )),
     OPTION("uiColor"                     ,Color              ( {23, 134, 190})),
     OPTION("contrastUiColor"             ,Color              ( {11, 88, 128} )),
     OPTION("contrastOpacity"             ,BoundedInt         ( 0, 255, 190   )),

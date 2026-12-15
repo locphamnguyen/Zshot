@@ -26,6 +26,8 @@ public:
     void setToolWidget(QWidget* weight);
     void clearToolWidget();
     void pushWidget(QWidget* widget);
+    // width at which nothing in the panel is cut off
+    int contentWidth() const;
     void fillCaptureTools(
       const QList<QPointer<CaptureTool>>& captureToolObjectsHistory);
     void setActiveLayer(int index);

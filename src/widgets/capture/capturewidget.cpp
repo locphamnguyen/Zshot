@@ -1315,6 +1315,8 @@ void CaptureWidget::initPanel()
     emit m_sidePanel->colorChanged(m_context.color);
     emit toolSizeChanged(m_context.toolSize);
     m_panel->pushWidget(m_sidePanel);
+    // Longer labels in some languages need more than the usual width
+    m_panel->setFixedWidth(qMax(m_panel->width(), m_panel->contentWidth()));
 
     // Fill undo/redo/history list widget
     m_panel->fillCaptureTools(m_captureToolObjects.captureToolObjects());
