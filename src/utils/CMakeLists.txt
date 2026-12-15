@@ -7,6 +7,7 @@ target_sources(
           systemnotification.h
           valuehandler.h
           strfparse.h
+          uilanguage.h
 )
 
 target_sources(
@@ -29,6 +30,8 @@ target_sources(
           colorutils.cpp
           history.cpp
           strfparse.cpp
+          uilanguage.cpp
+          qtstandardtexts.cpp
 )
 
 IF (UNIX AND NOT APPLE)

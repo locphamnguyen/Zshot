@@ -329,6 +329,13 @@ foreach (FILE ${QM_FILES})
             ${CMAKE_CURRENT_BINARY_DIR}/translations/${F_NAME})
 endforeach ()
 
+# Choice of the UI language: cmake --build <dir> --target ui_language_test
+add_executable(ui_language_test EXCLUDE_FROM_ALL
+        ${CMAKE_SOURCE_DIR}/tests/ui_language_test.cpp
+        utils/uilanguage.cpp)
+target_include_directories(ui_language_test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(ui_language_test PRIVATE Qt6::Core)
+
 # ######################################################################################################################
 # Installation instructions
 

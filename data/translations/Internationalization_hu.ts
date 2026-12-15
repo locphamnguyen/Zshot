@@ -3392,4 +3392,178 @@ Lehet, hogy meg kepp adnod egy &apos;\&apos; karaktert a &apos;#&apos; karakter 
         <translation>%1 (%2)</translation>
     </message>
 </context>
+<context>
+    <name>QLineEdit</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="27"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Visszavonás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="28"/>
+        <source>&amp;Redo</source>
+        <translation>Új&amp;ra</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="29"/>
+        <source>Cu&amp;t</source>
+        <translation>&amp;Kivágás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="30"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Másolás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="31"/>
+        <source>&amp;Paste</source>
+        <translation>&amp;Beillesztés</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="32"/>
+        <source>Delete</source>
+        <translation>Törlés</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="33"/>
+        <source>Select All</source>
+        <translation>Összes kijelölése</translation>
+    </message>
+</context>
+<context>
+    <name>QPlatformTheme</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="9"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="10"/>
+        <source>Save</source>
+        <translation>Mentés</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="11"/>
+        <source>Save All</source>
+        <translation>Összes mentése</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="12"/>
+        <source>Open</source>
+        <translation>Megnyitás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="13"/>
+        <source>&amp;Yes</source>
+        <translation>&amp;Igen</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="14"/>
+        <source>Yes to &amp;All</source>
+        <translation>Igen, &amp;mindre</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="15"/>
+        <source>&amp;No</source>
+        <translation>&amp;Nem</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="16"/>
+        <source>N&amp;o to All</source>
+        <translation>Nem, min&amp;dre</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="17"/>
+        <source>Abort</source>
+        <translation>Megszakítás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="18"/>
+        <source>Retry</source>
+        <translation>Újra</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="19"/>
+        <source>Ignore</source>
+        <translation>Mellőzés</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="20"/>
+        <source>Close</source>
+        <translation>Bezárás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="21"/>
+        <source>Cancel</source>
+        <translation>Mégse</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="22"/>
+        <source>Discard</source>
+        <translation>Eldobás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="23"/>
+        <source>Help</source>
+        <translation>Súgó</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="24"/>
+        <source>Apply</source>
+        <translation>Alkalmaz</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="25"/>
+        <source>Reset</source>
+        <translation>Visszaállítás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="26"/>
+        <source>Restore Defaults</source>
+        <translation>Alapértelmezések visszaállítása</translation>
+    </message>
+</context>
+<context>
+    <name>QWidgetTextControl</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="34"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Visszavonás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="35"/>
+        <source>&amp;Redo</source>
+        <translation>Új&amp;ra</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="36"/>
+        <source>Cu&amp;t</source>
+        <translation>&amp;Kivágás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="37"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Másolás</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="38"/>
+        <source>Copy &amp;Link Location</source>
+        <translation>&amp;Hivatkozás helyének másolása</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="39"/>
+        <source>&amp;Paste</source>
+        <translation>&amp;Beillesztés</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="40"/>
+        <source>Delete</source>
+        <translation>Törlés</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="41"/>
+        <source>Select All</source>
+        <translation>Összes kijelölése</translation>
+    </message>
+</context>
 </TS>

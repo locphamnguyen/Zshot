@@ -19,6 +19,7 @@
 #include "utils/confighandler.h"
 #include "utils/filenamehandler.h"
 #include "utils/pathinfo.h"
+#include "utils/uilanguage.h"
 #include "utils/valuehandler.h"
 
 #if !(defined(Q_OS_MACOS) || defined(Q_OS_WIN))
@@ -111,76 +112,35 @@ QSharedMemory* guiMutexLock()
 
 void configureTranslation(QTranslator& translator, QTranslator& qtTranslator)
 {
-    bool foundTranslation;
-    // Configure translations
-    for (const QString& path : PathInfo::translationsPaths()) {
-        if (ConfigHandler().uiLanguage() == QStringLiteral("auto")) {
-            // Load language, which was detected from the system
-            foundTranslation =
-              translator.load(QLocale(),
-                              QStringLiteral("Internationalization"),
-                              QStringLiteral("_"),
-                              path);
-            if (!foundTranslation) {
-                // Neither the exact locale nor the bare language is shipped
-                // (it_CH with only it_IT available): take any translation
-                // of the same language rather than falling back to English.
-                QString language = QLocale().name().section('_', 0, 0);
-                QStringList sameLanguage = QDir(path).entryList(
-                  { QStringLiteral("Internationalization_%1_*.qm")
-                      .arg(language) },
-                  QDir::Files);
-                foundTranslation =
-                  !sameLanguage.isEmpty() &&
-                  translator.load(sameLanguage.constFirst(), path);
-            }
-        } else {
-            // Load language from settings
-            foundTranslation =
-              translator.load(QStringLiteral("Internationalization_") +
-                                ConfigHandler().uiLanguage(),
-                              path);
-        }
+    // An explicit choice of the user always wins; "auto" follows the system
+    QString language = ConfigHandler().uiLanguage();
+    const QStringList paths = PathInfo::translationsPaths();
+    if (language == UiLanguage::automatic()) {
+        language = UiLanguage::resolve(UiLanguage::systemLanguages(),
+                                       UiLanguage::available(paths));
+    }
+
+    bool foundTranslation = false;
+    for (const QString& path : paths) {
+        foundTranslation = translator.load(
+          QStringLiteral("Internationalization_") + language, path);
         if (foundTranslation) {
             break;
         }
     }
-    if (!foundTranslation) {
-        if (ConfigHandler().uiLanguage() == QStringLiteral("auto")) {
-            QLocale l;
-            qWarning() << QStringLiteral("No Zshot translation found for %1")
-                            .arg(l.uiLanguages().join(", "));
-        } else {
-            qWarning() << QStringLiteral("No Zshot translation found for %1")
-                            .arg(ConfigHandler().uiLanguage());
-        }
+    if (!foundTranslation && language != QStringLiteral("en")) {
+        qWarning()
+          << QStringLiteral("No Zshot translation found for %1").arg(language);
     }
 
-    if (ConfigHandler().uiLanguage() == QStringLiteral("auto")) {
-        foundTranslation =
-          qtTranslator.load(QLocale::system(),
-                            "qt",
-                            "_",
-                            QLibraryInfo::path(QLibraryInfo::TranslationsPath));
-    } else {
-        foundTranslation = qtTranslator.load(
-          QStringLiteral("qt_") + ConfigHandler().uiLanguage(),
-
-          QLibraryInfo::path(QLibraryInfo::TranslationsPath));
+    // Qt's own texts, in the same language. The packages do not ship these
+    // files and Qt has none for some languages (vi, hi, id, fil), so the
+    // buttons and edit menus are also in our translations, which come first.
+    if (qtTranslator.load(QStringLiteral("qtbase_") + language,
+                          QLibraryInfo::path(QLibraryInfo::TranslationsPath))) {
+        qApp->installTranslator(&qtTranslator);
     }
-    if (!foundTranslation) {
-        if (ConfigHandler().uiLanguage() == QStringLiteral("auto")) {
-            qWarning() << QStringLiteral("No Qt translation found for %1")
-                            .arg(QLocale::languageToString(
-                              QLocale::system().language()));
-        } else {
-            qWarning() << QStringLiteral("No Qt translation found for %1")
-                            .arg(ConfigHandler().uiLanguage());
-        }
-    }
-
     qApp->installTranslator(&translator);
-    qApp->installTranslator(&qtTranslator);
 }
 
 void configureApp(bool gui, QTranslator& translator, QTranslator& qtTranslator)

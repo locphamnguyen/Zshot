@@ -3403,4 +3403,178 @@ Možná budete muset napsat před &apos;#&apos; opačné (obrácené) lomítko, 
         <translation>%1 (%2)</translation>
     </message>
 </context>
+<context>
+    <name>QLineEdit</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="27"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Zpět</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="28"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Znovu</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="29"/>
+        <source>Cu&amp;t</source>
+        <translation>&amp;Vyjmout</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="30"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Kopírovat</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="31"/>
+        <source>&amp;Paste</source>
+        <translation>&amp;Vložit</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="32"/>
+        <source>Delete</source>
+        <translation>Smazat</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="33"/>
+        <source>Select All</source>
+        <translation>Vybrat vše</translation>
+    </message>
+</context>
+<context>
+    <name>QPlatformTheme</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="9"/>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="10"/>
+        <source>Save</source>
+        <translation>Uložit</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="11"/>
+        <source>Save All</source>
+        <translation>Uložit vše</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="12"/>
+        <source>Open</source>
+        <translation>Otevřít</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="13"/>
+        <source>&amp;Yes</source>
+        <translation>&amp;Ano</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="14"/>
+        <source>Yes to &amp;All</source>
+        <translation>Ano, &amp;vše</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="15"/>
+        <source>&amp;No</source>
+        <translation>&amp;Ne</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="16"/>
+        <source>N&amp;o to All</source>
+        <translation>N&amp;e, žádné</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="17"/>
+        <source>Abort</source>
+        <translation>Zrušit</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="18"/>
+        <source>Retry</source>
+        <translation>Opakovat</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="19"/>
+        <source>Ignore</source>
+        <translation>Ignorovat</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="20"/>
+        <source>Close</source>
+        <translation>Zavřít</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="21"/>
+        <source>Cancel</source>
+        <translation>Zrušit</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="22"/>
+        <source>Discard</source>
+        <translation>Zahodit</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="23"/>
+        <source>Help</source>
+        <translation>Nápověda</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="24"/>
+        <source>Apply</source>
+        <translation>Použít</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="25"/>
+        <source>Reset</source>
+        <translation>Vrátit</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="26"/>
+        <source>Restore Defaults</source>
+        <translation>Obnovit výchozí</translation>
+    </message>
+</context>
+<context>
+    <name>QWidgetTextControl</name>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="34"/>
+        <source>&amp;Undo</source>
+        <translation>&amp;Zpět</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="35"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Znovu</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="36"/>
+        <source>Cu&amp;t</source>
+        <translation>Vyj&amp;mout</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="37"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Kopírovat</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="38"/>
+        <source>Copy &amp;Link Location</source>
+        <translation>&amp;Kopírovat adresu odkazu</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="39"/>
+        <source>&amp;Paste</source>
+        <translation>&amp;Vložit</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="40"/>
+        <source>Delete</source>
+        <translation>Smazat</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/qtstandardtexts.cpp" line="41"/>
+        <source>Select All</source>
+        <translation>Vybrat vše</translation>
+    </message>
+</context>
 </TS>

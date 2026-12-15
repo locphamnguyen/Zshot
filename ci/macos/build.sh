@@ -21,6 +21,13 @@ cmake -G Ninja -S . -B "$B" -DCMAKE_BUILD_TYPE=Release \
 nice -n 10 cmake --build "$B" -j "${ZSHOT_JOBS:-4}"
 
 APP="$B/src/zshot.app"
+cmake --build "$B" --target ui_language_test
+# the runner is Apple Silicon without Rosetta: it cannot run x86_64 programs
+if arch "-$ARCH" /usr/bin/true 2>/dev/null; then
+  "$B/src/ui_language_test" "$APP/Contents/Resources/translations"
+else
+  echo "ui_language_test: built only, this Mac cannot run $ARCH"
+fi
 # macdeployqt copies the universal Qt frameworks: keep only this architecture
 find "$APP/Contents" -type f \( -perm -u+x -o -name '*.dylib' \) -print0 |
   while IFS= read -r -d '' f; do

@@ -150,6 +150,8 @@ BackgroundWindow::BackgroundWindow(const QPixmap& capture,
     footerLayout->addLayout(buttons);
     footerLayout->addWidget(hint);
     sideLayout->addWidget(footer);
+    // Longer button texts (German, French) need more than the usual width
+    side->setFixedWidth(qMax(SIDE_WIDTH, footer->minimumSizeHint().width()));
 
     auto* row = new QHBoxLayout();
     row->setContentsMargins(0, 0, 0, 0);

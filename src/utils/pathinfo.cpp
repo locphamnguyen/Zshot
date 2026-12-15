@@ -28,6 +28,8 @@ QStringList PathInfo::translationsPaths()
            // Inside the app bundle: Contents/MacOS/../Resources/translations
            << QDir::cleanPath(binaryPath + "/../Resources/translations")
 #endif
+           // Next to the binary's prefix, wherever it is mounted (AppImage)
+           << QDir::cleanPath(binaryPath + "/../share/flameshot/translations")
            << QStringLiteral(APP_PREFIX) + "/share/flameshot/translations"
            << trPath << QStringLiteral("/usr/share/flameshot/translations")
            << QStringLiteral("/usr/local/share/flameshot/translations");

@@ -26,8 +26,17 @@
   </Dependencies>
 
   <Resources>
+    <!-- the fully translated languages (ci/complete_translations.txt) -->
     <Resource Language="vi-VN" />
     <Resource Language="en-US" />
+    <Resource Language="de-DE" />
+    <Resource Language="es-MX" />
+    <Resource Language="fil-PH" />
+    <Resource Language="fr-FR" />
+    <Resource Language="hi-IN" />
+    <Resource Language="id-ID" />
+    <Resource Language="pt-BR" />
+    <Resource Language="zh-CN" />
   </Resources>
 
   <Applications>

@@ -81,6 +81,12 @@ void UtilityPanel::pushWidget(QWidget* widget)
     m_layout->insertWidget(m_layout->count() - 1, widget);
 }
 
+int UtilityPanel::contentWidth() const
+{
+    return m_internalPanel->widget()->minimumSizeHint().width() +
+           2 * m_internalPanel->frameWidth();
+}
+
 void UtilityPanel::show()
 {
     if (!m_internalPanel->isHidden()) {
