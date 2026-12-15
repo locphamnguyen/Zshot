@@ -211,11 +211,17 @@ GPLv3.
 
 ## Ảnh chụp / Screenshots
 
-1920×1080 PNG, chụp bằng chính Zshot. Nền là trang báo cáo dựng sẵn với số
-liệu mẫu, không có dữ liệu cá nhân hay dữ liệu khách hàng (đã kiểm từng ảnh;
-đường dẫn lưu trong ảnh Cài đặt là `C:/Users/Public/Pictures`).
-/ Captured with Zshot itself over a mock report page with sample numbers; no
-personal or customer data.
+1920×1080 PNG, chụp trên Windows 10 (cửa sổ, khung viền và thanh tác vụ của
+Windows) bằng Zshot 1.1.3 (`Zshot v1.1.3 (c63537fa)`, cùng commit với gói
+MSIX). Nền là trang báo cáo dựng sẵn với số liệu mẫu mở trong cửa sổ Windows,
+không có dữ liệu cá nhân hay dữ liệu khách hàng (đã kiểm từng ảnh; đường dẫn
+lưu trong ảnh Cài đặt là `C:/Users/Public/Pictures`). Bộ ảnh cũ chụp trên
+macOS bị Microsoft từ chối (10.1.1.3 Inaccurate Representation, 15/12/2026)
+nên đã thay toàn bộ.
+/ Captured on Windows 10 (Windows window frames and taskbar) with Zshot 1.1.3,
+built from the same commit as the MSIX package, over a mock report page with
+sample numbers; no personal or customer data. Replaces the earlier set taken
+on macOS, which certification rejected under 10.1.1.3.
 
 | # | Tiếng Việt (`screenshots/vi/`) | English (`screenshots/en/`) | Chú thích / Caption |
 |---|---|---|---|
