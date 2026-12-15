@@ -17,8 +17,14 @@ find src \( -name '*.h' -o -name '*.cpp' \) -print0 |
   xargs -0 clang-format --style=file --dry-run --Werror
 echo "::endgroup::"
 
-echo "::group::Vietnamese translation complete"
-bash ci/check_translations.sh vi
+echo "::group::translations complete"
+# languages that must stay fully translated (ci/complete_translations.txt)
+TR_FAIL=0
+for lang in $(cat ci/complete_translations.txt); do
+  echo "$lang:"
+  bash ci/check_translations.sh "$lang" || TR_FAIL=1
+done
+[ "$TR_FAIL" = 0 ]
 echo "::endgroup::"
 
 echo "::group::build"

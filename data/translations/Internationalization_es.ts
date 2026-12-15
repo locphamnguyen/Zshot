@@ -4,24 +4,20 @@
 <context>
     <name>AbstractWidgetList</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="52"/>
         <source>Add New</source>
-        <translation>Añadir Nuevo</translation>
+        <translation type="vanished">Añadir Nuevo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="103"/>
         <source>Move Up</source>
-        <translation>Subir</translation>
+        <translation type="vanished">Subir</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="104"/>
         <source>Move Down</source>
-        <translation>Bajar</translation>
+        <translation type="vanished">Bajar</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="105"/>
         <source>Remove</source>
-        <translation>Eliminar</translation>
+        <translation type="vanished">Eliminar</translation>
     </message>
 </context>
 <context>
@@ -35,6 +31,25 @@
         <location filename="../../src/tools/accept/accepttool.cpp" line="41"/>
         <source>Accept the capture</source>
         <translation>Aceptar la captura</translation>
+    </message>
+</context>
+<context>
+    <name>AnnouncementBanner</name>
+    <message>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="41"/>
+        <source>Announcement</source>
+        <translation>Aviso</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="53"/>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="54"/>
+        <source>Close this announcement</source>
+        <translation>Cerrar este aviso</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="97"/>
+        <source>View details</source>
+        <translation>Ver detalles</translation>
     </message>
 </context>
 <context>
@@ -53,33 +68,35 @@
 <context>
     <name>AppLauncherWidget</name>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="51"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="53"/>
         <source>Open With</source>
         <translation>Abrir Con</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="80"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="82"/>
         <source>Launch in terminal</source>
         <translation>Lanzar en terminal</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="81"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="83"/>
         <source>Keep open after selection</source>
         <translation>Mantener abierto tras la selección</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="117"/>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="151"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="123"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="130"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="165"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="117"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="123"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="130"/>
         <source>Unable to write in</source>
         <translation>Imposible escribir en</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="151"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="165"/>
         <source>Unable to launch in terminal.</source>
         <translation>Imposible lanzar en terminal.</translation>
     </message>
@@ -87,14 +104,280 @@
 <context>
     <name>ArrowTool</name>
     <message>
-        <location filename="../../src/tools/arrow/arrowtool.cpp" line="78"/>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="145"/>
         <source>Arrow</source>
         <translation>Flecha</translation>
     </message>
     <message>
-        <location filename="../../src/tools/arrow/arrowtool.cpp" line="88"/>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="155"/>
         <source>Set the Arrow as the paint tool</source>
         <translation>Establecer la Flecha como la herramienta de dibujo</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="209"/>
+        <source>Arrow style:</source>
+        <translation>Estilo de flecha:</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="212"/>
+        <source>Default</source>
+        <translation>Predeterminado</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="213"/>
+        <source>Curved</source>
+        <translation>Curva</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundConf</name>
+    <message>
+        <location filename="../../src/config/backgroundconf.cpp" line="68"/>
+        <source>Put every capture on this background</source>
+        <translation>Poner cada captura sobre este fondo</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/backgroundconf.cpp" line="71"/>
+        <source>When off, use the Beautify button (G) of the capture toolbar or the --background option</source>
+        <translation>Si está desactivado, usa el botón Embellecer (G) de la barra de herramientas de captura o la opción --background</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/backgroundconf.cpp" line="100"/>
+        <source>Preview</source>
+        <translation>Vista previa</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundEditor</name>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="213"/>
+        <source>Output ratio</source>
+        <translation>Proporción de salida</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="219"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="747"/>
+        <source>Auto</source>
+        <comment>output ratio</comment>
+        <translation>Automático</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="236"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="652"/>
+        <source>Background</source>
+        <translation>Fondo</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Wallpaper</source>
+        <translation>Fondo de pantalla</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Gradient</source>
+        <translation>Degradado</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Color</source>
+        <translation>Color</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Image</source>
+        <translation>Imagen</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="311"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="322"/>
+        <source>Show all</source>
+        <translation>Mostrar todo</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="321"/>
+        <source>Show less</source>
+        <translation>Mostrar menos</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="367"/>
+        <source>Auto</source>
+        <translation>Automático</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="370"/>
+        <source>Average color of the capture edges</source>
+        <translation>Color promedio de los bordes de la captura</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="371"/>
+        <source>Transparent</source>
+        <translation>Transparente</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="411"/>
+        <source>Choose color...</source>
+        <translation>Elegir color...</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="420"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="540"/>
+        <source>Choose a color</source>
+        <translation>Elige un color</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="447"/>
+        <source>Drop images here or</source>
+        <translation>Suelta imágenes aquí o</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="448"/>
+        <source>choose from the computer</source>
+        <translation>elígelas de la computadora</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="449"/>
+        <source>Images are kept in the library for next time</source>
+        <translation>Las imágenes se guardan en la biblioteca para la próxima vez</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="457"/>
+        <source>Adjustments</source>
+        <translation>Ajustes</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="460"/>
+        <source>Padding</source>
+        <translation>Margen</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="465"/>
+        <source>Corner radius</source>
+        <translation>Radio de las esquinas</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="470"/>
+        <source>Shadow</source>
+        <translation>Sombra</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="475"/>
+        <source>Background blur</source>
+        <translation>Desenfoque del fondo</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="481"/>
+        <source>Border</source>
+        <translation>Borde</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="536"/>
+        <source>Border color</source>
+        <translation>Color del borde</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="638"/>
+        <source>Add background images</source>
+        <translation>Agregar imágenes de fondo</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="640"/>
+        <source>Images</source>
+        <translation>Imágenes</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="653"/>
+        <source>Unable to add %1 to the image library</source>
+        <translation>No se pudo agregar %1 a la biblioteca de imágenes</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="728"/>
+        <source>Add</source>
+        <translation>Agregar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="730"/>
+        <source>Add images from the computer</source>
+        <translation>Agregar imágenes desde la computadora</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="781"/>
+        <source>%1 wallpapers · %2</source>
+        <translation>%1 fondos de pantalla · %2</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="787"/>
+        <source>%1 wallpapers</source>
+        <translation>%1 fondos de pantalla</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundLibrary</name>
+    <message>
+        <location filename="../../src/utils/backgroundlibrary.cpp" line="32"/>
+        <source>Photo by %1</source>
+        <translation>Foto de %1</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundTool</name>
+    <message>
+        <location filename="../../src/tools/background/backgroundtool.cpp" line="23"/>
+        <source>Background</source>
+        <translation>Fondo</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/background/backgroundtool.cpp" line="33"/>
+        <source>Put the capture on a background</source>
+        <translation>Poner la captura sobre un fondo</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundWindow</name>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="56"/>
+        <source>Zshot - Beautify capture</source>
+        <translation>Zshot - Embellecer captura</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="110"/>
+        <source>Done</source>
+        <translation>Listo</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="117"/>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="147"/>
+        <source>close</source>
+        <translation>cerrar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="120"/>
+        <source>Pin</source>
+        <translation>Fijar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="122"/>
+        <source>Save</source>
+        <translation>Guardar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="124"/>
+        <source>Copy</source>
+        <translation>Copiar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="143"/>
+        <source>copy</source>
+        <translation>copiar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="145"/>
+        <source>save</source>
+        <translation>guardar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="220"/>
+        <source>%1 x %2 px - fit - %3%</source>
+        <translation>%1 × %2 px · ajustado · %3%</translation>
     </message>
 </context>
 <context>
@@ -115,61 +398,67 @@
         <translation type="vanished">&lt;b&gt;Modo de captura&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="32"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="36"/>
         <source>Rectangular Region</source>
         <translation>Región rectangular</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="38"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="42"/>
         <source>Full Screen (Current Display)</source>
         <translation>Pantalla Completa (Monitor Actual)</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="41"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="45"/>
         <source>Full Screen</source>
         <translation>Pantalla Completa</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="46"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="50"/>
         <source>Monitor %1: %2 (%3x%4)</source>
         <translation>Monitor %1: %2 (%3x%4)</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="79"/>
+        <source>Open the capture in the background editor</source>
+        <translation>Abrir la captura en el editor de fondo</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="81"/>
+        <source>Put the capture on a background, round its corners and add a shadow before copying or saving it</source>
+        <translation>Poner la captura sobre un fondo, redondear sus esquinas y agregar una sombra antes de copiarla o guardarla</translation>
     </message>
     <message>
         <source>Full Screen (All Monitors)</source>
         <translation type="vanished">Pantalla Completa (Todos los monitores)</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="71"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="89"/>
         <source>No Delay</source>
         <translation>Sin demora</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="90"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="108"/>
         <source> second</source>
         <translation> segundo</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="94"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="186"/>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="90"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="108"/>
         <source> seconds</source>
         <translation> segundos</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="166"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="188"/>
         <source>Take new screenshot</source>
         <translation>Tomar nueva captura de pantalla</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="47"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="181"/>
         <source>Area:</source>
         <translation>Área:</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="14"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="179"/>
         <source>Capture Launcher</source>
         <translation>Capturar Lanzador</translation>
     </message>
@@ -179,25 +468,21 @@
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="32"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="180"/>
         <source>Capture Mode</source>
         <translation>Modo de Captura</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="64"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="183"/>
         <source>Delay:</source>
         <translation>Demora:</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="71"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="184"/>
         <source>Monitor:</source>
         <translation>Monitor:</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="87"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="185"/>
         <source>WxH+x+y</source>
         <translation>WxH+x+y</translation>
     </message>
@@ -209,74 +494,82 @@
         <translation type="vanished">Imposible capturar la pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="468"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
         <source>Mouse</source>
         <translation>Mouse</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="468"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
         <source>Select screenshot area</source>
         <translation>Seleccionar área de captura de pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="482"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
         <source>Mouse Wheel</source>
         <translation>Rueda del Ratón</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="482"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
         <source>Change tool size</source>
         <translation>Cambiar tamaño de la herramienta</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="483"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
         <source>Right Click</source>
         <translation>Clic Derecho</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="483"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
         <source>Show color picker</source>
         <translation>Mostrar el selector de color</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="485"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="496"/>
         <source>Open side panel</source>
         <translation>Abrir panel lateral</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="486"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="486"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
         <source>Exit</source>
         <translation>Salir</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="527"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="538"/>
         <source>Quit Capture</source>
         <translation>Salir de la Captura</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="528"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="539"/>
         <source>Are you sure you want to quit capture?</source>
         <translation>¿Seguro que quieres dejar de capturar?</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="533"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="544"/>
         <source>Do not show this again</source>
         <translation>No mostrar de nuevo</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="777"/>
-        <source>Flameshot has lost focus. Keyboard shortcuts won&apos;t work until you click somewhere.</source>
-        <translation>Flameshot ha perdido el foco. Los atajos de teclado no funcionarán a menos de que hagas clic en alguna parte.</translation>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="787"/>
+        <source>Zshot has lost focus. Keyboard shortcuts won&apos;t work until you click somewhere.</source>
+        <translation>Zshot perdió el foco. Los atajos de teclado no funcionarán hasta que hagas clic en algún lugar.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="783"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="793"/>
+        <source>Configuration error resolved. Launch `zshot gui` again to apply it.</source>
+        <translation>Error de configuración resuelto. Vuelve a ejecutar `zshot gui` para aplicarlo.</translation>
+    </message>
+    <message>
+        <source>Flameshot has lost focus. Keyboard shortcuts won&apos;t work until you click somewhere.</source>
+        <translation type="vanished">Flameshot ha perdido el foco. Los atajos de teclado no funcionarán a menos de que hagas clic en alguna parte.</translation>
+    </message>
+    <message>
         <source>Configuration error resolved. Launch `flameshot gui` again to apply it.</source>
-        <translation>Error de configuración resuelto. Lanza `flameshot gui` de nuevo para aplicarlo.</translation>
+        <translation type="vanished">Error de configuración resuelto. Lanza `flameshot gui` de nuevo para aplicarlo.</translation>
     </message>
     <message>
         <source>Select an area with the mouse, or press Esc to exit.
@@ -291,7 +584,7 @@ Usa la rueda del ratón para cambiar el grosor de la herramienta.
 Presiona Espacio para abrir el panel lateral.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1215"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1232"/>
         <source>Tool Settings</source>
         <translation>Ajustes de herramienta</translation>
     </message>
@@ -299,12 +592,12 @@ Presiona Espacio para abrir el panel lateral.</translation>
 <context>
     <name>CircleCountTool</name>
     <message>
-        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="69"/>
+        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="72"/>
         <source>Circle Counter</source>
         <translation>Contador Circular</translation>
     </message>
     <message>
-        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="87"/>
+        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="90"/>
         <source>Add an autoincrementing counter bubble</source>
         <translation>Añadir una burbuja contadora de incremento automático</translation>
     </message>
@@ -325,58 +618,40 @@ Presiona Espacio para abrir el panel lateral.</translation>
 <context>
     <name>ColorDialog</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="19"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="312"/>
         <source>Select Color</source>
-        <translation>Seleccionar Color</translation>
+        <translation type="vanished">Seleccionar Color</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="60"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="313"/>
         <source>Saturation</source>
-        <translation>Saturación</translation>
+        <translation type="vanished">Saturación</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="67"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="314"/>
         <source>Hue</source>
-        <translation>Tono</translation>
+        <translation type="vanished">Tono</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="84"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="315"/>
         <source>Hex</source>
-        <translation>Hex</translation>
+        <translation type="vanished">Hex</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="91"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="316"/>
         <source>Blue</source>
-        <translation>Azul</translation>
+        <translation type="vanished">Azul</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="128"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="317"/>
         <source>Value</source>
-        <translation>Valor</translation>
+        <translation type="vanished">Valor</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="135"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="318"/>
         <source>Green</source>
-        <translation>Verde</translation>
+        <translation type="vanished">Verde</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="142"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="319"/>
         <source>Alpha</source>
-        <translation>Alfa</translation>
+        <translation type="vanished">Alfa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="149"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="320"/>
         <source>Red</source>
-        <translation>Rojo</translation>
+        <translation type="vanished">Rojo</translation>
     </message>
 </context>
 <context>
@@ -510,40 +785,40 @@ Presiona Espacio para abrir el panel lateral.</translation>
 <context>
     <name>ConfigHandler</name>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="600"/>
+        <location filename="../../src/utils/confighandler.cpp" line="643"/>
         <source>Unrecognized setting: &apos;%1&apos;
 </source>
         <translation>Ajuste no reconocido: &quot;%1&quot;
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="608"/>
+        <location filename="../../src/utils/confighandler.cpp" line="651"/>
         <source>Unrecognized shortcut name: &apos;%1&apos;.
 </source>
         <translation>Nombre de atajo no reconocido: &quot;%1&quot;
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="651"/>
+        <location filename="../../src/utils/confighandler.cpp" line="694"/>
         <source>Shortcut conflict: &apos;%1&apos; and &apos;%2&apos; have the same shortcut: %3
 </source>
         <translation>Conflicto de atajos: &quot;%1&quot; y &quot;%2&quot; tienen el mismo atajo: %3
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="689"/>
+        <location filename="../../src/utils/confighandler.cpp" line="732"/>
         <source>Bad value in &apos;%1&apos;. Expected: %2
 </source>
         <translation>Valor inadecuado en &quot;%1&quot;. Se espera: %2
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="738"/>
+        <location filename="../../src/utils/confighandler.cpp" line="781"/>
         <source>You have successfully resolved the configuration error.</source>
         <translation>Has resuelto exitosamente el error de configuración.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="761"/>
+        <location filename="../../src/utils/confighandler.cpp" line="804"/>
         <source>The configuration contains an error. Open configuration to resolve.</source>
         <translation>La configuración contiene un error. Abre la configuración para resolverlo.</translation>
     </message>
@@ -552,7 +827,7 @@ Presiona Espacio para abrir el panel lateral.</translation>
         <translation type="vanished">La configuración contiene un error. Revirtiendo a la predeterminada.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="816"/>
+        <location filename="../../src/utils/confighandler.cpp" line="859"/>
         <source>Bad config key &apos;%1&apos; in ConfigHandler. Please report this as a bug.</source>
         <translation>Clave de configuración inadecuada &quot;%1&quot; en ConfigHandler. Por favor, reporta esto como un error.</translation>
     </message>
@@ -617,37 +892,52 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
 <context>
     <name>ConfigWindow</name>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="39"/>
+        <location filename="../../src/config/configwindow.cpp" line="94"/>
         <source>Configuration</source>
         <translation>Configuración</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="67"/>
+        <location filename="../../src/config/configwindow.cpp" line="122"/>
         <source>Interface</source>
         <translation>Interfaz</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="77"/>
+        <location filename="../../src/config/configwindow.cpp" line="132"/>
         <source>Filename Editor</source>
         <translation>Editor de Nombre</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="58"/>
+        <location filename="../../src/config/configwindow.cpp" line="113"/>
         <source>General</source>
         <translation>General</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="86"/>
+        <location filename="../../src/config/configwindow.cpp" line="60"/>
+        <source>version %1</source>
+        <translation>versión %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/configwindow.cpp" line="70"/>
+        <source>Based on Flameshot - GPLv3</source>
+        <translation>Basado en Flameshot - GPLv3</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/configwindow.cpp" line="142"/>
+        <source>Background</source>
+        <translation>Fondo</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/configwindow.cpp" line="151"/>
         <source>Shortcuts</source>
         <translation>Atajos</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="119"/>
+        <location filename="../../src/config/configwindow.cpp" line="209"/>
         <source>Resolve</source>
         <translation>Resolver</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="123"/>
+        <location filename="../../src/config/configwindow.cpp" line="213"/>
         <source>&lt;b&gt;Configuration file has errors. Resolve them before continuing.&lt;/b&gt;</source>
         <translation>&lt;b&gt;El archivo de configuración contiene errores. Resuélvelos antes de continuar.&lt;/b&gt;</translation>
     </message>
@@ -803,17 +1093,17 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
 <context>
     <name>Flameshot</name>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="122"/>
+        <location filename="../../src/core/flameshot.cpp" line="171"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="122"/>
+        <location filename="../../src/core/flameshot.cpp" line="171"/>
         <source>Unable to close active modal widgets</source>
         <translation>No es posible cerrar los widgets modales activos</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="441"/>
+        <location filename="../../src/core/flameshot.cpp" line="564"/>
         <source>URL copied to clipboard.</source>
         <translation>URL copiada al portapapeles.</translation>
     </message>
@@ -825,18 +1115,18 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <translation type="vanished">Nueva versión %1 está disponible</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="272"/>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="436"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="278"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="438"/>
         <source>You have the latest version</source>
         <translation>Tienes la última versión</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="445"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="446"/>
         <source>Failed to get information about the latest version.</source>
         <translation>No se pudo obtener información sobre la última versión.</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="468"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="469"/>
         <source>Unable to connect via DBus</source>
         <translation>No se puede conectar a través de DBus</translation>
     </message>
@@ -915,47 +1205,47 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
 <context>
     <name>GeneralConf</name>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="195"/>
-        <location filename="../../src/config/generalconf.cpp" line="379"/>
+        <location filename="../../src/config/generalconf.cpp" line="198"/>
+        <location filename="../../src/config/generalconf.cpp" line="380"/>
         <source>Import</source>
         <translation>Importar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="201"/>
-        <location filename="../../src/config/generalconf.cpp" line="210"/>
-        <location filename="../../src/config/generalconf.cpp" line="235"/>
-        <location filename="../../src/config/generalconf.cpp" line="754"/>
+        <location filename="../../src/config/generalconf.cpp" line="204"/>
+        <location filename="../../src/config/generalconf.cpp" line="213"/>
+        <location filename="../../src/config/generalconf.cpp" line="238"/>
+        <location filename="../../src/config/generalconf.cpp" line="778"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="201"/>
+        <location filename="../../src/config/generalconf.cpp" line="204"/>
         <source>Unable to read file.</source>
         <translation>Imposible leer el archivo.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="210"/>
-        <location filename="../../src/config/generalconf.cpp" line="235"/>
+        <location filename="../../src/config/generalconf.cpp" line="213"/>
+        <location filename="../../src/config/generalconf.cpp" line="238"/>
         <source>Unable to write file.</source>
         <translation>Imposible escribir el archivo.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="222"/>
+        <location filename="../../src/config/generalconf.cpp" line="225"/>
         <source>Save File</source>
         <translation>Guardar Archivo</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="244"/>
+        <location filename="../../src/config/generalconf.cpp" line="247"/>
         <source>Confirm Reset</source>
         <translation>Confirmar Reinicio</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="245"/>
+        <location filename="../../src/config/generalconf.cpp" line="248"/>
         <source>Are you sure you want to reset the configuration?</source>
         <translation>¿Estás seguro de que quieres reiniciar la configuración?</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="276"/>
+        <location filename="../../src/config/generalconf.cpp" line="279"/>
         <source>Show help message</source>
         <translation>Mostrar mensaje de ayuda</translation>
     </message>
@@ -964,7 +1254,7 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <translation type="vanished">Muestra el mensaje de ayuda al iniciar el modo de captura.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="301"/>
+        <location filename="../../src/config/generalconf.cpp" line="304"/>
         <source>Show the side panel button</source>
         <translation>Mostrar el botón del panel lateral</translation>
     </message>
@@ -973,12 +1263,12 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <translation type="vanished">Muestra el botón de alternancia del panel lateral en el modo de captura.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="314"/>
+        <location filename="../../src/config/generalconf.cpp" line="317"/>
         <source>Show desktop notifications</source>
         <translation>Mostrar notificaciones del escritorio</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="339"/>
+        <location filename="../../src/config/generalconf.cpp" line="341"/>
         <source>Show tray icon</source>
         <translation>Mostrar icono en la bandeja</translation>
     </message>
@@ -987,34 +1277,33 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <translation type="vanished">Mostrar el icono en la bandeja del sistema</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="352"/>
+        <location filename="../../src/config/generalconf.cpp" line="353"/>
         <source>Confirmation required to delete screenshot from the latest uploads</source>
         <translation>Se requiere confirmación para borrar la captura de pantalla de las últimas subidas</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="367"/>
+        <location filename="../../src/config/generalconf.cpp" line="368"/>
         <source>Configuration File</source>
         <translation>Archivo de Configuración</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="372"/>
+        <location filename="../../src/config/generalconf.cpp" line="373"/>
         <source>Export</source>
         <translation>Exportar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="386"/>
+        <location filename="../../src/config/generalconf.cpp" line="387"/>
         <source>Reset</source>
         <translation>Reiniciar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="397"/>
+        <location filename="../../src/config/generalconf.cpp" line="398"/>
         <source>Automatic check for updates</source>
         <translation>Comprobación automática de actualizaciones</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="411"/>
         <source>Allow multiple flameshot GUI instances simultaneously</source>
-        <translation>Permitir múltiples instancias simultáneas del GUI de flameshot</translation>
+        <translation type="vanished">Permitir múltiples instancias simultáneas del GUI de flameshot</translation>
     </message>
     <message>
         <source>This allows you to take screenshots of flameshot itself for example.</source>
@@ -1033,17 +1322,17 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <translation type="vanished">Lanzar Flameshot</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="448"/>
+        <location filename="../../src/config/generalconf.cpp" line="457"/>
         <source>Show welcome message on launch</source>
         <translation>Mostrar mensaje de bienvenida en el lanzamiento</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="476"/>
+        <location filename="../../src/config/generalconf.cpp" line="485"/>
         <source>Use large predefined color palette</source>
         <translation>Usar una gran paleta de colores predefinida</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="500"/>
+        <location filename="../../src/config/generalconf.cpp" line="509"/>
         <source>Copy URL after upload</source>
         <translation>Copiar URL después de subir</translation>
     </message>
@@ -1052,7 +1341,7 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <translation type="vanished">Copie la URL y cierre la ventana después de la carga</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="512"/>
+        <location filename="../../src/config/generalconf.cpp" line="521"/>
         <source>Save image after copy</source>
         <translation>Guardar imagen tras copia</translation>
     </message>
@@ -1061,42 +1350,42 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <translation type="vanished">Guardar archivo de imagen luego de copiarlo</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="277"/>
+        <location filename="../../src/config/generalconf.cpp" line="280"/>
         <source>Show the help message at the beginning in the capture mode</source>
         <translation>Mostrar el mensaje de ayuda al inicio en el modo de captura</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="287"/>
+        <location filename="../../src/config/generalconf.cpp" line="290"/>
         <source>Use last region for GUI mode</source>
         <translation>Utilizar la última región para el modo GUI</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="289"/>
+        <location filename="../../src/config/generalconf.cpp" line="292"/>
         <source>Use the last region as the default selection for the next screenshot in GUI mode</source>
         <translation>Utilizar la última región como selección por defecto para la siguiente captura de pantalla en modo GUI</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="303"/>
+        <location filename="../../src/config/generalconf.cpp" line="306"/>
         <source>Show the side panel toggle button in the capture mode</source>
         <translation>Mostrar el botón de alternancia del panel lateral en el modo de captura</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="315"/>
+        <location filename="../../src/config/generalconf.cpp" line="318"/>
         <source>Enable desktop notifications</source>
         <translation>Activar notificaciones de escritorio</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="326"/>
+        <location filename="../../src/config/generalconf.cpp" line="329"/>
         <source>Show abort notifications</source>
         <translation>Mostrar notificaciones de cancelación</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="327"/>
+        <location filename="../../src/config/generalconf.cpp" line="330"/>
         <source>Enable abort notifications</source>
         <translation>Permitir notificaciones de cancelación</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="340"/>
+        <location filename="../../src/config/generalconf.cpp" line="342"/>
         <source>Show icon in the system tray</source>
         <translation>Mostrar icono en la bandeja del sistema</translation>
     </message>
@@ -1109,36 +1398,35 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <translation type="vanished">Grim es una utilidad solo para wayland para capturar pantallas basadas en el protocolo screencopy. Por lo general, solo se habilita en gestores de ventanas wayland mínimos como sway, hyprland, etc.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="355"/>
+        <location filename="../../src/config/generalconf.cpp" line="356"/>
         <source>Ask for confirmation to delete screenshot from the latest uploads</source>
         <translation>Pedir confirmación para eliminar las capturas de pantalla de las últimas subidas</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="398"/>
+        <location filename="../../src/config/generalconf.cpp" line="399"/>
         <source>Check for updates automatically</source>
         <translation>Comprobar las actualizaciones automáticamente</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="412"/>
         <source>This allows you to take screenshots of Flameshot itself for example</source>
-        <translation>Esto le permite tomar capturas de pantalla de Flameshot mismo, por ejemplo</translation>
+        <translation type="vanished">Esto le permite tomar capturas de pantalla de Flameshot mismo, por ejemplo</translation>
     </message>
     <message>
         <source>Launch Flameshot daemon when computer is booted</source>
         <translation type="vanished">Lanzar daemon de Flameshot al iniciar el equipo</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="451"/>
+        <location filename="../../src/config/generalconf.cpp" line="460"/>
         <source>Show the welcome message box in the middle of the screen while taking a screenshot</source>
         <translation>Mostrar el cuadro de mensaje de bienvenida en el centro de la pantalla mientras se toma una captura de pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="478"/>
+        <location filename="../../src/config/generalconf.cpp" line="487"/>
         <source>Use a large predefined color palette</source>
         <translation>Utilice una amplia paleta de colores predefinida</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="488"/>
+        <location filename="../../src/config/generalconf.cpp" line="497"/>
         <source>Copy on double click</source>
         <translation>Copiar al hacer doble clic</translation>
     </message>
@@ -1151,250 +1439,299 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <translation type="vanished">Copiar la URL y cerrar la ventana después de que la subida haya sido exitosa</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="424"/>
+        <location filename="../../src/config/generalconf.cpp" line="425"/>
         <source>Automatically unload from memory when it is not needed</source>
         <translation>Descarga automáticamente de la memoria cuando no se necesite</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="425"/>
+        <location filename="../../src/config/generalconf.cpp" line="426"/>
         <source>Automatically close daemon (background process) when it is not needed</source>
         <translation>Cerrar automáticamente el daemon (proceso en segundo plano) cuando no se necesite</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="436"/>
+        <location filename="../../src/config/generalconf.cpp" line="437"/>
         <source>Launch in background at startup</source>
         <translation>Ejecutar en segundo plano al iniciar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="437"/>
         <source>Launch Flameshot daemon (background process) when computer is booted</source>
-        <translation>Ejecutar Flameshot daemon (proceso en segundo plano) cuando se inicie el ordenador</translation>
+        <translation type="vanished">Ejecutar Flameshot daemon (proceso en segundo plano) cuando se inicie el ordenador</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="462"/>
+        <location filename="../../src/config/generalconf.cpp" line="412"/>
+        <source>Allow multiple zshot GUI instances simultaneously</source>
+        <translation>Permitir varias instancias de la interfaz de zshot al mismo tiempo</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="414"/>
+        <source>This allows you to take screenshots of Zshot itself for example</source>
+        <translation>Esto te permite, por ejemplo, hacer capturas de pantalla del propio Zshot</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="439"/>
+        <source>Launch Zshot daemon (background process) when computer is booted</source>
+        <translation>Iniciar el servicio de Zshot (proceso en segundo plano) al encender la computadora</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="450"/>
+        <source>Turn this on in Windows Settings &gt; Apps &gt; Startup</source>
+        <translation>Actívalo en Configuración de Windows &gt; Aplicaciones &gt; Inicio</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="471"/>
         <source>Ask before quit capture</source>
         <translation>Preguntar antes de salir de captura</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="465"/>
+        <location filename="../../src/config/generalconf.cpp" line="474"/>
         <source>Show the confirmation prompt before ESC quit</source>
         <translation>Mostrar aviso de confirmación antes de salir mediante ESC</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="490"/>
+        <location filename="../../src/config/generalconf.cpp" line="499"/>
         <source>Enable Copy to clipboard on Double Click</source>
         <translation>Habilitar Copiar al portapapeles al hacer doble clic</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="502"/>
+        <location filename="../../src/config/generalconf.cpp" line="511"/>
         <source>Copy URL after uploading was successful</source>
         <translation>Copiar URL tras una subida exitosa</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="514"/>
+        <location filename="../../src/config/generalconf.cpp" line="523"/>
         <source>After copying the screenshot, save it to a file as well</source>
         <translation>Después de copiar la captura de pantalla, guardarla también en un archivo</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="521"/>
+        <location filename="../../src/config/generalconf.cpp" line="530"/>
+        <source>Copy to clipboard when saving</source>
+        <translation>Copiar al portapapeles al guardar</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="532"/>
+        <source>Copy the image to the clipboard before asking where to save it. Ignored when &quot;Save image after copy&quot; is on.</source>
+        <translation>Copia la imagen al portapapeles antes de preguntar dónde guardarla. Se ignora si «Guardar la imagen después de copiar» está activado.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="540"/>
         <source>Save Path</source>
         <translation>Guardar Ubicación</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="537"/>
+        <location filename="../../src/config/generalconf.cpp" line="556"/>
         <source>Change...</source>
         <translation>Cambiar...</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="545"/>
+        <location filename="../../src/config/generalconf.cpp" line="564"/>
         <source>Use fixed path for screenshots to save</source>
         <translation>Usar ubicación fija para guardar las capturas</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="557"/>
+        <location filename="../../src/config/generalconf.cpp" line="576"/>
         <source>Preferred save file extension:</source>
         <translation>Extensión de archivo preferida al guardar:</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="586"/>
+        <location filename="../../src/config/generalconf.cpp" line="605"/>
         <source>Latest Uploads Max Size</source>
         <translation>Tamaño Máximo de Últimas Subidas</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="608"/>
+        <location filename="../../src/config/generalconf.cpp" line="627"/>
         <source>Imgur Application Client ID</source>
         <translation>ID del cliente de la aplicación Imgur</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="639"/>
+        <location filename="../../src/config/generalconf.cpp" line="658"/>
         <source>Undo limit</source>
         <translation>Límite de deshacer</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="668"/>
+        <location filename="../../src/config/generalconf.cpp" line="687"/>
         <source>Use JPG format for clipboard (PNG default)</source>
         <translation>Utilizar el formato JPG para el portapapeles (PNG por defecto)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="675"/>
+        <location filename="../../src/config/generalconf.cpp" line="694"/>
         <source>Use lossy JPG format for clipboard (lossless PNG default)</source>
         <translation>Usar formato JPG con pérdida para el portapapeles (PNG sin pérdida por defecto)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="702"/>
+        <location filename="../../src/config/generalconf.cpp" line="726"/>
         <source>Copy file path after save</source>
         <translation>Copiar ubicación del archivo después de guardar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="703"/>
+        <location filename="../../src/config/generalconf.cpp" line="727"/>
         <source>Copy the file path to clipboard after the file is saved</source>
         <translation>Copiar la ruta del archivo al portapapeles luego de guardar el archivo</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="714"/>
+        <location filename="../../src/config/generalconf.cpp" line="738"/>
         <source>Anti-aliasing image when zoom the pinned image</source>
         <translation>Realizar antialiasing al hacer zoom en la imagen fijada</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="716"/>
+        <location filename="../../src/config/generalconf.cpp" line="740"/>
         <source>After zooming the pinned image, should the image get smoothened or stay pixelated</source>
         <translation>Después de ampliar la imagen fijada, debería la imagen ser suavizada o permanecer pixelada</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="727"/>
-        <location filename="../../src/config/generalconf.cpp" line="729"/>
+        <location filename="../../src/config/generalconf.cpp" line="751"/>
+        <location filename="../../src/config/generalconf.cpp" line="753"/>
         <source>Upload image without confirmation</source>
         <translation>Subir imagen sin confirmación</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="745"/>
+        <location filename="../../src/config/generalconf.cpp" line="769"/>
         <source>Choose a Folder</source>
         <translation>Elegir una carpeta</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="754"/>
+        <location filename="../../src/config/generalconf.cpp" line="778"/>
         <source>Unable to write to directory.</source>
         <translation>No se puede escribir en el directorio.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="763"/>
+        <location filename="../../src/config/generalconf.cpp" line="787"/>
         <source>Show magnifier</source>
         <translation>Mostrar lupa</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="764"/>
+        <location filename="../../src/config/generalconf.cpp" line="788"/>
         <source>Enable a magnifier while selecting the screenshot area</source>
         <translation>Activar una lupa al seleccionar el área de captura de pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="775"/>
+        <location filename="../../src/config/generalconf.cpp" line="799"/>
         <source>Square shaped magnifier</source>
         <translation>Lupa cuadrada</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="776"/>
+        <location filename="../../src/config/generalconf.cpp" line="800"/>
         <source>Make the magnifier to be square-shaped</source>
         <translation>Hacer que la lupa tenga forma cuadrada</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="792"/>
+        <location filename="../../src/config/generalconf.cpp" line="816"/>
         <source>Milliseconds before geometry display hides; 0 means do not hide</source>
         <translation>Milisegundos antes de ocultar la geometría mostrada; 0 significa que no se oculta</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="795"/>
+        <location filename="../../src/config/generalconf.cpp" line="819"/>
         <source>Set geometry display timeout (ms)</source>
         <translation>Establecer tiempo de visualización de geometría (ms)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="803"/>
+        <location filename="../../src/config/generalconf.cpp" line="827"/>
         <source>Selection Geometry Display</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar las dimensiones de la selección</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="810"/>
+        <location filename="../../src/config/generalconf.cpp" line="834"/>
         <source>Display Location</source>
         <translation>Ubicación de la pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="813"/>
+        <location filename="../../src/config/generalconf.cpp" line="837"/>
         <source>None</source>
         <translation>Ninguno</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="814"/>
+        <location filename="../../src/config/generalconf.cpp" line="838"/>
         <source>Top Left</source>
         <translation>Arriba Izquierda</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="816"/>
+        <location filename="../../src/config/generalconf.cpp" line="840"/>
         <source>Top Right</source>
         <translation>Arriba Derecha</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="818"/>
+        <location filename="../../src/config/generalconf.cpp" line="842"/>
         <source>Bottom Left</source>
         <translation>Abajo Izquierda</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="820"/>
+        <location filename="../../src/config/generalconf.cpp" line="844"/>
         <source>Bottom Right</source>
         <translation>Abajo Derecha</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="822"/>
+        <location filename="../../src/config/generalconf.cpp" line="846"/>
         <source>Center</source>
         <translation>Centro</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="847"/>
+        <location filename="../../src/config/generalconf.cpp" line="871"/>
         <source>Quality range of 0-100; Higher number is better quality and larger file size</source>
         <translation>Rango de calidad de 0-100;Cuanto mayor sea el número mejor calidad y mayor tamaño de fichero</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="851"/>
+        <location filename="../../src/config/generalconf.cpp" line="875"/>
         <source>JPEG Quality</source>
         <translation>Calidad de JPEG</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="862"/>
+        <location filename="../../src/config/generalconf.cpp" line="886"/>
         <source>Reverse arrow</source>
-        <translation type="unfinished"></translation>
+        <translation>Invertir flecha</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="863"/>
+        <location filename="../../src/config/generalconf.cpp" line="887"/>
         <source>Draw the arrow head first</source>
         <translation>Dibuja primero la cabeza de la flecha</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="872"/>
+        <location filename="../../src/config/generalconf.cpp" line="897"/>
+        <source>Draw outline around circle counter</source>
+        <translation>Dibujar contorno alrededor del contador</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="899"/>
+        <source>Draw a contrasting ring around the counter bubble so it stays visible on any background</source>
+        <translation>Dibuja un anillo de contraste alrededor de la burbuja del contador para que se vea sobre cualquier fondo</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="910"/>
         <source>Insecure Pixelate</source>
-        <translation type="unfinished"></translation>
+        <translation>Pixelado inseguro</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="874"/>
+        <location filename="../../src/config/generalconf.cpp" line="912"/>
         <source>Draw the pixelation effect in an insecure but more asethetic way.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dibuja el efecto de pixelado de forma insegura pero más estética.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="929"/>
-        <source>Capture active monitor (skip monitor selection)</source>
-        <translation type="unfinished"></translation>
+        <location filename="../../src/config/generalconf.cpp" line="967"/>
+        <source>Capture active monitor in X11 and Windows (skip monitor selection)</source>
+        <translation>Capturar el monitor activo en X11 y Windows (omitir la selección de monitor)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="931"/>
-        <source>Automatically capture the monitor where the cursor is located instead of showing the monitor selection dialog. This feature is not supported on Wayland.</source>
-        <translation type="unfinished"></translation>
+        <location filename="../../src/config/generalconf.cpp" line="970"/>
+        <source>Automatically capture the monitor where the cursor is located instead of showing the monitor selection dialog. This feature is not supported on macOS and Wayland.</source>
+        <translation>Captura automáticamente el monitor donde está el cursor en lugar de mostrar el diálogo de selección de monitor. Esta función no es compatible con macOS ni con Wayland.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="952"/>
-        <source>Use legacy X11 screenshot method (deprecated)</source>
-        <translation type="unfinished"></translation>
+        <location filename="../../src/config/generalconf.cpp" line="991"/>
+        <source>Use native fullscreen for capture overlay</source>
+        <translation>Usar pantalla completa nativa para la capa de captura</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="954"/>
+        <location filename="../../src/config/generalconf.cpp" line="993"/>
+        <source>Use macOS native fullscreen mode for the capture overlay. When disabled (default), the overlay avoids the fullscreen desktop animation.</source>
+        <translation>Usa el modo de pantalla completa nativo de macOS para la capa de captura. Si está desactivado (predeterminado), la capa evita la animación de escritorio en pantalla completa.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="1014"/>
+        <source>Use legacy X11 screenshot method</source>
+        <translation>Usar el método de captura X11 antiguo</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="1016"/>
         <source>Bypass the freedesktop portal and use Qt&apos;s native X11 screen capture. Enable this if your window manager lacks xdg-desktop-portal (e.g. xmonad, i3). Only effective on X11; ignored on Wayland.</source>
-        <translation type="unfinished"></translation>
+        <translation>Omite el portal de freedesktop y usa la captura de pantalla X11 nativa de Qt. Actívalo si tu gestor de ventanas no tiene xdg-desktop-portal (por ejemplo xmonad, i3). Solo funciona en X11; se ignora en Wayland.</translation>
     </message>
 </context>
 <context>
@@ -1628,49 +1965,45 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
     <name>InfoWindow</name>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="14"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="116"/>
         <source>About</source>
         <translation>Información</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="26"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="117"/>
         <source>Icon</source>
         <translation>Ícono</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="43"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="118"/>
         <source>License</source>
         <translation>Licencia</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="56"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="119"/>
         <source>GPLv3+</source>
         <translation>GPLv3+</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="89"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="120"/>
         <source>Version</source>
         <translation>Versión</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="102"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="121"/>
+        <source>Zshot v</source>
+        <translation>Zshot v</translation>
+    </message>
+    <message>
         <source>Flameshot v</source>
-        <translation>Flameshot v</translation>
+        <translation type="vanished">Flameshot v</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="115"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="122"/>
         <source>OS Info</source>
         <translation>Información del sistema operativo</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="128"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="123"/>
         <source>Copy Info</source>
         <translation>Copiar Información</translation>
     </message>
@@ -1742,6 +2075,16 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
         <source>&lt;u&gt;&lt;b&gt;Shortcuts&lt;/b&gt;&lt;/u&gt;</source>
         <translation type="vanished">&lt;u&gt;&lt;b&gt;Atajos&lt;/b&gt;&lt;/u&gt;</translation>
     </message>
+    <message>
+        <location filename="../../src/widgets/infowindow.cpp" line="27"/>
+        <source>Based on Flameshot (Flameshot Contributors)</source>
+        <translation>Basado en Flameshot (colaboradores de Flameshot)</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/infowindow.cpp" line="28"/>
+        <source>Source code:</source>
+        <translation>Código fuente:</translation>
+    </message>
 </context>
 <context>
     <name>InvertTool</name>
@@ -1785,10 +2128,18 @@ Por favor, resuélvelos manualmente en el archivo de configuración.</translatio
 <context>
     <name>MonitorPreview</name>
     <message>
-        <location filename="../../src/utils/monitorpreview.cpp" line="31"/>
+        <location filename="../../src/utils/monitorpreview.cpp" line="45"/>
+        <source>Monitor %1: %2
+Click or press %1 to select</source>
+        <translation>Monitor %1: %2
+Haz clic o presiona %1 para seleccionarlo</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/monitorpreview.cpp" line="48"/>
         <source>Monitor %1: %2
 Click to select</source>
-        <translation type="unfinished"></translation>
+        <translation>Monitor %1: %2
+Haz clic para seleccionarlo</translation>
     </message>
 </context>
 <context>
@@ -1833,42 +2184,42 @@ Click to select</source>
 <context>
     <name>PinWidget</name>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="282"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="278"/>
         <source>Context menu</source>
         <translation>Context menu</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="284"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="280"/>
         <source>Copy to clipboard</source>
         <translation>Copiar al portapapeles</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="291"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="287"/>
         <source>Save to file</source>
         <translation>Guardar en un archivo</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="298"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="294"/>
         <source>Rotate Right</source>
         <translation>Rotar hacia la derecha</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="303"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="299"/>
         <source>Rotate Left</source>
         <translation>Rotar hacia la izquierda</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="308"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="304"/>
         <source>Increase Opacity</source>
         <translation>Aumentar Opacidad</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="315"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="311"/>
         <source>Decrease Opacity</source>
         <translation>Disminuir Opacidad</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="322"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="318"/>
         <source>Close</source>
         <translation>Cerrar</translation>
     </message>
@@ -1883,7 +2234,7 @@ Click to select</source>
     <message>
         <location filename="../../src/tools/pixelate/pixelatetool.cpp" line="38"/>
         <source>Set Pixelate as the paint tool.</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar el pixelado como herramienta de dibujo.</translation>
     </message>
     <message>
         <source>Set Pixelate as the paint tool</source>
@@ -1893,14 +2244,12 @@ Click to select</source>
 <context>
     <name>PrimaryInstanceWidget</name>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/primaryinstancewidget.cpp" line="21"/>
         <source>Primary instance</source>
-        <translation>Instancia principal</translation>
+        <translation type="vanished">Instancia principal</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/primaryinstancewidget.cpp" line="22"/>
         <source>&lt;b&gt;Primary instance.&lt;/b&gt; Messages received from secondaries:</source>
-        <translation>&lt;b&gt;Instancia principal.&lt;/b&gt; Mensajes recibidos de secundarias:</translation>
+        <translation type="vanished">&lt;b&gt;Instancia principal.&lt;/b&gt; Mensajes recibidos de secundarias:</translation>
     </message>
 </context>
 <context>
@@ -1917,20 +2266,20 @@ Click to select</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="369"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="427"/>
         <source>Save Error</source>
         <translation>Error al Guardar</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="64"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="349"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="123"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="407"/>
         <source>Capture saved as </source>
         <translation>Captura guardada como </translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="204"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="206"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="270"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="260"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="262"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="328"/>
         <source>Capture saved to clipboard.</source>
         <translation>Captura guardada en el portapapeles.</translation>
     </message>
@@ -1939,23 +2288,23 @@ Click to select</source>
         <translation type="vanished">Captura guardada en el portapapeles</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="190"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="246"/>
         <source>Error while saving to clipboard</source>
         <translation>Error al guardar en el portapapeles</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="69"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="362"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="128"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="420"/>
         <source>Error trying to save as </source>
         <translation>Error intentando guardar como </translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="326"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="384"/>
         <source>Save screenshot</source>
         <translation>Guardar captura de pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="358"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="416"/>
         <source>Path copied to clipboard as </source>
         <translation>Ruta copiada al portapapeles como </translation>
     </message>
@@ -1972,38 +2321,36 @@ Click to select</source>
         <translation type="vanished">Capture is saved and copied to the clipboard as </translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="251"/>
+        <location filename="../../src/main.cpp" line="264"/>
         <source>Unable to connect via DBus</source>
         <translation>Imposible conectar mediante DBus</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="268"/>
+        <location filename="../../src/main.cpp" line="281"/>
         <source>Powerful yet simple to use screenshot software.</source>
         <translation>Software de captura de pantalla poderoso pero sencillo de usar.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="269"/>
         <source>See</source>
-        <translation>Ver</translation>
+        <translation type="vanished">Ver</translation>
     </message>
     <message>
         <source>Capture the entire desktop.</source>
         <translation type="vanished">Capturar el escritorio completo.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="275"/>
+        <location filename="../../src/main.cpp" line="288"/>
         <source>Open the capture launcher.</source>
         <translation>Abrir el lanzador de capturas.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="278"/>
+        <location filename="../../src/main.cpp" line="291"/>
         <source>Start a manual capture in GUI mode.</source>
         <translation>Iniciar una captura manual en el modo GUI.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="280"/>
         <source>Configure</source>
-        <translation>Configurar</translation>
+        <translation type="vanished">Configurar</translation>
     </message>
     <message>
         <source>Capture a single screen.</source>
@@ -2014,27 +2361,27 @@ Click to select</source>
         <translation type="vanished">Path where the capture will be saved</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="273"/>
+        <location filename="../../src/main.cpp" line="286"/>
         <source>Capture screenshot of all monitors at the same time.</source>
-        <translation type="unfinished"></translation>
+        <translation>Capturar todos los monitores al mismo tiempo.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="283"/>
+        <location filename="../../src/main.cpp" line="296"/>
         <source>Capture a screenshot of the specified monitor.</source>
-        <translation type="unfinished"></translation>
+        <translation>Capturar el monitor indicado.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="288"/>
+        <location filename="../../src/main.cpp" line="301"/>
         <source>Existing directory or new file to save to</source>
         <translation>Directorio existente o nuevo archivo en el que guardar</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="291"/>
+        <location filename="../../src/main.cpp" line="304"/>
         <source>Save the capture to the clipboard</source>
         <translation>Guarda la captura en el portapapeles</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="293"/>
+        <location filename="../../src/main.cpp" line="306"/>
         <source>Pin the capture to the screen</source>
         <translation>Fija la captura a la pantalla</translation>
     </message>
@@ -2043,116 +2390,161 @@ Click to select</source>
         <translation type="vanished">Upload screenshot</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="295"/>
+        <location filename="../../src/main.cpp" line="89"/>
+        <source>Screenshot aborted.</source>
+        <translation>Captura de pantalla cancelada.</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="282"/>
+        <source>See zshot --help.</source>
+        <translation>Consulta zshot --help.</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="293"/>
+        <source>Configure Zshot.</source>
+        <translation>Configurar Zshot.</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="309"/>
+        <source>Put the capture on the background set in the config</source>
+        <translation>Poner la captura sobre el fondo definido en la configuración</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="311"/>
         <source>Delay time in milliseconds</source>
         <translation>Duración de demora en milisegundos</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="300"/>
+        <location filename="../../src/main.cpp" line="316"/>
         <source>Repeat screenshot with previously selected region</source>
         <translation>Repetir la captura de pantalla con la región previamente seleccionada</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="303"/>
+        <location filename="../../src/main.cpp" line="319"/>
         <source>Screenshot region to select</source>
         <translation>Región de captura de pantalla a seleccionar</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="306"/>
+        <location filename="../../src/main.cpp" line="322"/>
         <source>Set the filename pattern</source>
         <translation>Establecer el patrón de nombre de archivo</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="310"/>
+        <location filename="../../src/main.cpp" line="326"/>
         <source>Accept capture as soon as a selection is made</source>
         <translation>Aceptar captura en cuanto se haga una selección</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="312"/>
+        <location filename="../../src/main.cpp" line="328"/>
         <source>Enable or disable the trayicon</source>
         <translation>Activar o desactivar el icono de la bandeja</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="316"/>
+        <location filename="../../src/main.cpp" line="332"/>
         <source>Enable or disable run at startup</source>
         <translation>Activar o desactivar la ejecución al inicio</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="320"/>
+        <location filename="../../src/main.cpp" line="336"/>
         <source>Enable or disable the notifications</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar o desactivar las notificaciones</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="323"/>
+        <location filename="../../src/main.cpp" line="339"/>
         <source>Check the configuration for errors</source>
         <translation>Comprobar si hay errores en la configuración</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="326"/>
+        <location filename="../../src/main.cpp" line="342"/>
         <source>Show the help message in the capture mode</source>
         <translation>Mostrar el mensaje de ayuda en el modo de captura</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="329"/>
+        <location filename="../../src/main.cpp" line="345"/>
         <source>Define the main UI color</source>
         <translation>Definir el color principal de la interfaz de usuario</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="333"/>
+        <location filename="../../src/main.cpp" line="349"/>
         <source>Define the contrast UI color</source>
         <translation>Definir el color de contraste de la interfaz de usuario</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="336"/>
+        <location filename="../../src/main.cpp" line="352"/>
         <source>Print raw PNG capture</source>
         <translation>Imprimir la captura PNG sin procesar</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="339"/>
+        <location filename="../../src/main.cpp" line="355"/>
         <source>Print geometry of the selection in the format WxH+X+Y. Does nothing if raw is specified</source>
         <translation>Imprimir geometría de la selección en el formato WxH+X+Y. No hace nada si se especifica que no se procese</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="343"/>
+        <location filename="../../src/main.cpp" line="359"/>
         <source>Define the screen to capture (starting from 0)</source>
         <translation>Definir la pantalla a capturar (empezando por 0)</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="349"/>
+        <location filename="../../src/main.cpp" line="365"/>
         <source>Interactively select and edit the screenshot region</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar y editar de forma interactiva la región de la captura</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="366"/>
+        <location filename="../../src/main.cpp" line="382"/>
         <source>Invalid delay, it must be a number greater than 0</source>
         <translation>Demora inválida, debe ser un valor mayor a 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="369"/>
+        <location filename="../../src/main.cpp" line="385"/>
         <source>Invalid region, use &apos;WxH+X+Y&apos; or &apos;all&apos; or &apos;screen0/screen1/...&apos;.</source>
         <translation>Región inválida, utiliza &quot;WxH+X+Y&quot; o &quot;todo&quot; o &quot;pantalla0/pantalla1/...&quot;.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="382"/>
+        <location filename="../../src/main.cpp" line="398"/>
         <source>Invalid path, must be an existing directory or a new file in an existing directory</source>
         <translation>Ruta inválida, debe ser un directorio existente o un nuevo archivo en un directorio existente</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="617"/>
+        <source>The &apos;screen&apos; command does not support &apos;--region screen&lt;N&gt;&apos;.
+See zshot --help.
+</source>
+        <translation>El comando &apos;screen&apos; no admite &apos;--region screen&lt;N&gt;&apos;.
+Consulta zshot --help.
+</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="660"/>
+        <source>No errors detected.
+</source>
+        <translation>No se detectaron errores.
+</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="689"/>
+        <source>The new pattern is &apos;%1&apos;
+Parsed pattern example: %2
+</source>
+        <translation>El nuevo patrón es &apos;%1&apos;
+Ejemplo del patrón interpretado: %2
+</translation>
     </message>
     <message>
         <source>Define the screen to capture</source>
         <translation type="vanished">Define the screen to capture</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="344"/>
+        <location filename="../../src/main.cpp" line="360"/>
         <source>default: screen containing the cursor</source>
         <translation>por defecto: pantalla que contiene el cursor</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="345"/>
+        <location filename="../../src/main.cpp" line="361"/>
         <source>Screen number</source>
         <translation>Screen number</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="357"/>
+        <location filename="../../src/main.cpp" line="373"/>
         <source>Invalid color, this flag supports the following formats:
 - #RGB (each of R, G, and B is a single hex digit)
 - #RRGGBB
@@ -2173,7 +2565,7 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
         <translation type="vanished">Invalid delay, it must be higher than 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="368"/>
+        <location filename="../../src/main.cpp" line="384"/>
         <source>Invalid screen number, it must be non negative</source>
         <translation>Número de pantalla inválido, no debe ser negativo</translation>
     </message>
@@ -2182,7 +2574,7 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
         <translation type="vanished">Invalid path, it must be a real path in the system</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="395"/>
+        <location filename="../../src/main.cpp" line="411"/>
         <source>Invalid value, it must be defined as &apos;true&apos; or &apos;false&apos;</source>
         <translation>Valor inválido, debe ser definido como &quot;verdadero&quot; o &quot;falso&quot;</translation>
     </message>
@@ -2197,12 +2589,12 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
         <translation>Imposible escribir en</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="168"/>
+        <location filename="../../src/core/flameshot.cpp" line="220"/>
         <source>Requested screen exceeds screen count</source>
         <translation>La pantalla solicitada supera el número de pantallas</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="418"/>
+        <location filename="../../src/core/flameshot.cpp" line="541"/>
         <source>Full screen screenshot pinned to screen</source>
         <translation>Captura de pantalla completa fijada a la pantalla</translation>
     </message>
@@ -2211,7 +2603,7 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
         <translation type="vanished">URL copiada al portapapeles.</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="54"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="55"/>
         <source>Options</source>
         <translation>Options</translation>
     </message>
@@ -2224,32 +2616,71 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
         <translation type="vanished">argumentos</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="68"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="22"/>
+        <source>Displays version information</source>
+        <translation>Muestra la información de la versión</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="25"/>
+        <source>Displays this help</source>
+        <translation>Muestra esta ayuda</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="71"/>
         <source>Subcommands</source>
-        <translation type="unfinished"></translation>
+        <translation>Subcomandos</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="328"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="106"/>
+        <source>&apos;%1&apos; is not a valid argument.</source>
+        <translation>&apos;%1&apos; no es un argumento válido.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="128"/>
+        <source>the option %1 has a wrong format.</source>
+        <translation>la opción %1 tiene un formato incorrecto.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="146"/>
+        <source>the option &apos;%1&apos; is not a valid option for the argument &apos;%2&apos;.</source>
+        <translation>la opción &apos;%1&apos; no es una opción válida para el argumento &apos;%2&apos;.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="156"/>
+        <source>the option &apos;%1&apos; contains a &apos;=&apos; and it doesn&apos;t require a value.</source>
+        <translation>la opción &apos;%1&apos; contiene un &apos;=&apos; pero no requiere un valor.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="167"/>
+        <source>Expected value after the option &apos;%1&apos;.</source>
+        <translation>Se esperaba un valor después de la opción &apos;%1&apos;.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="331"/>
         <source>subcommands</source>
-        <translation type="unfinished"></translation>
+        <translation>subcomandos</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="329"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="332"/>
         <source>Usage</source>
         <translation>Uso</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="329"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="332"/>
         <source>options</source>
         <translation>options</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="334"/>
-        <source>Per default runs Flameshot in the background and adds a tray icon for configuration.</source>
-        <translation>Por defecto, Flameshot se ejecuta en segundo plano y añade un icono en la bandeja para su configuración.</translation>
+        <location filename="../../src/cli/commandlineparser.cpp" line="337"/>
+        <source>Per default runs Zshot in the background and adds a tray icon for configuration.</source>
+        <translation>De forma predeterminada ejecuta Zshot en segundo plano y agrega un ícono en la bandeja del sistema para configurarlo.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="83"/>
+        <source>Per default runs Flameshot in the background and adds a tray icon for configuration.</source>
+        <translation type="vanished">Por defecto, Flameshot se ejecuta en segundo plano y añade un icono en la bandeja para su configuración.</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/trayicon.cpp" line="89"/>
         <source>Hello, I&apos;m here! Click icon in the tray to take a screenshot or click with a right button to see more options.</source>
         <translation>¡Hola, estoy aquí! Haz clic en el icono en la bandeja para tomar una captura de pantalla o clic derecho para ver más opciones.</translation>
     </message>
@@ -2302,17 +2733,17 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
         <translation type="vanished">Delete current tool</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="208"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="209"/>
         <source>Quit capture</source>
         <translation>Salir de la captura</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="224"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="225"/>
         <source>Screenshot history</source>
         <translation>Historial de capturas de pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="219"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="220"/>
         <source>Capture screen</source>
         <translation>Capturar pantalla</translation>
     </message>
@@ -2323,8 +2754,18 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
     </message>
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
+        <source>Right Click</source>
+        <translation>Clic derecho</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="235"/>
         <source>Change the tool&apos;s size</source>
         <translation>Cambiar el tamaño de la herramienta</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="236"/>
+        <source>Mouse Wheel</source>
+        <translation>Rueda del ratón</translation>
     </message>
     <message>
         <source>Change the tool&apos;s thickness</source>
@@ -2385,141 +2826,121 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
         <translation type="vanished">Sugerencia: intenta configurar la variable del entorno XDG_CURRENT_DESKTOP.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="61"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="65"/>
         <source>Could not locate the `org.freedesktop.portal.Desktop` service</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró el servicio `org.freedesktop.portal.Desktop`</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="109"/>
-        <source>Screenshot portal timed out after 30 seconds</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="132"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="176"/>
         <source>FreeDesktop portal screenshot size: %1x%2, DPR: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>Tamaño de la captura del portal FreeDesktop: %1x%2, DPR: %3</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="159"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="255"/>
         <source>Capture Active Monitor is not supported on Wayland due to Wayland security model.</source>
-        <translation type="unfinished"></translation>
+        <translation>Capturar el monitor activo no es compatible con Wayland debido a su modelo de seguridad.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="177"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="273"/>
         <source>Screenshot already in progress, please wait for the current screenshot to complete</source>
-        <translation type="unfinished"></translation>
+        <translation>Ya hay una captura de pantalla en curso, espera a que termine</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="202"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="300"/>
         <source>Screenshot cancelled</source>
-        <translation type="unfinished"></translation>
+        <translation>Captura de pantalla cancelada</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="218"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="316"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="322"/>
         <source>Unable to get current screen</source>
-        <translation type="unfinished"></translation>
+        <translation>No se pudo obtener la pantalla actual</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="237"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="243"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="299"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="304"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="198"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="221"/>
         <source>Unable to capture screen</source>
         <translation>Imposible capturar la pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="373"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="150"/>
+        <source>The `org.freedesktop.portal.Screenshot` request failed: %1</source>
+        <translation>La solicitud `org.freedesktop.portal.Screenshot` falló: %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/screengrabber.cpp" line="163"/>
+        <source>The xdg-desktop-portal backend did not respond If you are on wayland make sure an xdg-desktop-portal backend for your desktop is installed and properly configured.
+ 
+If on X11 enable Legacy X11 method in the General Settings</source>
+        <translation>El backend de xdg-desktop-portal no respondió. Si usas Wayland, asegúrate de que haya un backend de xdg-desktop-portal para tu escritorio instalado y bien configurado.
+ 
+Si usas X11, activa el método X11 antiguo en la configuración general</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/screengrabber.cpp" line="212"/>
+        <source>Screenshot portal unavailable, using direct X11 capture</source>
+        <translation>El portal de capturas no está disponible; se usará la captura X11 directa</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/screengrabber.cpp" line="451"/>
         <source>=== All Screen Information ===</source>
-        <translation type="unfinished"></translation>
+        <translation>=== Información de todas las pantallas ===</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="376"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="551"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="454"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="737"/>
         <source>Screen %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Pantalla %1: %2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="377"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="455"/>
         <source>  Logical geometry: %1x%2+%3+%4</source>
-        <translation type="unfinished"></translation>
+        <translation>  Geometría lógica: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="382"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="460"/>
         <source>  DPR: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>  DPR: %1</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="488"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="674"/>
         <source>Total logical dimensions: %1x%2 (min: %3,%4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Dimensiones lógicas totales: %1x%2 (mín: %3,%4)</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="493"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="679"/>
         <source>Screenshot dimensions: %1x%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Dimensiones de la captura: %1x%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="509"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="695"/>
         <source>Screenshot scale factors: X=%1 Y=%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Factores de escala de la captura: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="542"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="728"/>
         <source>Calculated crop position for mixed DPI: X=%1 Y=%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Posición de recorte calculada para DPI mixtos: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="552"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="738"/>
         <source>  Logical geometry: %1x%2+%3+%4 DPR: %5</source>
-        <translation type="unfinished"></translation>
+        <translation>  Geometría lógica: %1x%2+%3+%4 DPR: %5</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="558"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="744"/>
         <source>  Crop rect in screenshot: %1x%2+%3+%4</source>
-        <translation type="unfinished"></translation>
+        <translation>  Rectángulo de recorte en la captura: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="571"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="757"/>
         <source>Crop rect is empty, returning full screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>El rectángulo de recorte está vacío; se devuelve la captura completa</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="587"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="773"/>
         <source>Scaling screenshot to: %1 %2</source>
-        <translation type="unfinished"></translation>
-    </message>
-</context>
-<context>
-    <name>SecondaryInstanceWidget</name>
-    <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="26"/>
-        <source>Secondary instance</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="27"/>
-        <source>&lt;b&gt;Secondary instance.&lt;/b&gt; Send message to primary:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="29"/>
-        <source>Type something here...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="31"/>
-        <source>&amp;Send</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="54"/>
-        <source>Error sending message</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="55"/>
-        <source>The message &apos;%1&apos; could not be sent to the primary.</source>
-        <translation type="unfinished"></translation>
+        <translation>Escalando la captura a: %1 %2</translation>
     </message>
 </context>
 <context>
@@ -2558,10 +2979,14 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
         <translation>Presiona Esc para cancelar o Retroceso para desactivar el atajo de teclado.</translation>
     </message>
     <message>
-        <location filename="../../src/config/setshortcutwidget.cpp" line="50"/>
-        <location filename="../../src/config/setshortcutwidget.cpp" line="55"/>
+        <location filename="../../src/config/setshortcutwidget.cpp" line="49"/>
+        <location filename="../../src/config/setshortcutwidget.cpp" line="53"/>
+        <source>Zshot must be restarted for changes to take effect.</source>
+        <translation>Hay que reiniciar Zshot para que los cambios surtan efecto.</translation>
+    </message>
+    <message>
         <source>Flameshot must be restarted for changes to take effect.</source>
-        <translation>Flameshot debe ser reiniciado para que los cambios tengan efecto.</translation>
+        <translation type="vanished">Flameshot debe ser reiniciado para que los cambios tengan efecto.</translation>
     </message>
 </context>
 <context>
@@ -2599,7 +3024,7 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="183"/>
         <source>Grab a color from the screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Tomar un color de la pantalla</translation>
     </message>
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="184"/>
@@ -2624,22 +3049,22 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="189"/>
         <source>Symmetrically decrease width by 2px</source>
-        <translation type="unfinished"></translation>
+        <translation>Reducir el ancho 2px de forma simétrica</translation>
     </message>
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="191"/>
         <source>Symmetrically increase width by 2px</source>
-        <translation type="unfinished"></translation>
+        <translation>Aumentar el ancho 2px de forma simétrica</translation>
     </message>
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="193"/>
         <source>Symmetrically increase height by 2px</source>
-        <translation type="unfinished"></translation>
+        <translation>Aumentar la altura 2px de forma simétrica</translation>
     </message>
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="195"/>
         <source>Symmetrically decrease height by 2px</source>
-        <translation type="unfinished"></translation>
+        <translation>Reducir la altura 2px de forma simétrica</translation>
     </message>
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="196"/>
@@ -2674,63 +3099,72 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="203"/>
         <source>Delete selected drawn object</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminar el objeto dibujado seleccionado</translation>
     </message>
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="204"/>
         <source>Cancel current selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Cancelar la selección actual</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="268"/>
-        <source>It seems, that Windows forces to open its screenshot tool when the &apos;Print Screen&apos; key is pressed. Would you like to disable this so that Flameshot can use the &apos;Print Screen&apos; key?</source>
-        <translation type="unfinished"></translation>
+        <location filename="../../src/config/shortcutswidget.cpp" line="206"/>
+        <source>Close Active Pinned Window</source>
+        <translation>Cerrar la ventana fijada activa</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="273"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="269"/>
+        <source>It seems, that Windows forces to open its screenshot tool when the &apos;Print Screen&apos; key is pressed. Would you like to disable this so that Zshot can use the &apos;Print Screen&apos; key?</source>
+        <translation>Parece que Windows abre su propia herramienta de captura al presionar la tecla &apos;Impr Pant&apos;. ¿Quieres desactivarlo para que Zshot pueda usar la tecla &apos;Impr Pant&apos;?</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="274"/>
+        <source>Zshot must be restarted for changes to take effect.</source>
+        <translation>Hay que reiniciar Zshot para que los cambios surtan efecto.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="318"/>
+        <source>Register Zshot as MS-SCREENCLIP application (administrator privileges required)</source>
+        <translation>Registrar Zshot como aplicación MS-SCREENCLIP (se requieren permisos de administrador)</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="322"/>
+        <source>After registering, you can select Zshot as the default screenshot application in Windows Settings.</source>
+        <translation>Después de registrarlo, puedes elegir Zshot como aplicación de capturas de pantalla predeterminada en Configuración de Windows.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="335"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="345"/>
+        <source>You may start Zshot as administrator ONCE and try again!</source>
+        <translation>¡Abre Zshot como administrador UNA VEZ e inténtalo de nuevo!</translation>
+    </message>
+    <message>
         <source>Flameshot must be restarted for changes to take effect.</source>
-        <translation type="unfinished">Flameshot debe ser reiniciado para que los cambios tengan efecto.</translation>
+        <translation type="obsolete">Flameshot debe ser reiniciado para que los cambios tengan efecto.</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="278"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="279"/>
         <source>No, don&apos;t ask again</source>
-        <translation type="unfinished"></translation>
+        <translation>No, no volver a preguntar</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="286"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="333"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="343"/>
-        <source>The registry could not be changed!</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="317"/>
-        <source>Register Flameshot as MS-SCREENCLIP application (administrator privileges required)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="321"/>
-        <source>After registering, you can select Flameshot as the default screenshot application in Windows Settings.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="287"/>
         <location filename="../../src/config/shortcutswidget.cpp" line="334"/>
         <location filename="../../src/config/shortcutswidget.cpp" line="344"/>
-        <source>You may start Flameshot as administrator ONCE and try again!</source>
-        <translation type="unfinished"></translation>
+        <source>The registry could not be changed!</source>
+        <translation>¡No se pudo modificar el registro!</translation>
     </message>
     <message>
         <source>Delete current tool</source>
         <translation type="vanished">Eliminar herramienta actual</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="213"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="222"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="214"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="223"/>
         <source>Capture screen</source>
         <translation>Capturar pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="215"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="216"/>
         <source>Screenshot history</source>
         <translation>Historial de capturas de pantalla</translation>
     </message>
@@ -2767,7 +3201,7 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
     <message>
         <location filename="../../src/widgets/panel/sidepanelwidget.cpp" line="85"/>
         <source>Display grid</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar cuadrícula</translation>
     </message>
 </context>
 <context>
@@ -2814,88 +3248,114 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
 <context>
     <name>StrftimeChooserWidget</name>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="44"/>
         <source>Century (00-99)</source>
-        <translation type="vanished">Siglo (00-99)</translation>
+        <translation>Siglo (00-99)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="45"/>
         <source>Year (00-99)</source>
-        <translation type="vanished">Año (00-99)</translation>
+        <translation>Año (00-99)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="46"/>
         <source>Year (2000)</source>
-        <translation type="vanished">Año (2000)</translation>
+        <translation>Año (2000)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="49"/>
         <source>Month Name (jan)</source>
-        <translation type="vanished">Nombre del Mes (jul)</translation>
+        <translation>Nombre del Mes (jul)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="50"/>
         <source>Month Name (january)</source>
-        <translation type="vanished">Nombre del Mes (julio)</translation>
+        <translation>Nombre del Mes (julio)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="53"/>
         <source>Month (01-12)</source>
-        <translation type="vanished">Mes (01-12)</translation>
+        <translation>Mes (01-12)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="54"/>
         <source>Week Day (1-7)</source>
-        <translation type="vanished">Día de la Semana (1-7)</translation>
+        <translation>Día de la Semana (1-7)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="55"/>
         <source>Week (01-53)</source>
-        <translation type="vanished">Semana (01-53)</translation>
+        <translation>Semana (01-53)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="58"/>
         <source>Day Name (mon)</source>
-        <translation type="vanished">Nombre del Día (dom)</translation>
+        <translation>Nombre del Día (dom)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="59"/>
         <source>Day Name (monday)</source>
-        <translation type="vanished">Nombre del Día (domingo)</translation>
+        <translation>Nombre del Día (domingo)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="61"/>
         <source>Day (01-31)</source>
-        <translation type="vanished">Día (01-31)</translation>
+        <translation>Día (01-31)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="62"/>
         <source>Day of Month (1-31)</source>
-        <translation type="vanished">Día del Mes (1-31)</translation>
+        <translation>Día del Mes (1-31)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="63"/>
         <source>Day (001-366)</source>
-        <translation type="vanished">Día (001-366)</translation>
+        <translation>Día (001-366)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="66"/>
         <source>Time (%H-%M-%S)</source>
-        <translation type="vanished">Tiempo (%H-%M-%S)</translation>
+        <translation>Tiempo (%H-%M-%S)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="67"/>
         <source>Time (%H-%M)</source>
-        <translation type="vanished">Tiempo (%H-%M)</translation>
+        <translation>Tiempo (%H-%M)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="69"/>
         <source>Hour (00-23)</source>
-        <translation type="vanished">Hora (00-23)</translation>
+        <translation>Hora (00-23)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="70"/>
         <source>Hour (01-12)</source>
-        <translation type="vanished">Hora (01-12)</translation>
+        <translation>Hora (01-12)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="71"/>
         <source>Minute (00-59)</source>
-        <translation type="vanished">Minuto (00-59)</translation>
+        <translation>Minuto (00-59)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="72"/>
         <source>Second (00-59)</source>
-        <translation type="vanished">Segundo (00-59)</translation>
+        <translation>Segundo (00-59)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="75"/>
         <source>Full Date (%m/%d/%y)</source>
-        <translation type="vanished">Fecha (%m/%d/%y)</translation>
+        <translation>Fecha (%m/%d/%y)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="78"/>
         <source>Full Date (%Y-%m-%d)</source>
-        <translation type="vanished">Fecha (%Y-%m-%d)</translation>
+        <translation>Fecha (%Y-%m-%d)</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="80"/>
+        <source>Full Date (%d-%m-%Y)</source>
+        <translation>Fecha completa (%d-%m-%Y)</translation>
     </message>
 </context>
 <context>
@@ -2903,61 +3363,75 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
     <message>
         <location filename="../../src/utils/systemnotification.cpp" line="43"/>
         <source>No DBus System Notification service found</source>
-        <translation type="unfinished"></translation>
+        <translation>No se encontró el servicio de notificaciones del sistema de DBus</translation>
     </message>
     <message>
         <location filename="../../src/utils/systemnotification.cpp" line="51"/>
+        <source>Zshot Info</source>
+        <translation>Información de Zshot</translation>
+    </message>
+    <message>
         <source>Flameshot Info</source>
-        <translation>Información de Flameshot</translation>
+        <translation type="vanished">Información de Flameshot</translation>
     </message>
 </context>
 <context>
     <name>TextConfig</name>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="45"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="47"/>
         <source>StrikeOut</source>
         <translation>Tachado</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="54"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="56"/>
         <source>Underline</source>
         <translation>Subrayado</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="63"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="65"/>
         <source>Bold</source>
         <translation>Negrita</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="72"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="74"/>
         <source>Italic</source>
         <translation>Cursiva</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="82"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="84"/>
         <source>Left Align</source>
         <translation>Alinear a la Izquierda</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="91"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="93"/>
         <source>Center Align</source>
         <translation>Alinear al Centro</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="100"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="102"/>
         <source>Right Align</source>
         <translation>Alinear a la Derecha</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/text/textconfig.cpp" line="118"/>
+        <source>Text background</source>
+        <translation>Fondo del texto</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/text/textconfig.cpp" line="120"/>
+        <source>Draw a light box behind the text once you finish typing</source>
+        <translation>Dibuja un recuadro claro detrás del texto al terminar de escribir</translation>
     </message>
 </context>
 <context>
     <name>TextTool</name>
     <message>
-        <location filename="../../src/tools/text/texttool.cpp" line="73"/>
+        <location filename="../../src/tools/text/texttool.cpp" line="97"/>
         <source>Text</source>
         <translation>Texto</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/texttool.cpp" line="97"/>
+        <location filename="../../src/tools/text/texttool.cpp" line="121"/>
         <source>Add text to your capture</source>
         <translation>Agregar texto a la captura</translation>
     </message>
@@ -2965,64 +3439,74 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
 <context>
     <name>TrayIcon</name>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="112"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="118"/>
         <source>&amp;Take Screenshot</source>
         <translation>&amp;Capturar Pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="133"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="139"/>
         <source>&amp;Open Launcher</source>
         <translation>&amp;Abrir Lanzador</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="138"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="144"/>
         <source>&amp;Configuration</source>
         <translation>&amp;Configuración</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="143"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="149"/>
         <source>&amp;About</source>
         <translation>&amp;Acerca de</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="150"/>
-        <location filename="../../src/widgets/trayicon.cpp" line="237"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="156"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="283"/>
         <source>Check for updates</source>
         <translation>Buscar actualizaciones</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="162"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="168"/>
         <source>Download version %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Descargar la versión %1</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="250"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="201"/>
+        <source>&amp;Beautify the clipboard image</source>
+        <translation>&amp;Embellecer la imagen del portapapeles</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/trayicon.cpp" line="206"/>
+        <source>The clipboard has no image to beautify.</source>
+        <translation>El portapapeles no tiene ninguna imagen para embellecer.</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/trayicon.cpp" line="296"/>
         <source>Select Screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleccionar pantalla</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="266"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="312"/>
         <source>Monitor %1: %2 (%3x%4)</source>
-        <translation type="unfinished"></translation>
+        <translation>Monitor %1: %2 (%3x%4)</translation>
     </message>
     <message>
         <source>New version %1 is available</source>
         <translation type="vanished">Nueva versión %1 está disponible</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="176"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="182"/>
         <source>&amp;Quit</source>
         <translation>&amp;Salir</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="181"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="187"/>
         <source>&amp;Latest Uploads</source>
         <translation>&amp;Últimas Cargas</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="187"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="193"/>
         <source>&amp;Open Save Path</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Abrir carpeta de guardado</translation>
     </message>
 </context>
 <context>
@@ -3032,34 +3516,45 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
         <translation type="vanished">Editor de Color de Interfaz</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="89"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="104"/>
         <source>Change the color moving the selectors and see the changes in the preview buttons.</source>
         <translation>Cambia el color moviendo los selectores y observa los cambios en los botones de previsualización.</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="100"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="115"/>
         <source>Select a Button to modify it</source>
         <translation>Selecciona un Botón para modificarlo</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="110"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="125"/>
         <source>Main Color</source>
         <translation>Color Principal</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="114"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="129"/>
         <source>Click on this button to set the edition mode of the main color.</source>
         <translation>Clica en este botón para aplicar el modo edición para el color primario.</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="125"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="140"/>
         <source>Contrast Color</source>
         <translation>Color de Contraste</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="130"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="145"/>
         <source>Click on this button to set the edition mode of the contrast color.</source>
         <translation>Clica en este botón para aplicar el modo edición para el color de contraste.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/uicoloreditor.cpp" line="169"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="196"/>
+        <source>Hex for Main Color</source>
+        <translation>Hex del color principal</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/uicoloreditor.cpp" line="201"/>
+        <source>Hex for Contrast Color</source>
+        <translation>Hex del color de contraste</translation>
     </message>
 </context>
 <context>
@@ -3078,9 +3573,13 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
 <context>
     <name>UpdateNotificationWidget</name>
     <message>
-        <location filename="../../src/widgets/updatenotificationwidget.cpp" line="71"/>
         <source>New Flameshot version %1 is available</source>
-        <translation>Nueva versión %1 de Flameshot está disponible</translation>
+        <translation type="vanished">Nueva versión %1 de Flameshot está disponible</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/updatenotificationwidget.cpp" line="71"/>
+        <source>New Zshot version %1 is available</source>
+        <translation>Hay una nueva versión de Zshot disponible: %1</translation>
     </message>
     <message>
         <location filename="../../src/widgets/updatenotificationwidget.cpp" line="129"/>
@@ -3187,176 +3686,140 @@ Puede ser que necesites preceder el símbolo &quot;#&quot; con &quot;\&quot;, co
     <message>
         <location filename="../../src/config/visualseditor.cpp" line="101"/>
         <source>UI language</source>
-        <translation type="unfinished"></translation>
+        <translation>Idioma de la interfaz</translation>
     </message>
     <message>
         <location filename="../../src/config/visualseditor.cpp" line="141"/>
         <source>Configuration</source>
-        <translation type="unfinished">Configuración</translation>
+        <translation>Configuración</translation>
     </message>
     <message>
         <location filename="../../src/config/visualseditor.cpp" line="142"/>
-        <source>Flameshot must be restarted to apply these changes!</source>
-        <translation type="unfinished"></translation>
+        <source>Zshot must be restarted to apply these changes!</source>
+        <translation>¡Hay que reiniciar Zshot para aplicar estos cambios!</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorDialog</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.cpp" line="63"/>
         <source>Pick</source>
-        <translation>Elegir</translation>
+        <translation type="vanished">Elegir</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorPalette</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette.cpp" line="422"/>
         <source>Unnamed</source>
-        <translation>Sin Nombre</translation>
+        <translation type="vanished">Sin Nombre</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorPaletteModel</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_model.cpp" line="55"/>
         <source>Unnamed</source>
-        <translation>Sin Nombre</translation>
+        <translation type="vanished">Sin Nombre</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_model.cpp" line="130"/>
         <source>%1 (%2 colors)</source>
-        <translation>%1 (%2 colores)</translation>
+        <translation type="vanished">%1 (%2 colores)</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorPaletteWidget</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="64"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="231"/>
         <source>Open a new palette from file</source>
-        <translation>Abrir una nueva paleta desde un archivo</translation>
+        <translation type="vanished">Abrir una nueva paleta desde un archivo</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="75"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="234"/>
         <source>Create a new palette</source>
-        <translation>Crear una nueva paleta</translation>
+        <translation type="vanished">Crear una nueva paleta</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="86"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="237"/>
         <source>Duplicate the current palette</source>
-        <translation>Duplicar la paleta actual</translation>
+        <translation type="vanished">Duplicar la paleta actual</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="170"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="240"/>
         <source>Delete the current palette</source>
-        <translation>Borrar la paleta actual</translation>
+        <translation type="vanished">Borrar la paleta actual</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="181"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="243"/>
         <source>Revert changes to the current palette</source>
-        <translation>Revertir cambios a la paleta actual</translation>
+        <translation type="vanished">Revertir cambios a la paleta actual</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="192"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="246"/>
         <source>Save changes to the current palette</source>
-        <translation>Guardar cambios a la paleta actual</translation>
+        <translation type="vanished">Guardar cambios a la paleta actual</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="216"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="249"/>
         <source>Add a color to the palette</source>
-        <translation>Añadir un color a la paleta</translation>
+        <translation type="vanished">Añadir un color a la paleta</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="227"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="252"/>
         <source>Remove the selected color from the palette</source>
-        <translation>Eliminar el color seleccionado de la paleta</translation>
+        <translation type="vanished">Eliminar el color seleccionado de la paleta</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="181"/>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="196"/>
         <source>New Palette</source>
-        <translation>Nueva Paleta</translation>
+        <translation type="vanished">Nueva Paleta</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="182"/>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="197"/>
         <source>Name</source>
-        <translation>Name</translation>
+        <translation type="vanished">Name</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="223"/>
         <source>GIMP Palettes (*.gpl)</source>
-        <translation>Paletas de GIMP(*.gpl)</translation>
+        <translation type="vanished">Paletas de GIMP(*.gpl)</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="224"/>
         <source>Palette Image (%1)</source>
-        <translation>Imagen de paleta (%1)</translation>
+        <translation type="vanished">Imagen de paleta (%1)</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="225"/>
         <source>All Files (*)</source>
-        <translation>Todos los Archivos (*)</translation>
+        <translation type="vanished">Todos los Archivos (*)</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="226"/>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="239"/>
         <source>Open Palette</source>
-        <translation>Abrir Paleta</translation>
+        <translation type="vanished">Abrir Paleta</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="240"/>
         <source>Failed to load the palette file
 %1</source>
-        <translation>No se pudo cargar el archivo de paleta
+        <translation type="vanished">No se pudo cargar el archivo de paleta
 %1</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::GradientEditor</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_editor.cpp" line="321"/>
         <source>Add Color</source>
-        <translation>Add Color</translation>
+        <translation type="vanished">Add Color</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_editor.cpp" line="330"/>
         <source>Remove Color</source>
-        <translation>Eliminar color</translation>
+        <translation type="vanished">Eliminar color</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_editor.cpp" line="338"/>
         <source>Edit Color...</source>
-        <translation>Editar Color...</translation>
+        <translation type="vanished">Editar Color...</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::GradientListModel</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_list_model.cpp" line="215"/>
         <source>%1 (%2 colors)</source>
-        <translation>%1 (%2 colores)</translation>
+        <translation type="vanished">%1 (%2 colores)</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::Swatch</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/swatch.cpp" line="855"/>
         <source>Clear Color</source>
-        <translation>Quitar Color</translation>
+        <translation type="vanished">Quitar Color</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/swatch.cpp" line="864"/>
         <source>%1 (%2)</source>
-        <translation>%1 (%2)</translation>
+        <translation type="vanished">%1 (%2)</translation>
     </message>
 </context>
 </TS>

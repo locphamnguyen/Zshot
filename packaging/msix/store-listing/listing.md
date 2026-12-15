@@ -209,6 +209,39 @@ print screen, Zshot
 **Copyright:** © 2026 Zprofile. Based on Flameshot © Flameshot Contributors.
 GPLv3.
 
+## Các ngôn ngữ khác / Other languages
+
+Mỗi ngôn ngữ một tệp, cùng cấu trúc với hai mục trên (mô tả ngắn, mô tả, tính
+năng, từ khoá, What's new, bản quyền, chú thích ảnh). Tên sản phẩm giữ nguyên
+**Zshot Screen Capture**. Từ khoá không dùng tên sản phẩm của Microsoft.
+/ One file per language, same sections as above; product name unchanged.
+
+| Ngôn ngữ / Language | Partner Center | Tệp / File |
+|---|---|---|
+| Deutsch | `de-DE` | [listing-de-DE.md](listing-de-DE.md) |
+| Español (México) | `es-MX` | [listing-es-MX.md](listing-es-MX.md) |
+| Filipino | `fil-PH` | [listing-fil-PH.md](listing-fil-PH.md) |
+| Français | `fr-FR` | [listing-fr-FR.md](listing-fr-FR.md) |
+| हिन्दी (Hindi) | `hi-IN` | [listing-hi-IN.md](listing-hi-IN.md) |
+| Bahasa Indonesia | `id-ID` | [listing-id-ID.md](listing-id-ID.md) |
+| Português (Brasil) | `pt-BR` | [listing-pt-BR.md](listing-pt-BR.md) |
+| 简体中文 | `zh-CN` | [listing-zh-CN.md](listing-zh-CN.md) |
+
+- **Ảnh chụp:** các trang này dùng lại 4 ảnh tiếng Anh `screenshots/en/`
+  (không chụp riêng); chú thích ảnh đã dịch nằm cuối mỗi tệp.
+  / These pages reuse the English screenshots.
+- **Gói 1.1.3 không đổi:** `AppxManifest` của gói đang nộp chỉ khai báo
+  `vi-VN` và `en-US`. Các ngôn ngữ trên thêm ở Partner Center > Store listings
+  > «Manage additional languages» (ngôn ngữ listing không có trong gói), không
+  cần dựng lại gói. / Add them in Partner Center as additional listing
+  languages; the 1.1.3 package stays as is.
+- **Giao diện trong gói 1.1.3:** de, es, fr, id, pt_BR, zh_CN có sẵn từ
+  Flameshot nhưng phần chữ riêng của Zshot còn tiếng Anh; bản dịch đầy đủ và
+  tiếng Hindi, Filipino vào từ bản sau 1.1.3. Vì thế listing hi-IN và fil-PH
+  chỉ ghi giao diện tiếng Anh và tiếng Việt, có sẵn câu thay khi bản mới lên
+  Store. Ngôn ngữ giao diện mặc định của Zshot là tiếng Việt; người dùng đổi
+  trong Cài đặt > Giao diện.
+
 ## Ảnh chụp / Screenshots
 
 1920×1080 PNG, chụp trên Windows 10 (cửa sổ, khung viền và thanh tác vụ của

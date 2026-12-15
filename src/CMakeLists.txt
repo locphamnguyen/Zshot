@@ -134,11 +134,13 @@ set(FLAMESHOT_TS_FILES
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_eu.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_fa.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_fi.ts
+      ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_fil.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_fr.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_ga.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_gl.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_grc.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_he.ts
+      ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_hi.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_hu.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_id.ts
       ${CMAKE_SOURCE_DIR}/data/translations/Internationalization_it_IT.ts

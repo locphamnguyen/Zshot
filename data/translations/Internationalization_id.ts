@@ -4,24 +4,20 @@
 <context>
     <name>AbstractWidgetList</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="52"/>
         <source>Add New</source>
-        <translation>Tambah Baru</translation>
+        <translation type="vanished">Tambah Baru</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="103"/>
         <source>Move Up</source>
-        <translation>Pindah Ke Atas</translation>
+        <translation type="vanished">Pindah Ke Atas</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="104"/>
         <source>Move Down</source>
-        <translation>Pindah Ke Bawah</translation>
+        <translation type="vanished">Pindah Ke Bawah</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/abstract_widget_list.cpp" line="105"/>
         <source>Remove</source>
-        <translation>Hapus</translation>
+        <translation type="vanished">Hapus</translation>
     </message>
 </context>
 <context>
@@ -35,6 +31,25 @@
         <location filename="../../src/tools/accept/accepttool.cpp" line="41"/>
         <source>Accept the capture</source>
         <translation>Terima cuplikan</translation>
+    </message>
+</context>
+<context>
+    <name>AnnouncementBanner</name>
+    <message>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="41"/>
+        <source>Announcement</source>
+        <translation>Pengumuman</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="53"/>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="54"/>
+        <source>Close this announcement</source>
+        <translation>Tutup pengumuman ini</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/announcementbanner.cpp" line="97"/>
+        <source>View details</source>
+        <translation>Lihat detail</translation>
     </message>
 </context>
 <context>
@@ -53,33 +68,35 @@
 <context>
     <name>AppLauncherWidget</name>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="51"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="53"/>
         <source>Open With</source>
         <translation>Buka Dengan</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="80"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="82"/>
         <source>Launch in terminal</source>
         <translation>Luncurkan di terminal</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="81"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="83"/>
         <source>Keep open after selection</source>
         <translation>Tetap buka setelah memilih</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="117"/>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="151"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="123"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="130"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="165"/>
         <source>Error</source>
         <translation>Galat</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="151"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="165"/>
         <source>Unable to launch in terminal.</source>
         <translation>Tidak dapat meluncurkan pada terminal.</translation>
     </message>
     <message>
-        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="117"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="123"/>
+        <location filename="../../src/tools/launcher/applauncherwidget.cpp" line="130"/>
         <source>Unable to write in</source>
         <translation>Tidak dapat menulis</translation>
     </message>
@@ -87,14 +104,280 @@
 <context>
     <name>ArrowTool</name>
     <message>
-        <location filename="../../src/tools/arrow/arrowtool.cpp" line="78"/>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="145"/>
         <source>Arrow</source>
         <translation>Panah</translation>
     </message>
     <message>
-        <location filename="../../src/tools/arrow/arrowtool.cpp" line="88"/>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="155"/>
         <source>Set the Arrow as the paint tool</source>
         <translation>Atur Panah sebagai paint tool</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="209"/>
+        <source>Arrow style:</source>
+        <translation>Gaya panah:</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="212"/>
+        <source>Default</source>
+        <translation>Bawaan</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/arrow/arrowtool.cpp" line="213"/>
+        <source>Curved</source>
+        <translation>Melengkung</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundConf</name>
+    <message>
+        <location filename="../../src/config/backgroundconf.cpp" line="68"/>
+        <source>Put every capture on this background</source>
+        <translation>Taruh setiap tangkapan di latar ini</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/backgroundconf.cpp" line="71"/>
+        <source>When off, use the Beautify button (G) of the capture toolbar or the --background option</source>
+        <translation>Jika nonaktif, gunakan tombol Percantik (G) pada bilah alat tangkapan atau opsi --background</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/backgroundconf.cpp" line="100"/>
+        <source>Preview</source>
+        <translation>Pratinjau</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundEditor</name>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="213"/>
+        <source>Output ratio</source>
+        <translation>Rasio keluaran</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="219"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="747"/>
+        <source>Auto</source>
+        <comment>output ratio</comment>
+        <translation>Otomatis</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="236"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="652"/>
+        <source>Background</source>
+        <translation>Latar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Wallpaper</source>
+        <translation>Wallpaper</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Gradient</source>
+        <translation>Gradasi</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Color</source>
+        <translation>Warna</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="246"/>
+        <source>Image</source>
+        <translation>Gambar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="311"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="322"/>
+        <source>Show all</source>
+        <translation>Tampilkan semua</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="321"/>
+        <source>Show less</source>
+        <translation>Tampilkan lebih sedikit</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="367"/>
+        <source>Auto</source>
+        <translation>Otomatis</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="370"/>
+        <source>Average color of the capture edges</source>
+        <translation>Warna rata-rata tepi tangkapan</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="371"/>
+        <source>Transparent</source>
+        <translation>Transparan</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="411"/>
+        <source>Choose color...</source>
+        <translation>Pilih warna...</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="420"/>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="540"/>
+        <source>Choose a color</source>
+        <translation>Pilih warna</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="447"/>
+        <source>Drop images here or</source>
+        <translation>Letakkan gambar di sini atau</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="448"/>
+        <source>choose from the computer</source>
+        <translation>pilih dari komputer</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="449"/>
+        <source>Images are kept in the library for next time</source>
+        <translation>Gambar disimpan di pustaka untuk dipakai lagi nanti</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="457"/>
+        <source>Adjustments</source>
+        <translation>Penyesuaian</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="460"/>
+        <source>Padding</source>
+        <translation>Jarak tepi</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="465"/>
+        <source>Corner radius</source>
+        <translation>Radius sudut</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="470"/>
+        <source>Shadow</source>
+        <translation>Bayangan</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="475"/>
+        <source>Background blur</source>
+        <translation>Buram latar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="481"/>
+        <source>Border</source>
+        <translation>Bingkai</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="536"/>
+        <source>Border color</source>
+        <translation>Warna bingkai</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="638"/>
+        <source>Add background images</source>
+        <translation>Tambahkan gambar latar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="640"/>
+        <source>Images</source>
+        <translation>Gambar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="653"/>
+        <source>Unable to add %1 to the image library</source>
+        <translation>Tidak dapat menambahkan %1 ke pustaka gambar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="728"/>
+        <source>Add</source>
+        <translation>Tambah</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="730"/>
+        <source>Add images from the computer</source>
+        <translation>Tambahkan gambar dari komputer</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="781"/>
+        <source>%1 wallpapers · %2</source>
+        <translation>%1 wallpaper · %2</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundeditor.cpp" line="787"/>
+        <source>%1 wallpapers</source>
+        <translation>%1 wallpaper</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundLibrary</name>
+    <message>
+        <location filename="../../src/utils/backgroundlibrary.cpp" line="32"/>
+        <source>Photo by %1</source>
+        <translation>Foto oleh %1</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundTool</name>
+    <message>
+        <location filename="../../src/tools/background/backgroundtool.cpp" line="23"/>
+        <source>Background</source>
+        <translation>Latar</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/background/backgroundtool.cpp" line="33"/>
+        <source>Put the capture on a background</source>
+        <translation>Taruh tangkapan di atas latar</translation>
+    </message>
+</context>
+<context>
+    <name>BackgroundWindow</name>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="56"/>
+        <source>Zshot - Beautify capture</source>
+        <translation>Zshot - Percantik tangkapan</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="110"/>
+        <source>Done</source>
+        <translation>Selesai</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="117"/>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="147"/>
+        <source>close</source>
+        <translation>tutup</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="120"/>
+        <source>Pin</source>
+        <translation>Sematkan</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="122"/>
+        <source>Save</source>
+        <translation>Simpan</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="124"/>
+        <source>Copy</source>
+        <translation>Salin</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="143"/>
+        <source>copy</source>
+        <translation>salin</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="145"/>
+        <source>save</source>
+        <translation>simpan</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="220"/>
+        <source>%1 x %2 px - fit - %3%</source>
+        <translation>%1 × %2 px · pas · %3%</translation>
     </message>
 </context>
 <context>
@@ -115,61 +398,67 @@
         <translation type="vanished">&lt;b&gt;Mode Cuplikan&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="32"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="36"/>
         <source>Rectangular Region</source>
         <translation>Daerah Persegi Panjang</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="38"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="42"/>
         <source>Full Screen (Current Display)</source>
         <translation>Layar Penuh (Tampilan saat ini)</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="41"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="45"/>
         <source>Full Screen</source>
         <translation>Layar Penuh</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="46"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="50"/>
         <source>Monitor %1: %2 (%3x%4)</source>
         <translation>Monitor %1: %2 (%3x%4)</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="79"/>
+        <source>Open the capture in the background editor</source>
+        <translation>Buka tangkapan di editor latar</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="81"/>
+        <source>Put the capture on a background, round its corners and add a shadow before copying or saving it</source>
+        <translation>Taruh tangkapan di atas latar, bulatkan sudutnya, dan tambahkan bayangan sebelum disalin atau disimpan</translation>
     </message>
     <message>
         <source>Full Screen (All Monitors)</source>
         <translation type="vanished">Layar Penuh (Semua Monitor)</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="71"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="89"/>
         <source>No Delay</source>
         <translation>Tanpa Jeda</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="90"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="108"/>
         <source> second</source>
         <translation> detik</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="94"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="186"/>
-        <location filename="../../src/widgets/capturelauncher.cpp" line="90"/>
+        <location filename="../../src/widgets/capturelauncher.cpp" line="108"/>
         <source> seconds</source>
         <translation> detik</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="166"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="188"/>
         <source>Take new screenshot</source>
         <translation>Ambil tangkapan layar baru</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="47"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="181"/>
         <source>Area:</source>
         <translation>Area:</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="14"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="179"/>
         <source>Capture Launcher</source>
         <translation>Peluncur Penangkap</translation>
     </message>
@@ -179,25 +468,21 @@
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="32"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="180"/>
         <source>Capture Mode</source>
         <translation>Mode Penangkapan</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="64"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="183"/>
         <source>Delay:</source>
         <translation>Jeda:</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="71"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="184"/>
         <source>Monitor:</source>
         <translation>Monitor:</translation>
     </message>
     <message>
         <location filename="../../src/widgets/capturelauncher.ui" line="87"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_capturelauncher.h" line="185"/>
         <source>WxH+x+y</source>
         <translation>WxH+x+y</translation>
     </message>
@@ -210,74 +495,82 @@
         <translation type="vanished">Tidak dapat menangkap layar</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="468"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
         <source>Mouse</source>
         <translation>Mouse</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="468"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="479"/>
         <source>Select screenshot area</source>
         <translation>Pilih area tangkapan layar</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="482"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
         <source>Mouse Wheel</source>
         <translation>Roda Mouse</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="482"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="493"/>
         <source>Change tool size</source>
         <translation>Ubah ukuran alat</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="483"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
         <source>Right Click</source>
         <translation>Klik Kanan</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="483"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="494"/>
         <source>Show color picker</source>
         <translation>Tampilkan pemilih warna</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="485"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="496"/>
         <source>Open side panel</source>
         <translation>Buka panel samping</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="486"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="486"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="497"/>
         <source>Exit</source>
         <translation>Keluar</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="527"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="538"/>
         <source>Quit Capture</source>
         <translation>Keluar Pengambilan</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="528"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="539"/>
         <source>Are you sure you want to quit capture?</source>
         <translation>Apakah Anda yakin ingin mengeluarkan pengambilan?</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="533"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="544"/>
         <source>Do not show this again</source>
         <translation>Jangan tampilkan ini lagi</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="777"/>
-        <source>Flameshot has lost focus. Keyboard shortcuts won&apos;t work until you click somewhere.</source>
-        <translation>Flameshot telah kehilangan fokus. Pintasan keyboard tidak akan berfungsi sampai Anda mengklik di suatu tempat.</translation>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="787"/>
+        <source>Zshot has lost focus. Keyboard shortcuts won&apos;t work until you click somewhere.</source>
+        <translation>Zshot kehilangan fokus. Pintasan keyboard tidak akan berfungsi sampai Anda mengeklik di suatu tempat.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="783"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="793"/>
+        <source>Configuration error resolved. Launch `zshot gui` again to apply it.</source>
+        <translation>Kesalahan konfigurasi sudah diperbaiki. Jalankan `zshot gui` lagi untuk menerapkannya.</translation>
+    </message>
+    <message>
+        <source>Flameshot has lost focus. Keyboard shortcuts won&apos;t work until you click somewhere.</source>
+        <translation type="vanished">Flameshot telah kehilangan fokus. Pintasan keyboard tidak akan berfungsi sampai Anda mengklik di suatu tempat.</translation>
+    </message>
+    <message>
         <source>Configuration error resolved. Launch `flameshot gui` again to apply it.</source>
-        <translation>Kesalahan konfigurasi teratasi. Jalankan `flameshot gui` lagi untuk menerapkannya.</translation>
+        <translation type="vanished">Kesalahan konfigurasi teratasi. Jalankan `flameshot gui` lagi untuk menerapkannya.</translation>
     </message>
     <message>
         <source>Select an area with the mouse, or press Esc to exit.
@@ -292,7 +585,7 @@ Use the Mouse Wheel to change the thickness of your tool.
 Press Space to open the side panel.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1215"/>
+        <location filename="../../src/widgets/capture/capturewidget.cpp" line="1232"/>
         <source>Tool Settings</source>
         <translation>Pengaturan Alat</translation>
     </message>
@@ -300,12 +593,12 @@ Press Space to open the side panel.</translation>
 <context>
     <name>CircleCountTool</name>
     <message>
-        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="69"/>
+        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="72"/>
         <source>Circle Counter</source>
         <translation>Penghitung Lingkaran</translation>
     </message>
     <message>
-        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="87"/>
+        <location filename="../../src/tools/circlecount/circlecounttool.cpp" line="90"/>
         <source>Add an autoincrementing counter bubble</source>
         <translation>Tambahkan gelembung penghitung autoincrementing</translation>
     </message>
@@ -326,58 +619,40 @@ Press Space to open the side panel.</translation>
 <context>
     <name>ColorDialog</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="19"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="312"/>
         <source>Select Color</source>
-        <translation>Pilih Warna</translation>
+        <translation type="vanished">Pilih Warna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="60"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="313"/>
         <source>Saturation</source>
-        <translation>Saturasi</translation>
+        <translation type="vanished">Saturasi</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="67"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="314"/>
         <source>Hue</source>
-        <translation>Warna</translation>
+        <translation type="vanished">Warna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="84"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="315"/>
         <source>Hex</source>
-        <translation>Hex</translation>
+        <translation type="vanished">Hex</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="91"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="316"/>
         <source>Blue</source>
-        <translation>Biru</translation>
+        <translation type="vanished">Biru</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="128"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="317"/>
         <source>Value</source>
-        <translation>Nilai</translation>
+        <translation type="vanished">Nilai</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="135"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="318"/>
         <source>Green</source>
-        <translation>Hijau</translation>
+        <translation type="vanished">Hijau</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="142"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="319"/>
         <source>Alpha</source>
-        <translation>Alfa</translation>
+        <translation type="vanished">Alfa</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.ui" line="149"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_dialog.h" line="320"/>
         <source>Red</source>
-        <translation>Merah</translation>
+        <translation type="vanished">Merah</translation>
     </message>
 </context>
 <context>
@@ -511,45 +786,45 @@ Press Space to open the side panel.</translation>
 <context>
     <name>ConfigHandler</name>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="600"/>
+        <location filename="../../src/utils/confighandler.cpp" line="643"/>
         <source>Unrecognized setting: &apos;%1&apos;
 </source>
         <translation>Pengaturan tidak dikenal: &apos;%1&apos;
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="608"/>
+        <location filename="../../src/utils/confighandler.cpp" line="651"/>
         <source>Unrecognized shortcut name: &apos;%1&apos;.
 </source>
         <translation>Nama shortcut tidak dikenal: &apos;%1&apos;.
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="651"/>
+        <location filename="../../src/utils/confighandler.cpp" line="694"/>
         <source>Shortcut conflict: &apos;%1&apos; and &apos;%2&apos; have the same shortcut: %3
 </source>
         <translation>Konflik shortcut: &apos;%1&apos; dan &apos;%2&apos; memiliki shortcut yang samaL %3
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="689"/>
+        <location filename="../../src/utils/confighandler.cpp" line="732"/>
         <source>Bad value in &apos;%1&apos;. Expected: %2
 </source>
         <translation>Nilai buruk pada &apos;%1&apos;: Seharusnya: %2
 </translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="738"/>
+        <location filename="../../src/utils/confighandler.cpp" line="781"/>
         <source>You have successfully resolved the configuration error.</source>
         <translation>Anda telah berhasil mengatasi kesalahan konfigurasi.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="761"/>
+        <location filename="../../src/utils/confighandler.cpp" line="804"/>
         <source>The configuration contains an error. Open configuration to resolve.</source>
         <translation>Konfigurasi berisi kesalahan. Buka konfigurasi untuk mengatasinya.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/confighandler.cpp" line="816"/>
+        <location filename="../../src/utils/confighandler.cpp" line="859"/>
         <source>Bad config key &apos;%1&apos; in ConfigHandler. Please report this as a bug.</source>
         <translation>Kunci konfig &apos;%1&apos; buruk pada ConfigHandler. Mohon laporkan ini sebagai bug.</translation>
     </message>
@@ -614,37 +889,52 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
 <context>
     <name>ConfigWindow</name>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="39"/>
+        <location filename="../../src/config/configwindow.cpp" line="94"/>
         <source>Configuration</source>
         <translation>Pengaturan</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="67"/>
+        <location filename="../../src/config/configwindow.cpp" line="122"/>
         <source>Interface</source>
         <translation>Antarmuka</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="77"/>
+        <location filename="../../src/config/configwindow.cpp" line="132"/>
         <source>Filename Editor</source>
         <translation>Pengaturan Nama Berkas</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="58"/>
+        <location filename="../../src/config/configwindow.cpp" line="113"/>
         <source>General</source>
         <translation>Umum</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="86"/>
+        <location filename="../../src/config/configwindow.cpp" line="60"/>
+        <source>version %1</source>
+        <translation>versi %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/configwindow.cpp" line="70"/>
+        <source>Based on Flameshot - GPLv3</source>
+        <translation>Berbasis Flameshot - GPLv3</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/configwindow.cpp" line="142"/>
+        <source>Background</source>
+        <translation>Latar</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/configwindow.cpp" line="151"/>
         <source>Shortcuts</source>
         <translation>Pintasan</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="119"/>
+        <location filename="../../src/config/configwindow.cpp" line="209"/>
         <source>Resolve</source>
         <translation>Atasi</translation>
     </message>
     <message>
-        <location filename="../../src/config/configwindow.cpp" line="123"/>
+        <location filename="../../src/config/configwindow.cpp" line="213"/>
         <source>&lt;b&gt;Configuration file has errors. Resolve them before continuing.&lt;/b&gt;</source>
         <translation>&lt;b&gt;Berkas konfigurasi memiliki galat. Atasi mereka sebelum melanjutkan.&lt;/b&gt;</translation>
     </message>
@@ -800,17 +1090,17 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
 <context>
     <name>Flameshot</name>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="122"/>
+        <location filename="../../src/core/flameshot.cpp" line="171"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="122"/>
+        <location filename="../../src/core/flameshot.cpp" line="171"/>
         <source>Unable to close active modal widgets</source>
         <translation>Tidak dapat menutup widget modal aktif</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="441"/>
+        <location filename="../../src/core/flameshot.cpp" line="564"/>
         <source>URL copied to clipboard.</source>
         <translation>URL disalin ke papan klip.</translation>
     </message>
@@ -822,18 +1112,18 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <translation type="vanished">Versi baru %1 tersedia</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="272"/>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="436"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="278"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="438"/>
         <source>You have the latest version</source>
         <translation>Anda telah menggunakan versi terbaru</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="445"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="446"/>
         <source>Failed to get information about the latest version.</source>
         <translation>Gagal mendapatkan informasi tentang versi terbaru.</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshotdaemon.cpp" line="468"/>
+        <location filename="../../src/core/flameshotdaemon.cpp" line="469"/>
         <source>Unable to connect via DBus</source>
         <translation>Tidak dapat terhubung via DBus</translation>
     </message>
@@ -908,47 +1198,47 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
 <context>
     <name>GeneralConf</name>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="195"/>
-        <location filename="../../src/config/generalconf.cpp" line="379"/>
+        <location filename="../../src/config/generalconf.cpp" line="198"/>
+        <location filename="../../src/config/generalconf.cpp" line="380"/>
         <source>Import</source>
         <translation>Impor</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="201"/>
-        <location filename="../../src/config/generalconf.cpp" line="210"/>
-        <location filename="../../src/config/generalconf.cpp" line="235"/>
-        <location filename="../../src/config/generalconf.cpp" line="754"/>
+        <location filename="../../src/config/generalconf.cpp" line="204"/>
+        <location filename="../../src/config/generalconf.cpp" line="213"/>
+        <location filename="../../src/config/generalconf.cpp" line="238"/>
+        <location filename="../../src/config/generalconf.cpp" line="778"/>
         <source>Error</source>
         <translation>Galat</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="201"/>
+        <location filename="../../src/config/generalconf.cpp" line="204"/>
         <source>Unable to read file.</source>
         <translation>Tidak dapat membaca berkas.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="210"/>
-        <location filename="../../src/config/generalconf.cpp" line="235"/>
+        <location filename="../../src/config/generalconf.cpp" line="213"/>
+        <location filename="../../src/config/generalconf.cpp" line="238"/>
         <source>Unable to write file.</source>
         <translation>Tidak dapat menulis berkas.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="222"/>
+        <location filename="../../src/config/generalconf.cpp" line="225"/>
         <source>Save File</source>
         <translation>Simpan Berkas</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="244"/>
+        <location filename="../../src/config/generalconf.cpp" line="247"/>
         <source>Confirm Reset</source>
         <translation>Konfirmasi atur ulang</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="245"/>
+        <location filename="../../src/config/generalconf.cpp" line="248"/>
         <source>Are you sure you want to reset the configuration?</source>
         <translation>Apakah Anda yakin ingin mengatur ulang konfigurasi?</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="276"/>
+        <location filename="../../src/config/generalconf.cpp" line="279"/>
         <source>Show help message</source>
         <translation>Tampilkan pesan bantuan</translation>
     </message>
@@ -957,7 +1247,7 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <translation type="vanished">Tampilkan pesan bantuan di awal dalam mode capture.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="301"/>
+        <location filename="../../src/config/generalconf.cpp" line="304"/>
         <source>Show the side panel button</source>
         <translation>Tampilkan tombol panel samping</translation>
     </message>
@@ -966,12 +1256,12 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <translation type="vanished">Tampilkan tombol panel samping di mode capture.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="314"/>
+        <location filename="../../src/config/generalconf.cpp" line="317"/>
         <source>Show desktop notifications</source>
         <translation>Tampilkan notifikasi desktop</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="339"/>
+        <location filename="../../src/config/generalconf.cpp" line="341"/>
         <source>Show tray icon</source>
         <translation>Tampilkan ikon baki</translation>
     </message>
@@ -980,34 +1270,33 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <translation type="vanished">Tampilkan ikon baki sistem</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="352"/>
+        <location filename="../../src/config/generalconf.cpp" line="353"/>
         <source>Confirmation required to delete screenshot from the latest uploads</source>
         <translation>Konfirmasi diperlukan untuk menghapus screenshot dari unggahan terbaru</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="367"/>
+        <location filename="../../src/config/generalconf.cpp" line="368"/>
         <source>Configuration File</source>
         <translation>Berkas Konfigurasi</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="372"/>
+        <location filename="../../src/config/generalconf.cpp" line="373"/>
         <source>Export</source>
         <translation>Ekspor</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="386"/>
+        <location filename="../../src/config/generalconf.cpp" line="387"/>
         <source>Reset</source>
         <translation>Setel ulang</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="397"/>
+        <location filename="../../src/config/generalconf.cpp" line="398"/>
         <source>Automatic check for updates</source>
         <translation>Pemeriksaan otomatis pembaruan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="411"/>
         <source>Allow multiple flameshot GUI instances simultaneously</source>
-        <translation>Izinkan beberapa instance flameshot GUI secara bersamaan</translation>
+        <translation type="vanished">Izinkan beberapa instance flameshot GUI secara bersamaan</translation>
     </message>
     <message>
         <source>This allows you to take screenshots of flameshot itself for example.</source>
@@ -1026,17 +1315,17 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <translation type="vanished">Luncurkan Flameshot</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="448"/>
+        <location filename="../../src/config/generalconf.cpp" line="457"/>
         <source>Show welcome message on launch</source>
         <translation>Tampilkan pesan selamat datang saat peluncuran</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="476"/>
+        <location filename="../../src/config/generalconf.cpp" line="485"/>
         <source>Use large predefined color palette</source>
         <translation>Gunakan palet warna besar yang telah ditentukan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="500"/>
+        <location filename="../../src/config/generalconf.cpp" line="509"/>
         <source>Copy URL after upload</source>
         <translation>Salin URL setelah mengunggah</translation>
     </message>
@@ -1045,7 +1334,7 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <translation type="vanished">Salin URL dan tutup jendela setelah mengunggah</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="512"/>
+        <location filename="../../src/config/generalconf.cpp" line="521"/>
         <source>Save image after copy</source>
         <translation>Simpan gambar setelah menyalin</translation>
     </message>
@@ -1054,42 +1343,42 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <translation type="vanished">Simpan file gambar setelah menyalinnya</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="277"/>
+        <location filename="../../src/config/generalconf.cpp" line="280"/>
         <source>Show the help message at the beginning in the capture mode</source>
         <translation>Tampilkan pesan bantuan pada awal dalam mode penangkapan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="287"/>
+        <location filename="../../src/config/generalconf.cpp" line="290"/>
         <source>Use last region for GUI mode</source>
         <translation>Gunakan wilayah terakhir untuk mode GUI</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="289"/>
+        <location filename="../../src/config/generalconf.cpp" line="292"/>
         <source>Use the last region as the default selection for the next screenshot in GUI mode</source>
         <translation>Gunakan wilayah terakhir sebagai pilihan bawaan untuk tangkapan layar selanjutnya di mode GUI</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="303"/>
+        <location filename="../../src/config/generalconf.cpp" line="306"/>
         <source>Show the side panel toggle button in the capture mode</source>
         <translation>Tampilkan tombol jungkit Panel samping pada mode penangkapan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="315"/>
+        <location filename="../../src/config/generalconf.cpp" line="318"/>
         <source>Enable desktop notifications</source>
         <translation>Aktifkan pemberitahuan desktop</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="326"/>
+        <location filename="../../src/config/generalconf.cpp" line="329"/>
         <source>Show abort notifications</source>
         <translation>Tampilkan notifikasi pembatalan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="327"/>
+        <location filename="../../src/config/generalconf.cpp" line="330"/>
         <source>Enable abort notifications</source>
         <translation>Aktifkan notifikasi pembatalan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="340"/>
+        <location filename="../../src/config/generalconf.cpp" line="342"/>
         <source>Show icon in the system tray</source>
         <translation>Tampilkan ikon di baki sistem</translation>
     </message>
@@ -1102,36 +1391,35 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <translation type="vanished">Grim adalah utilitas khusus Wayland untuk menangkap layar berdasarkan protokol screencopy. Umumnya hanya diaktifkan pada pengelola jendela Wayland minimal seperti sway, hyprland, dll.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="355"/>
+        <location filename="../../src/config/generalconf.cpp" line="356"/>
         <source>Ask for confirmation to delete screenshot from the latest uploads</source>
         <translation>Tanyakan konfirmasi untuk menghapus cuplikan layar dari upload terbaru</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="398"/>
+        <location filename="../../src/config/generalconf.cpp" line="399"/>
         <source>Check for updates automatically</source>
         <translation>Periksa pemutakhiran secara otomatis</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="412"/>
         <source>This allows you to take screenshots of Flameshot itself for example</source>
-        <translation>Hal ini memungkinkan Anda untuk mengambil cuplikan layar dari nyala api sendiri misalnya</translation>
+        <translation type="vanished">Hal ini memungkinkan Anda untuk mengambil cuplikan layar dari nyala api sendiri misalnya</translation>
     </message>
     <message>
         <source>Launch Flameshot daemon when computer is booted</source>
         <translation type="vanished">Luncurkan Jurik Flameshot ketika komputer dinyalakan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="451"/>
+        <location filename="../../src/config/generalconf.cpp" line="460"/>
         <source>Show the welcome message box in the middle of the screen while taking a screenshot</source>
         <translation>Tampilkan kotak pesan sambutan di tengah layar saat mengambil cuplikan layar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="478"/>
+        <location filename="../../src/config/generalconf.cpp" line="487"/>
         <source>Use a large predefined color palette</source>
         <translation>Palet warna terpradefinisi</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="488"/>
+        <location filename="../../src/config/generalconf.cpp" line="497"/>
         <source>Copy on double click</source>
         <translation>Salin dengan klik dua kali</translation>
     </message>
@@ -1144,248 +1432,309 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <translation type="vanished">Salin URL dan tutup jendela setelah mengunggah berhasil</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="424"/>
+        <location filename="../../src/config/generalconf.cpp" line="425"/>
         <source>Automatically unload from memory when it is not needed</source>
         <translation>Secara otomatis menghapus dari memori ketika tidak diperlukan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="425"/>
+        <location filename="../../src/config/generalconf.cpp" line="426"/>
         <source>Automatically close daemon (background process) when it is not needed</source>
         <translation>Secara otomatis menutup daemon (proses latar belakang) ketika tidak diperlukan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="436"/>
+        <location filename="../../src/config/generalconf.cpp" line="437"/>
         <source>Launch in background at startup</source>
         <translation>Luncurkan di latar belakang saat pemulaian</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="437"/>
         <source>Launch Flameshot daemon (background process) when computer is booted</source>
-        <translation>Luncurkan daemon Flameshot (proses latar belakang) ketika komputer diboot</translation>
+        <translation type="vanished">Luncurkan daemon Flameshot (proses latar belakang) ketika komputer diboot</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="462"/>
+        <location filename="../../src/config/generalconf.cpp" line="412"/>
+        <source>Allow multiple zshot GUI instances simultaneously</source>
+        <translation>Izinkan beberapa instans GUI zshot berjalan bersamaan</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="414"/>
+        <source>This allows you to take screenshots of Zshot itself for example</source>
+        <translation>Misalnya, ini memungkinkan Anda mengambil tangkapan layar Zshot itu sendiri</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="439"/>
+        <source>Launch Zshot daemon (background process) when computer is booted</source>
+        <translation>Jalankan daemon Zshot (proses latar belakang) saat komputer dinyalakan</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="450"/>
+        <source>Turn this on in Windows Settings &gt; Apps &gt; Startup</source>
+        <translation>Aktifkan ini di Pengaturan Windows &gt; Aplikasi &gt; Startup</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="471"/>
         <source>Ask before quit capture</source>
         <translation>Tanya sebelum mengeluarkan pengambilan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="465"/>
+        <location filename="../../src/config/generalconf.cpp" line="474"/>
         <source>Show the confirmation prompt before ESC quit</source>
         <translation>Tampilkan perintah konfirmasi sebelum keluar ESC</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="490"/>
+        <location filename="../../src/config/generalconf.cpp" line="499"/>
         <source>Enable Copy to clipboard on Double Click</source>
         <translation>Aktifkan Salin ke papan klip saat Klik Dua</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="502"/>
+        <location filename="../../src/config/generalconf.cpp" line="511"/>
         <source>Copy URL after uploading was successful</source>
         <translation>Salin URL setelah pengunggahan telah berhasil</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="514"/>
+        <location filename="../../src/config/generalconf.cpp" line="523"/>
         <source>After copying the screenshot, save it to a file as well</source>
         <translation>Setelah menyalin cuplikan layar, simpan ke berkas juga</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="521"/>
+        <location filename="../../src/config/generalconf.cpp" line="530"/>
+        <source>Copy to clipboard when saving</source>
+        <translation>Salin ke papan klip saat menyimpan</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="532"/>
+        <source>Copy the image to the clipboard before asking where to save it. Ignored when &quot;Save image after copy&quot; is on.</source>
+        <translation>Salin gambar ke papan klip sebelum menanyakan lokasi penyimpanan. Diabaikan jika &quot;Simpan gambar setelah disalin&quot; aktif.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="540"/>
         <source>Save Path</source>
         <translation>Simpan Jalur</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="537"/>
+        <location filename="../../src/config/generalconf.cpp" line="556"/>
         <source>Change...</source>
         <translation>Ubah...</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="545"/>
+        <location filename="../../src/config/generalconf.cpp" line="564"/>
         <source>Use fixed path for screenshots to save</source>
         <translation>Gunakan lokasi tetap untuk menyimpan tangkapan layar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="557"/>
+        <location filename="../../src/config/generalconf.cpp" line="576"/>
         <source>Preferred save file extension:</source>
         <translation>Ekstensi berkas penyimpanan yang disukai:</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="586"/>
+        <location filename="../../src/config/generalconf.cpp" line="605"/>
         <source>Latest Uploads Max Size</source>
         <translation>Ukuran Maksimal Unggahan Terbaru</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="608"/>
+        <location filename="../../src/config/generalconf.cpp" line="627"/>
         <source>Imgur Application Client ID</source>
         <translation>ID Klien Aplikasi Imgur</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="639"/>
+        <location filename="../../src/config/generalconf.cpp" line="658"/>
         <source>Undo limit</source>
         <translation>Batas undurkan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="668"/>
+        <location filename="../../src/config/generalconf.cpp" line="687"/>
         <source>Use JPG format for clipboard (PNG default)</source>
         <translation>Gunakan format JPG untuk clipboard (PNG default)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="675"/>
+        <location filename="../../src/config/generalconf.cpp" line="694"/>
         <source>Use lossy JPG format for clipboard (lossless PNG default)</source>
         <translation>Gunakan format JPG terkompres untuk papan klip (PNG tanpa kompres bawaan)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="702"/>
+        <location filename="../../src/config/generalconf.cpp" line="726"/>
         <source>Copy file path after save</source>
         <translation>Salin lokasi berkas setelah menyimpan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="703"/>
+        <location filename="../../src/config/generalconf.cpp" line="727"/>
         <source>Copy the file path to clipboard after the file is saved</source>
         <translation>Salin lokasi berkas ke papan klip setelah berkas disimpan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="714"/>
+        <location filename="../../src/config/generalconf.cpp" line="738"/>
         <source>Anti-aliasing image when zoom the pinned image</source>
         <translation>Gambar anti-aliasing saat memperbesar gambar yang disematkan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="716"/>
+        <location filename="../../src/config/generalconf.cpp" line="740"/>
         <source>After zooming the pinned image, should the image get smoothened or stay pixelated</source>
         <translation>Setelah memperbesar gambar tersemat, harusnya gambar diperhalus atau tetap ber pixel</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="727"/>
-        <location filename="../../src/config/generalconf.cpp" line="729"/>
+        <location filename="../../src/config/generalconf.cpp" line="751"/>
+        <location filename="../../src/config/generalconf.cpp" line="753"/>
         <source>Upload image without confirmation</source>
         <translation>Unggah gambar tanpa konfirmasi</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="745"/>
+        <location filename="../../src/config/generalconf.cpp" line="769"/>
         <source>Choose a Folder</source>
         <translation>Pilih Folder</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="754"/>
+        <location filename="../../src/config/generalconf.cpp" line="778"/>
         <source>Unable to write to directory.</source>
         <translation>Tidak dapat menulis ke direktori.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="763"/>
+        <location filename="../../src/config/generalconf.cpp" line="787"/>
         <source>Show magnifier</source>
         <translation>Tampilkan pembesar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="764"/>
+        <location filename="../../src/config/generalconf.cpp" line="788"/>
         <source>Enable a magnifier while selecting the screenshot area</source>
         <translation>Aktifkan magnifier saat memilih area cuplikan layar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="775"/>
+        <location filename="../../src/config/generalconf.cpp" line="799"/>
         <source>Square shaped magnifier</source>
         <translation>Kaca pembesar persegi</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="776"/>
+        <location filename="../../src/config/generalconf.cpp" line="800"/>
         <source>Make the magnifier to be square-shaped</source>
         <translation>Membuat pembesar harus berbentuk persegi</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="792"/>
+        <location filename="../../src/config/generalconf.cpp" line="816"/>
         <source>Milliseconds before geometry display hides; 0 means do not hide</source>
         <translation>Milidetik sebelum tampilan geometri menyembunyikan; 0 artinya jangan sembunyikan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="795"/>
+        <location filename="../../src/config/generalconf.cpp" line="819"/>
         <source>Set geometry display timeout (ms)</source>
         <translation>Atur batas waktu tampilan geometri (ms)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="803"/>
+        <location filename="../../src/config/generalconf.cpp" line="827"/>
         <source>Selection Geometry Display</source>
         <translation>Pemilihan Tampilan Geometri</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="810"/>
+        <location filename="../../src/config/generalconf.cpp" line="834"/>
         <source>Display Location</source>
         <translation>Lokasi Tampilan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="813"/>
+        <location filename="../../src/config/generalconf.cpp" line="837"/>
         <source>None</source>
         <translation>Tidak Ada</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="814"/>
+        <location filename="../../src/config/generalconf.cpp" line="838"/>
         <source>Top Left</source>
         <translation>Kiri Atas</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="816"/>
+        <location filename="../../src/config/generalconf.cpp" line="840"/>
         <source>Top Right</source>
         <translation>Kanan Atas</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="818"/>
+        <location filename="../../src/config/generalconf.cpp" line="842"/>
         <source>Bottom Left</source>
         <translation>Kiri Bawah</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="820"/>
+        <location filename="../../src/config/generalconf.cpp" line="844"/>
         <source>Bottom Right</source>
         <translation>Kanan Bawan</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="822"/>
+        <location filename="../../src/config/generalconf.cpp" line="846"/>
         <source>Center</source>
         <translation>Tengah</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="847"/>
+        <location filename="../../src/config/generalconf.cpp" line="871"/>
         <source>Quality range of 0-100; Higher number is better quality and larger file size</source>
         <translation>Rentang kualitas 0-100; Angka yang lebih tinggi kualitasnya lebih baik dan ukuran berkas yang lebih besar</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="851"/>
+        <location filename="../../src/config/generalconf.cpp" line="875"/>
         <source>JPEG Quality</source>
         <translation>Kualitas JPEG</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="862"/>
+        <location filename="../../src/config/generalconf.cpp" line="886"/>
         <source>Reverse arrow</source>
         <translation>Panah terbalik</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="863"/>
+        <location filename="../../src/config/generalconf.cpp" line="887"/>
         <source>Draw the arrow head first</source>
         <translation>Gambar kepala panah terlebih dahulu</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="872"/>
+        <location filename="../../src/config/generalconf.cpp" line="897"/>
+        <source>Draw outline around circle counter</source>
+        <translation>Gambar garis tepi di sekitar penghitung</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="899"/>
+        <source>Draw a contrasting ring around the counter bubble so it stays visible on any background</source>
+        <translation>Gambar cincin kontras di sekitar gelembung penghitung agar tetap terlihat di latar apa pun</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="910"/>
         <source>Insecure Pixelate</source>
         <translation>Pikselasi Kurang Sempurna</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="874"/>
+        <location filename="../../src/config/generalconf.cpp" line="912"/>
         <source>Draw the pixelation effect in an insecure but more asethetic way.</source>
         <translation>Gambarlah efek pikselasi dengan cara yang kurang sempurna namun lebih estetis.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="929"/>
+        <location filename="../../src/config/generalconf.cpp" line="967"/>
+        <source>Capture active monitor in X11 and Windows (skip monitor selection)</source>
+        <translation>Tangkap monitor aktif di X11 dan Windows (lewati pemilihan monitor)</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="970"/>
+        <source>Automatically capture the monitor where the cursor is located instead of showing the monitor selection dialog. This feature is not supported on macOS and Wayland.</source>
+        <translation>Otomatis menangkap monitor tempat kursor berada, tanpa menampilkan dialog pemilihan monitor. Fitur ini tidak didukung di macOS dan Wayland.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="991"/>
+        <source>Use native fullscreen for capture overlay</source>
+        <translation>Gunakan layar penuh bawaan untuk lapisan tangkapan</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="993"/>
+        <source>Use macOS native fullscreen mode for the capture overlay. When disabled (default), the overlay avoids the fullscreen desktop animation.</source>
+        <translation>Gunakan mode layar penuh bawaan macOS untuk lapisan tangkapan. Jika nonaktif (bawaan), lapisan menghindari animasi desktop layar penuh.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/generalconf.cpp" line="1014"/>
+        <source>Use legacy X11 screenshot method</source>
+        <translation>Gunakan metode tangkapan layar X11 lama</translation>
+    </message>
+    <message>
         <source>Capture active monitor (skip monitor selection)</source>
-        <translation>Ambil monitor aktif (lewati pemilihan monitor)</translation>
+        <translation type="vanished">Ambil monitor aktif (lewati pemilihan monitor)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="931"/>
         <source>Automatically capture the monitor where the cursor is located instead of showing the monitor selection dialog. This feature is not supported on Wayland.</source>
-        <translation>Secara otomatis ambil monitor di mana kursor dilokasikan alih-alih menampilkan dialog pemilihan monitor. Fitur ini tidak didukung di Wayland.</translation>
+        <translation type="vanished">Secara otomatis ambil monitor di mana kursor dilokasikan alih-alih menampilkan dialog pemilihan monitor. Fitur ini tidak didukung di Wayland.</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="952"/>
         <source>Use legacy X11 screenshot method (deprecated)</source>
-        <translation>Gunakan metode tangkapan layar X11 lama (usang)</translation>
+        <translation type="vanished">Gunakan metode tangkapan layar X11 lama (usang)</translation>
     </message>
     <message>
-        <location filename="../../src/config/generalconf.cpp" line="954"/>
+        <location filename="../../src/config/generalconf.cpp" line="1016"/>
         <source>Bypass the freedesktop portal and use Qt&apos;s native X11 screen capture. Enable this if your window manager lacks xdg-desktop-portal (e.g. xmonad, i3). Only effective on X11; ignored on Wayland.</source>
         <translation>Lewati portal freedesktop dan gunakan pengambilan layar X11 bawaan Qt. Aktifkan ini jika pengelola jendela Anda tidak memiliki xdg-desktop-portal (mis. xmonad, i3). Hanya efektif di X11; diabaikan di Wayland.</translation>
     </message>
@@ -1621,49 +1970,45 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
     <name>InfoWindow</name>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="14"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="116"/>
         <source>About</source>
         <translation>Tentang</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="26"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="117"/>
         <source>Icon</source>
         <translation>Ikon</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="43"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="118"/>
         <source>License</source>
         <translation>Lisensi</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="56"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="119"/>
         <source>GPLv3+</source>
         <translation>GPL v3+</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="89"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="120"/>
         <source>Version</source>
         <translation>Versi</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="102"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="121"/>
+        <source>Zshot v</source>
+        <translation>Zshot v</translation>
+    </message>
+    <message>
         <source>Flameshot v</source>
-        <translation>Flameshot v</translation>
+        <translation type="vanished">Flameshot v</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="115"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="122"/>
         <source>OS Info</source>
         <translation>Info OS</translation>
     </message>
     <message>
         <location filename="../../src/widgets/infowindow.ui" line="128"/>
-        <location filename="../../build/src/flameshot_autogen/include/ui_infowindow.h" line="123"/>
         <source>Copy Info</source>
         <translation>Salin Info</translation>
     </message>
@@ -1731,6 +2076,16 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
         <source>Available shortcuts in the screen capture mode.</source>
         <translation type="vanished">Dreceres disponibles en el mode de captura de pantalla.</translation>
     </message>
+    <message>
+        <location filename="../../src/widgets/infowindow.cpp" line="27"/>
+        <source>Based on Flameshot (Flameshot Contributors)</source>
+        <translation>Berbasis Flameshot (Kontributor Flameshot)</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/infowindow.cpp" line="28"/>
+        <source>Source code:</source>
+        <translation>Kode sumber:</translation>
+    </message>
 </context>
 <context>
     <name>InvertTool</name>
@@ -1774,7 +2129,14 @@ Silakan atasi mereka secara manual di berkas konfigurasi.</translation>
 <context>
     <name>MonitorPreview</name>
     <message>
-        <location filename="../../src/utils/monitorpreview.cpp" line="31"/>
+        <location filename="../../src/utils/monitorpreview.cpp" line="45"/>
+        <source>Monitor %1: %2
+Click or press %1 to select</source>
+        <translation>Monitor %1: %2
+Klik atau tekan %1 untuk memilih</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/monitorpreview.cpp" line="48"/>
         <source>Monitor %1: %2
 Click to select</source>
         <translation>Monitor %1: %2
@@ -1823,42 +2185,42 @@ Klik untuk memilih</translation>
 <context>
     <name>PinWidget</name>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="282"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="278"/>
         <source>Context menu</source>
         <translation>Context menu</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="284"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="280"/>
         <source>Copy to clipboard</source>
         <translation>Salin ke papan klip</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="291"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="287"/>
         <source>Save to file</source>
         <translation>Simpan ke berkas</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="298"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="294"/>
         <source>Rotate Right</source>
         <translation>Putar Kanan</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="303"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="299"/>
         <source>Rotate Left</source>
         <translation>Putar Kiri</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="308"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="304"/>
         <source>Increase Opacity</source>
         <translation>Tingkatkan Opasitas</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="315"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="311"/>
         <source>Decrease Opacity</source>
         <translation>Kurangi Opasitas</translation>
     </message>
     <message>
-        <location filename="../../src/tools/pin/pinwidget.cpp" line="322"/>
+        <location filename="../../src/tools/pin/pinwidget.cpp" line="318"/>
         <source>Close</source>
         <translation>Tutup</translation>
     </message>
@@ -1883,14 +2245,12 @@ Klik untuk memilih</translation>
 <context>
     <name>PrimaryInstanceWidget</name>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/primaryinstancewidget.cpp" line="21"/>
         <source>Primary instance</source>
-        <translation>Instansi pertama</translation>
+        <translation type="vanished">Instansi pertama</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/primaryinstancewidget.cpp" line="22"/>
         <source>&lt;b&gt;Primary instance.&lt;/b&gt; Messages received from secondaries:</source>
-        <translation>&lt;b&gt;Instansi pertama.&lt;/b&gt; Pesan diterima dari kedua:</translation>
+        <translation type="vanished">&lt;b&gt;Instansi pertama.&lt;/b&gt; Pesan diterima dari kedua:</translation>
     </message>
 </context>
 <context>
@@ -1907,24 +2267,24 @@ Klik untuk memilih</translation>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="204"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="206"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="270"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="260"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="262"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="328"/>
         <source>Capture saved to clipboard.</source>
         <translation>Cuplikan layar tersimpan ke papan klip.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="190"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="246"/>
         <source>Error while saving to clipboard</source>
         <translation>Gagal saat menyimpan ke papan klip</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="326"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="384"/>
         <source>Save screenshot</source>
         <translation>Simpan cuplikan layar</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="358"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="416"/>
         <source>Path copied to clipboard as </source>
         <translation>Jalur tersalin ke clipboard sebagai </translation>
     </message>
@@ -1941,55 +2301,53 @@ Klik untuk memilih</translation>
         <translation type="vanished">Cuplikan layar tersimpan dan disalin ke papan klip sebagai </translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="369"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="427"/>
         <source>Save Error</source>
         <translation>Gagal menyimpan</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="64"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="349"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="123"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="407"/>
         <source>Capture saved as </source>
         <translation>Cuplikan layar disimpan sebagai </translation>
     </message>
     <message>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="69"/>
-        <location filename="../../src/utils/screenshotsaver.cpp" line="362"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="128"/>
+        <location filename="../../src/utils/screenshotsaver.cpp" line="420"/>
         <source>Error trying to save as </source>
         <translation>Gagal ketika mencoba menyimpan sebagai </translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="251"/>
+        <location filename="../../src/main.cpp" line="264"/>
         <source>Unable to connect via DBus</source>
         <translation>Tidak dapat terhubung melalui DBus</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="268"/>
+        <location filename="../../src/main.cpp" line="281"/>
         <source>Powerful yet simple to use screenshot software.</source>
         <translation>Software screenshot yang kuat namun mudah digunakan.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="269"/>
         <source>See</source>
-        <translation>Lihat</translation>
+        <translation type="vanished">Lihat</translation>
     </message>
     <message>
         <source>Capture the entire desktop.</source>
         <translation type="vanished">Ambil cuplikan layar seluruh desktop.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="275"/>
+        <location filename="../../src/main.cpp" line="288"/>
         <source>Open the capture launcher.</source>
         <translation>Buka peluncur capture.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="278"/>
+        <location filename="../../src/main.cpp" line="291"/>
         <source>Start a manual capture in GUI mode.</source>
         <translation>Jalankan capture manual di mode GUI.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="280"/>
         <source>Configure</source>
-        <translation>Konfigurasikan</translation>
+        <translation type="vanished">Konfigurasikan</translation>
     </message>
     <message>
         <source>Capture a single screen.</source>
@@ -2000,27 +2358,27 @@ Klik untuk memilih</translation>
         <translation type="vanished">Path where the capture will be saved</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="273"/>
+        <location filename="../../src/main.cpp" line="286"/>
         <source>Capture screenshot of all monitors at the same time.</source>
         <translation>Ambil tangkapan layar semua monitor dalam waktu yang sama.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="283"/>
+        <location filename="../../src/main.cpp" line="296"/>
         <source>Capture a screenshot of the specified monitor.</source>
         <translation>Ambil tangkapan layar monitor yang ditentukan.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="288"/>
+        <location filename="../../src/main.cpp" line="301"/>
         <source>Existing directory or new file to save to</source>
         <translation>Direktori yang ada atau berkas baru untuk disimpan</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="291"/>
+        <location filename="../../src/main.cpp" line="304"/>
         <source>Save the capture to the clipboard</source>
         <translation>Simpan cuplikan layar ke papan klip</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="293"/>
+        <location filename="../../src/main.cpp" line="306"/>
         <source>Pin the capture to the screen</source>
         <translation>Sematkan capture ke layar</translation>
     </message>
@@ -2029,116 +2387,161 @@ Klik untuk memilih</translation>
         <translation type="vanished">Unggah tangkapan layar</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="295"/>
+        <location filename="../../src/main.cpp" line="89"/>
+        <source>Screenshot aborted.</source>
+        <translation>Tangkapan layar dibatalkan.</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="282"/>
+        <source>See zshot --help.</source>
+        <translation>Lihat zshot --help.</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="293"/>
+        <source>Configure Zshot.</source>
+        <translation>Atur Zshot.</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="309"/>
+        <source>Put the capture on the background set in the config</source>
+        <translation>Taruh tangkapan di atas latar yang diatur di konfigurasi</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="311"/>
         <source>Delay time in milliseconds</source>
         <translation>Waktu jeda dalam milidetik</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="300"/>
+        <location filename="../../src/main.cpp" line="316"/>
         <source>Repeat screenshot with previously selected region</source>
         <translation>Ulangi tangkapan layar dengan wilayah yang sebelumnya dipilih</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="303"/>
+        <location filename="../../src/main.cpp" line="319"/>
         <source>Screenshot region to select</source>
         <translation>Daerah tangkapan layar untuk dipilih</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="306"/>
+        <location filename="../../src/main.cpp" line="322"/>
         <source>Set the filename pattern</source>
         <translation>Atur pola nama berkas</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="310"/>
+        <location filename="../../src/main.cpp" line="326"/>
         <source>Accept capture as soon as a selection is made</source>
         <translation>Terima capture segera setelah seleksi dibuat</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="312"/>
+        <location filename="../../src/main.cpp" line="328"/>
         <source>Enable or disable the trayicon</source>
         <translation>Hidupkan atau matikan ikon baki</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="316"/>
+        <location filename="../../src/main.cpp" line="332"/>
         <source>Enable or disable run at startup</source>
         <translation>Hidupkan atau matikan jalan saat startup</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="320"/>
+        <location filename="../../src/main.cpp" line="336"/>
         <source>Enable or disable the notifications</source>
         <translation>Aktifkan atau nonaktifkan notifikasi</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="323"/>
+        <location filename="../../src/main.cpp" line="339"/>
         <source>Check the configuration for errors</source>
         <translation>Cek kesalahan dari konfigurasi</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="326"/>
+        <location filename="../../src/main.cpp" line="342"/>
         <source>Show the help message in the capture mode</source>
         <translation>Tampilkan pesan bantuan di mode capture</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="329"/>
+        <location filename="../../src/main.cpp" line="345"/>
         <source>Define the main UI color</source>
         <translation>Definisikan warna utama UI</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="333"/>
+        <location filename="../../src/main.cpp" line="349"/>
         <source>Define the contrast UI color</source>
         <translation>Definisikan warna kontras UI</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="336"/>
+        <location filename="../../src/main.cpp" line="352"/>
         <source>Print raw PNG capture</source>
         <translation>Cetak capture PNG raw</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="339"/>
+        <location filename="../../src/main.cpp" line="355"/>
         <source>Print geometry of the selection in the format WxH+X+Y. Does nothing if raw is specified</source>
         <translation>Cetak geometri pilihan dalam format WxH+X+Y. Tidak melakukan apa pun jika raw ditentukan</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="343"/>
+        <location filename="../../src/main.cpp" line="359"/>
         <source>Define the screen to capture (starting from 0)</source>
         <translation>Definisikan layar untuk capture (dimulai dari 0)</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="349"/>
+        <location filename="../../src/main.cpp" line="365"/>
         <source>Interactively select and edit the screenshot region</source>
         <translation>Secara interaktif pilih dan sunting wilayah tangkapan layar</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="366"/>
+        <location filename="../../src/main.cpp" line="382"/>
         <source>Invalid delay, it must be a number greater than 0</source>
         <translation>Jeda tidak valid, harus berupa angka yang lebih dari 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="369"/>
+        <location filename="../../src/main.cpp" line="385"/>
         <source>Invalid region, use &apos;WxH+X+Y&apos; or &apos;all&apos; or &apos;screen0/screen1/...&apos;.</source>
         <translation>Bagian tidak valid, gunakan &apos;WxH+X+Y&apos; atau &apos;all&apos; atau &apos;screen0/screen1/...&apos;.</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="382"/>
+        <location filename="../../src/main.cpp" line="398"/>
         <source>Invalid path, must be an existing directory or a new file in an existing directory</source>
         <translation>Jalur tidak valid, harus berupa direkotri yang sudah ada atau berkas baru di direktori yang sudah ada</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="617"/>
+        <source>The &apos;screen&apos; command does not support &apos;--region screen&lt;N&gt;&apos;.
+See zshot --help.
+</source>
+        <translation>Perintah &apos;screen&apos; tidak mendukung &apos;--region screen&lt;N&gt;&apos;.
+Lihat zshot --help.
+</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="660"/>
+        <source>No errors detected.
+</source>
+        <translation>Tidak ada kesalahan yang ditemukan.
+</translation>
+    </message>
+    <message>
+        <location filename="../../src/main.cpp" line="689"/>
+        <source>The new pattern is &apos;%1&apos;
+Parsed pattern example: %2
+</source>
+        <translation>Pola baru adalah &apos;%1&apos;
+Contoh pola yang diurai: %2
+</translation>
     </message>
     <message>
         <source>Define the screen to capture</source>
         <translation type="vanished">Define the screen to capture</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="344"/>
+        <location filename="../../src/main.cpp" line="360"/>
         <source>default: screen containing the cursor</source>
         <translation>default: layar berisi kursor</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="345"/>
+        <location filename="../../src/main.cpp" line="361"/>
         <source>Screen number</source>
         <translation>Angka layar</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="357"/>
+        <location filename="../../src/main.cpp" line="373"/>
         <source>Invalid color, this flag supports the following formats:
 - #RGB (each of R, G, and B is a single hex digit)
 - #RRGGBB
@@ -2159,7 +2562,7 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation type="vanished">Waktu jeda tidak valid, harus lebih besar dari 0</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="368"/>
+        <location filename="../../src/main.cpp" line="384"/>
         <source>Invalid screen number, it must be non negative</source>
         <translation>Angka layar tidak valid, harus berupa non negatif</translation>
     </message>
@@ -2168,7 +2571,7 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation type="vanished">Invalid path, it must be a real path in the system</translation>
     </message>
     <message>
-        <location filename="../../src/main.cpp" line="395"/>
+        <location filename="../../src/main.cpp" line="411"/>
         <source>Invalid value, it must be defined as &apos;true&apos; or &apos;false&apos;</source>
         <translation>Nilai tidak valid, harus bernilai &apos;true&apos; atau &apos;false&apos;</translation>
     </message>
@@ -2191,7 +2594,7 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation type="vanished">URL disalin ke papan klip.</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="54"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="55"/>
         <source>Options</source>
         <translation>Opsi</translation>
     </message>
@@ -2204,42 +2607,81 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation type="vanished">argumen</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="68"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="22"/>
+        <source>Displays version information</source>
+        <translation>Menampilkan informasi versi</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="25"/>
+        <source>Displays this help</source>
+        <translation>Menampilkan bantuan ini</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="71"/>
         <source>Subcommands</source>
         <translation>Subperintah</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="328"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="106"/>
+        <source>&apos;%1&apos; is not a valid argument.</source>
+        <translation>&apos;%1&apos; bukan argumen yang valid.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="128"/>
+        <source>the option %1 has a wrong format.</source>
+        <translation>format opsi %1 salah.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="146"/>
+        <source>the option &apos;%1&apos; is not a valid option for the argument &apos;%2&apos;.</source>
+        <translation>opsi &apos;%1&apos; bukan opsi yang valid untuk argumen &apos;%2&apos;.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="156"/>
+        <source>the option &apos;%1&apos; contains a &apos;=&apos; and it doesn&apos;t require a value.</source>
+        <translation>opsi &apos;%1&apos; berisi &apos;=&apos; padahal tidak memerlukan nilai.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="167"/>
+        <source>Expected value after the option &apos;%1&apos;.</source>
+        <translation>Diperlukan nilai setelah opsi &apos;%1&apos;.</translation>
+    </message>
+    <message>
+        <location filename="../../src/cli/commandlineparser.cpp" line="331"/>
         <source>subcommands</source>
         <translation>subperintah</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="329"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="332"/>
         <source>Usage</source>
         <translation>Penggunaan</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="329"/>
+        <location filename="../../src/cli/commandlineparser.cpp" line="332"/>
         <source>options</source>
         <translation>opsi</translation>
     </message>
     <message>
-        <location filename="../../src/cli/commandlineparser.cpp" line="334"/>
-        <source>Per default runs Flameshot in the background and adds a tray icon for configuration.</source>
-        <translation>Per default menjalankan Flameshot di latar belakang dan menambahkan ikon baki untuk konfigurasi.</translation>
+        <location filename="../../src/cli/commandlineparser.cpp" line="337"/>
+        <source>Per default runs Zshot in the background and adds a tray icon for configuration.</source>
+        <translation>Secara bawaan menjalankan Zshot di latar belakang dan menambahkan ikon baki untuk pengaturan.</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="83"/>
+        <source>Per default runs Flameshot in the background and adds a tray icon for configuration.</source>
+        <translation type="vanished">Per default menjalankan Flameshot di latar belakang dan menambahkan ikon baki untuk konfigurasi.</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/trayicon.cpp" line="89"/>
         <source>Hello, I&apos;m here! Click icon in the tray to take a screenshot or click with a right button to see more options.</source>
         <translation>Halo, Saya disini! Klik ikon di baki untuk mengambil screenshot atau klik dengan tombol kanan untuk melihat opsi lebih banyak.</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="168"/>
+        <location filename="../../src/core/flameshot.cpp" line="220"/>
         <source>Requested screen exceeds screen count</source>
         <translation>Layar yang diminta melampaui jumlah layar</translation>
     </message>
     <message>
-        <location filename="../../src/core/flameshot.cpp" line="418"/>
+        <location filename="../../src/core/flameshot.cpp" line="541"/>
         <source>Full screen screenshot pinned to screen</source>
         <translation>Screenshot layar penuh disematkan ke layar</translation>
     </message>
@@ -2292,17 +2734,17 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation type="vanished">Delete current tool</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="208"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="209"/>
         <source>Quit capture</source>
         <translation>Keluar capture</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="224"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="225"/>
         <source>Screenshot history</source>
         <translation>Riwayat screenshot</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="219"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="220"/>
         <source>Capture screen</source>
         <translation>Ambil capture</translation>
     </message>
@@ -2313,8 +2755,18 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
     </message>
     <message>
         <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
+        <source>Right Click</source>
+        <translation>Klik Kanan</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="235"/>
         <source>Change the tool&apos;s size</source>
         <translation>Ubah ukuran alat</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="236"/>
+        <source>Mouse Wheel</source>
+        <translation>Roda Mouse</translation>
     </message>
     <message>
         <source>Change the tool&apos;s thickness</source>
@@ -2391,106 +2843,123 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation type="vanished">Petunjuk: coba atur variabel lingkungan XDG_CURRENT_DESKTOP.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="61"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="65"/>
         <source>Could not locate the `org.freedesktop.portal.Desktop` service</source>
         <translation>Tidak dapat melokasikan layanan `org.freedesktop.portal.Desktop`</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="109"/>
         <source>Screenshot portal timed out after 30 seconds</source>
-        <translation>Portal tangkapan layar kehabisan waktu setelah 30 detik</translation>
+        <translation type="vanished">Portal tangkapan layar kehabisan waktu setelah 30 detik</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="132"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="176"/>
         <source>FreeDesktop portal screenshot size: %1x%2, DPR: %3</source>
         <translation>Ukuran tangkapan layar portal FreeDesktop: %1x%2, DPR: %3</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="159"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="255"/>
         <source>Capture Active Monitor is not supported on Wayland due to Wayland security model.</source>
         <translation>Ambil Monitor Aktif tidak didukung di Wayland karena model keamanan Wayland.</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="177"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="273"/>
         <source>Screenshot already in progress, please wait for the current screenshot to complete</source>
         <translation>Tangkapan layar sedang berlangsung, silakan tunggu untuk tangkapan layar saat ini selesai</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="202"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="300"/>
         <source>Screenshot cancelled</source>
         <translation>Tangkapan layar dibatalkan</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="218"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="316"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="322"/>
         <source>Unable to get current screen</source>
         <translation>Tidak dapat mendapatkan layar saat ini</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="237"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="243"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="299"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="304"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="198"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="221"/>
         <source>Unable to capture screen</source>
         <translation>Tidak dapat capture layar</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="373"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="150"/>
+        <source>The `org.freedesktop.portal.Screenshot` request failed: %1</source>
+        <translation>Permintaan `org.freedesktop.portal.Screenshot` gagal: %1</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/screengrabber.cpp" line="163"/>
+        <source>The xdg-desktop-portal backend did not respond If you are on wayland make sure an xdg-desktop-portal backend for your desktop is installed and properly configured.
+ 
+If on X11 enable Legacy X11 method in the General Settings</source>
+        <translation>Backend xdg-desktop-portal tidak merespons. Jika Anda memakai Wayland, pastikan backend xdg-desktop-portal untuk desktop Anda sudah terpasang dan diatur dengan benar.
+ 
+Jika memakai X11, aktifkan metode X11 lama di Pengaturan Umum</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/screengrabber.cpp" line="212"/>
+        <source>Screenshot portal unavailable, using direct X11 capture</source>
+        <translation>Portal tangkapan layar tidak tersedia, memakai tangkapan X11 langsung</translation>
+    </message>
+    <message>
+        <location filename="../../src/utils/screengrabber.cpp" line="451"/>
         <source>=== All Screen Information ===</source>
         <translation>=== Informasi Semua Layar ===</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="376"/>
-        <location filename="../../src/utils/screengrabber.cpp" line="551"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="454"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="737"/>
         <source>Screen %1: %2</source>
         <translation>Layar %1: %2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="377"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="455"/>
         <source>  Logical geometry: %1x%2+%3+%4</source>
         <translation>  Geometri logika: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="382"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="460"/>
         <source>  DPR: %1</source>
         <translation>  DPR: %1</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="488"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="674"/>
         <source>Total logical dimensions: %1x%2 (min: %3,%4)</source>
         <translation>Total dimensi logika: %1x%2 (min: %3, %4)</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="493"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="679"/>
         <source>Screenshot dimensions: %1x%2</source>
         <translation>Dimensi tangkapan layar: %1x%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="509"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="695"/>
         <source>Screenshot scale factors: X=%1 Y=%2</source>
         <translation>Faktor skala tangkapan layar: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="542"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="728"/>
         <source>Calculated crop position for mixed DPI: X=%1 Y=%2</source>
         <translation>Posisi pangkas terhitung untuk DPI tercampur: X=%1 Y=%2</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="552"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="738"/>
         <source>  Logical geometry: %1x%2+%3+%4 DPR: %5</source>
         <translation>  Geometri logika: %1x%2+%3+%4 DPR: %5</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="558"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="744"/>
         <source>  Crop rect in screenshot: %1x%2+%3+%4</source>
         <translation>  Pers pangkas dalam tangkapan layar: %1x%2+%3+%4</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="571"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="757"/>
         <source>Crop rect is empty, returning full screenshot</source>
         <translation>Pers pangkas kosong, menghasilkan tangkapan layar penuh</translation>
     </message>
     <message>
-        <location filename="../../src/utils/screengrabber.cpp" line="587"/>
+        <location filename="../../src/utils/screengrabber.cpp" line="773"/>
         <source>Scaling screenshot to: %1 %2</source>
         <translation>Menskalakan tangkapan layar ke: %1 %2</translation>
     </message>
@@ -2498,34 +2967,28 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
 <context>
     <name>SecondaryInstanceWidget</name>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="26"/>
         <source>Secondary instance</source>
-        <translation>Instansi kedua</translation>
+        <translation type="vanished">Instansi kedua</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="27"/>
         <source>&lt;b&gt;Secondary instance.&lt;/b&gt; Send message to primary:</source>
-        <translation>&lt;b&gt;Instansi kedua.&lt;/b&gt; Kirim pesan ke pertama:</translation>
+        <translation type="vanished">&lt;b&gt;Instansi kedua.&lt;/b&gt; Kirim pesan ke pertama:</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="29"/>
         <source>Type something here...</source>
-        <translation>Ketik sesuatu di sini...</translation>
+        <translation type="vanished">Ketik sesuatu di sini...</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="31"/>
         <source>&amp;Send</source>
-        <translation>&amp;Kirim</translation>
+        <translation type="vanished">&amp;Kirim</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="54"/>
         <source>Error sending message</source>
-        <translation>Galat mengirim pesan</translation>
+        <translation type="vanished">Galat mengirim pesan</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/kdsingleapplication-src/examples/widgetsingleapplication/secondaryinstancewidget.cpp" line="55"/>
         <source>The message &apos;%1&apos; could not be sent to the primary.</source>
-        <translation>Pesan &apos;%1&apos; tidak dapat dikirim ke pertama.</translation>
+        <translation type="vanished">Pesan &apos;%1&apos; tidak dapat dikirim ke pertama.</translation>
     </message>
 </context>
 <context>
@@ -2564,10 +3027,14 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation>Tekan Esc untuk membatalkan atau Backspace untuk mematikan shorcut keyboard.</translation>
     </message>
     <message>
-        <location filename="../../src/config/setshortcutwidget.cpp" line="50"/>
-        <location filename="../../src/config/setshortcutwidget.cpp" line="55"/>
+        <location filename="../../src/config/setshortcutwidget.cpp" line="49"/>
+        <location filename="../../src/config/setshortcutwidget.cpp" line="53"/>
+        <source>Zshot must be restarted for changes to take effect.</source>
+        <translation>Zshot harus dimulai ulang agar perubahan berlaku.</translation>
+    </message>
+    <message>
         <source>Flameshot must be restarted for changes to take effect.</source>
-        <translation>Flameshot harus di mulai ulang agar perubahan diterapkan.</translation>
+        <translation type="vanished">Flameshot harus di mulai ulang agar perubahan diterapkan.</translation>
     </message>
 </context>
 <context>
@@ -2688,55 +3155,80 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation>Batalkan pilihan saat ini</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="268"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="206"/>
+        <source>Close Active Pinned Window</source>
+        <translation>Tutup Jendela Sematan Aktif</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="269"/>
+        <source>It seems, that Windows forces to open its screenshot tool when the &apos;Print Screen&apos; key is pressed. Would you like to disable this so that Zshot can use the &apos;Print Screen&apos; key?</source>
+        <translation>Sepertinya Windows membuka alat tangkapan layarnya sendiri saat tombol &apos;Print Screen&apos; ditekan. Apakah Anda ingin menonaktifkannya agar Zshot dapat memakai tombol &apos;Print Screen&apos;?</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="274"/>
+        <source>Zshot must be restarted for changes to take effect.</source>
+        <translation>Zshot harus dimulai ulang agar perubahan berlaku.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="318"/>
+        <source>Register Zshot as MS-SCREENCLIP application (administrator privileges required)</source>
+        <translation>Daftarkan Zshot sebagai aplikasi MS-SCREENCLIP (perlu hak administrator)</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="322"/>
+        <source>After registering, you can select Zshot as the default screenshot application in Windows Settings.</source>
+        <translation>Setelah didaftarkan, Anda dapat memilih Zshot sebagai aplikasi tangkapan layar bawaan di Pengaturan Windows.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="335"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="345"/>
+        <source>You may start Zshot as administrator ONCE and try again!</source>
+        <translation>Jalankan Zshot sebagai administrator SATU KALI lalu coba lagi!</translation>
+    </message>
+    <message>
         <source>It seems, that Windows forces to open its screenshot tool when the &apos;Print Screen&apos; key is pressed. Would you like to disable this so that Flameshot can use the &apos;Print Screen&apos; key?</source>
-        <translation>Sepertinya, bahwa Windows memaksakan untuk membuka alat tangkapan layarnya ketika tombol &apos;Print Screen&apos; ditekan. Apakah Anda ingin menonaktifkan ini jadi Flameshot dapat menggunakan tombol &apos;Print Screen&apos;?</translation>
+        <translation type="vanished">Sepertinya, bahwa Windows memaksakan untuk membuka alat tangkapan layarnya ketika tombol &apos;Print Screen&apos; ditekan. Apakah Anda ingin menonaktifkan ini jadi Flameshot dapat menggunakan tombol &apos;Print Screen&apos;?</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="273"/>
         <source>Flameshot must be restarted for changes to take effect.</source>
-        <translation>Flameshot harus di mulai ulang agar perubahan berlaku.</translation>
+        <translation type="vanished">Flameshot harus di mulai ulang agar perubahan berlaku.</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="278"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="279"/>
         <source>No, don&apos;t ask again</source>
         <translation>Tidak, jangan tanyakan lagi</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="286"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="333"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="343"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="287"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="334"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="344"/>
         <source>The registry could not be changed!</source>
         <translation>Registri tidak dapat diubah!</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="317"/>
         <source>Register Flameshot as MS-SCREENCLIP application (administrator privileges required)</source>
-        <translation>Daftar Flameshot sebagai aplikasi MS-SCREENCLIP (hak akses administrator diperlukan)</translation>
+        <translation type="vanished">Daftar Flameshot sebagai aplikasi MS-SCREENCLIP (hak akses administrator diperlukan)</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="321"/>
         <source>After registering, you can select Flameshot as the default screenshot application in Windows Settings.</source>
-        <translation>Setelah mendaftar, Anda dapat memilih Flameshot sebagai aplikasi tangkapan layar bawaan di Pengaturan Windows.</translation>
+        <translation type="vanished">Setelah mendaftar, Anda dapat memilih Flameshot sebagai aplikasi tangkapan layar bawaan di Pengaturan Windows.</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="334"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="344"/>
         <source>You may start Flameshot as administrator ONCE and try again!</source>
-        <translation>Anda mungkin memulai Flameshot sebagai administrator SEKALI dan coba lagi!</translation>
+        <translation type="vanished">Anda mungkin memulai Flameshot sebagai administrator SEKALI dan coba lagi!</translation>
     </message>
     <message>
         <source>Delete current tool</source>
         <translation type="obsolete">Delete current tool</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="213"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="222"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="214"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="223"/>
         <source>Capture screen</source>
         <translation>Ambil layar</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="215"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="216"/>
         <source>Screenshot history</source>
         <translation>Riwayat tangkapan layar</translation>
     </message>
@@ -2820,92 +3312,114 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
 <context>
     <name>StrftimeChooserWidget</name>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="44"/>
         <source>Century (00-99)</source>
-        <translation type="vanished">Abad (00-99)</translation>
+        <translation>Abad (00-99)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="45"/>
         <source>Year (00-99)</source>
-        <translation type="vanished">Tahun (00-99)</translation>
+        <translation>Tahun (00-99)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="46"/>
         <source>Year (2000)</source>
-        <translation type="vanished">Tahun (2000)</translation>
+        <translation>Tahun (2000)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="49"/>
         <source>Month Name (jan)</source>
-        <translation type="vanished">Nama Bulan (jan)</translation>
+        <translation>Nama Bulan (jan)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="50"/>
         <source>Month Name (january)</source>
-        <translation type="vanished">Nama Bulan (january)</translation>
+        <translation>Nama Bulan (january)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="53"/>
         <source>Month (01-12)</source>
-        <translation type="vanished">Bulan (01-12)</translation>
+        <translation>Bulan (01-12)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="54"/>
         <source>Week Day (1-7)</source>
-        <translation type="vanished">Hari Mingguan (1-7)</translation>
+        <translation>Hari Mingguan (1-7)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="55"/>
         <source>Week (01-53)</source>
-        <translation type="vanished">Minggu (01-53)</translation>
+        <translation>Minggu (01-53)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="58"/>
         <source>Day Name (mon)</source>
-        <translation type="vanished">Nama Hari (mon)</translation>
+        <translation>Nama Hari (mon)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="59"/>
         <source>Day Name (monday)</source>
-        <translation type="vanished">Nama Hari (monday)</translation>
+        <translation>Nama Hari (monday)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="61"/>
         <source>Day (01-31)</source>
-        <translation type="vanished">Hari (01-31)</translation>
+        <translation>Hari (01-31)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="62"/>
         <source>Day of Month (1-31)</source>
-        <translation type="vanished">Tanggal (1-31)</translation>
+        <translation>Tanggal (1-31)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="63"/>
         <source>Day (001-366)</source>
-        <translation type="vanished">Hari (001-366)</translation>
+        <translation>Hari (001-366)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="69"/>
         <source>Hour (00-23)</source>
-        <translation type="vanished">Jam (00-23)</translation>
+        <translation>Jam (00-23)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="70"/>
         <source>Hour (01-12)</source>
-        <translation type="vanished">Jam (01-12)</translation>
+        <translation>Jam (01-12)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="71"/>
         <source>Minute (00-59)</source>
-        <translation type="vanished">Menit (00-59)</translation>
+        <translation>Menit (00-59)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="72"/>
         <source>Second (00-59)</source>
-        <translation type="vanished">Detik (00-59)</translation>
+        <translation>Detik (00-59)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="75"/>
         <source>Full Date (%m/%d/%y)</source>
-        <translation type="vanished">Tanggal Penuh (%m/%d/%y)</translation>
+        <translation>Tanggal Penuh (%m/%d/%y)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="78"/>
         <source>Full Date (%Y-%m-%d)</source>
-        <translation type="vanished">Tanggal Penuh (%Y-%m-%d)</translation>
+        <translation>Tanggal Penuh (%Y-%m-%d)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="80"/>
         <source>Full Date (%d-%m-%Y)</source>
-        <translation type="vanished">Tanggal Lengkap (%d-%m-%Y)</translation>
+        <translation>Tanggal Lengkap (%d-%m-%Y)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="66"/>
         <source>Time (%H-%M-%S)</source>
-        <translation type="vanished">Waktu (%H-%M-%S)</translation>
+        <translation>Waktu (%H-%M-%S)</translation>
     </message>
     <message>
+        <location filename="../../src/config/strftimechooserwidget.cpp" line="67"/>
         <source>Time (%H-%M)</source>
-        <translation type="vanished">Waktu (%H-%M)</translation>
+        <translation>Waktu (%H-%M)</translation>
     </message>
 </context>
 <context>
@@ -2917,57 +3431,71 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
     </message>
     <message>
         <location filename="../../src/utils/systemnotification.cpp" line="51"/>
+        <source>Zshot Info</source>
+        <translation>Info Zshot</translation>
+    </message>
+    <message>
         <source>Flameshot Info</source>
-        <translation>Info Flameshot</translation>
+        <translation type="vanished">Info Flameshot</translation>
     </message>
 </context>
 <context>
     <name>TextConfig</name>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="45"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="47"/>
         <source>StrikeOut</source>
         <translation>Coretan</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="54"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="56"/>
         <source>Underline</source>
         <translation>Garis bawah</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="63"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="65"/>
         <source>Bold</source>
         <translation>Tebal</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="72"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="74"/>
         <source>Italic</source>
         <translation>Miring</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="82"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="84"/>
         <source>Left Align</source>
         <translation>Rata Kiri</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="91"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="93"/>
         <source>Center Align</source>
         <translation>Rata Tengah</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/textconfig.cpp" line="100"/>
+        <location filename="../../src/tools/text/textconfig.cpp" line="102"/>
         <source>Right Align</source>
         <translation>Rata Kanan</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/text/textconfig.cpp" line="118"/>
+        <source>Text background</source>
+        <translation>Latar teks</translation>
+    </message>
+    <message>
+        <location filename="../../src/tools/text/textconfig.cpp" line="120"/>
+        <source>Draw a light box behind the text once you finish typing</source>
+        <translation>Gambar kotak terang di belakang teks setelah Anda selesai mengetik</translation>
     </message>
 </context>
 <context>
     <name>TextTool</name>
     <message>
-        <location filename="../../src/tools/text/texttool.cpp" line="73"/>
+        <location filename="../../src/tools/text/texttool.cpp" line="97"/>
         <source>Text</source>
         <translation>Teks</translation>
     </message>
     <message>
-        <location filename="../../src/tools/text/texttool.cpp" line="97"/>
+        <location filename="../../src/tools/text/texttool.cpp" line="121"/>
         <source>Add text to your capture</source>
         <translation>Tambahkan teks ke cuplikan layar Anda</translation>
     </message>
@@ -2975,43 +3503,53 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
 <context>
     <name>TrayIcon</name>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="112"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="118"/>
         <source>&amp;Take Screenshot</source>
         <translation>&amp;Ambil Tangkapan Layar</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="133"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="139"/>
         <source>&amp;Open Launcher</source>
         <translation>&amp;Buka Peluncur</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="138"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="144"/>
         <source>&amp;Configuration</source>
         <translation>&amp;Konfigurasi</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="143"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="149"/>
         <source>&amp;About</source>
         <translation>&amp;Tentang</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="150"/>
-        <location filename="../../src/widgets/trayicon.cpp" line="237"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="156"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="283"/>
         <source>Check for updates</source>
         <translation>Periksa pembaruan</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="162"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="168"/>
         <source>Download version %1</source>
         <translation>Unduh versi %1</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="250"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="201"/>
+        <source>&amp;Beautify the clipboard image</source>
+        <translation>&amp;Percantik gambar di papan klip</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/trayicon.cpp" line="206"/>
+        <source>The clipboard has no image to beautify.</source>
+        <translation>Papan klip tidak berisi gambar untuk dipercantik.</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/trayicon.cpp" line="296"/>
         <source>Select Screen</source>
         <translation>Pilih Layar</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="266"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="312"/>
         <source>Monitor %1: %2 (%3x%4)</source>
         <translation>Monitor %1: %2 (%3x%4)</translation>
     </message>
@@ -3020,17 +3558,17 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation type="vanished">Versi baru %1 tersedia</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="176"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="182"/>
         <source>&amp;Quit</source>
         <translation>&amp;Hentikan</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="181"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="187"/>
         <source>&amp;Latest Uploads</source>
         <translation>&amp;Unggahan Terbaru</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/trayicon.cpp" line="187"/>
+        <location filename="../../src/widgets/trayicon.cpp" line="193"/>
         <source>&amp;Open Save Path</source>
         <translation>&amp;Buka Jalur Penyimpanan</translation>
     </message>
@@ -3042,34 +3580,45 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
         <translation type="vanished">Pengedit Warna UI</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="89"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="104"/>
         <source>Change the color moving the selectors and see the changes in the preview buttons.</source>
         <translation>Ubah warna dengan memindahkan pemilih dan lihat perubahan di tombol pratinjau.</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="100"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="115"/>
         <source>Select a Button to modify it</source>
         <translation>Pilih Tombol untuk mengubahnya</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="110"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="125"/>
         <source>Main Color</source>
         <translation>Warna Utama</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="114"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="129"/>
         <source>Click on this button to set the edition mode of the main color.</source>
         <translation>Klik pada tombol ini untuk mengatur warna utama dari mode edisi.</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="125"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="140"/>
         <source>Contrast Color</source>
         <translation>Warna Kontras</translation>
     </message>
     <message>
-        <location filename="../../src/config/uicoloreditor.cpp" line="130"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="145"/>
         <source>Click on this button to set the edition mode of the contrast color.</source>
         <translation>Klik pada tombol ini untuk mengatur warna kontras pada mode edisi.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/uicoloreditor.cpp" line="169"/>
+        <location filename="../../src/config/uicoloreditor.cpp" line="196"/>
+        <source>Hex for Main Color</source>
+        <translation>Hex Warna Utama</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/uicoloreditor.cpp" line="201"/>
+        <source>Hex for Contrast Color</source>
+        <translation>Hex Warna Kontras</translation>
     </message>
 </context>
 <context>
@@ -3088,9 +3637,13 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
 <context>
     <name>UpdateNotificationWidget</name>
     <message>
-        <location filename="../../src/widgets/updatenotificationwidget.cpp" line="71"/>
         <source>New Flameshot version %1 is available</source>
-        <translation>Versi Flameshot terbaru %1 tersedia</translation>
+        <translation type="vanished">Versi Flameshot terbaru %1 tersedia</translation>
+    </message>
+    <message>
+        <location filename="../../src/widgets/updatenotificationwidget.cpp" line="71"/>
+        <source>New Zshot version %1 is available</source>
+        <translation>Zshot versi baru %1 sudah tersedia</translation>
     </message>
     <message>
         <location filename="../../src/widgets/updatenotificationwidget.cpp" line="129"/>
@@ -3206,167 +3759,135 @@ Anda mungkin perlu untuk escape dari tanda &apos;#&apos; seperti pada &apos;\#FF
     </message>
     <message>
         <location filename="../../src/config/visualseditor.cpp" line="142"/>
+        <source>Zshot must be restarted to apply these changes!</source>
+        <translation>Zshot harus dimulai ulang untuk menerapkan perubahan ini!</translation>
+    </message>
+    <message>
         <source>Flameshot must be restarted to apply these changes!</source>
-        <translation>Flameshot harus dimulai ulang untuk menerapkan perubahan ini!</translation>
+        <translation type="vanished">Flameshot harus dimulai ulang untuk menerapkan perubahan ini!</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorDialog</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_dialog.cpp" line="63"/>
         <source>Pick</source>
-        <translation>Ambil</translation>
+        <translation type="vanished">Ambil</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorPalette</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette.cpp" line="422"/>
         <source>Unnamed</source>
-        <translation>Tidak bernama</translation>
+        <translation type="vanished">Tidak bernama</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorPaletteModel</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_model.cpp" line="55"/>
         <source>Unnamed</source>
-        <translation>Tidak bernama</translation>
+        <translation type="vanished">Tidak bernama</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_model.cpp" line="130"/>
         <source>%1 (%2 colors)</source>
-        <translation>%1 (warna %2)</translation>
+        <translation type="vanished">%1 (warna %2)</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::ColorPaletteWidget</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="64"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="231"/>
         <source>Open a new palette from file</source>
-        <translation>Buka palet baru dari berkas</translation>
+        <translation type="vanished">Buka palet baru dari berkas</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="75"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="234"/>
         <source>Create a new palette</source>
-        <translation>Buat palet baru</translation>
+        <translation type="vanished">Buat palet baru</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="86"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="237"/>
         <source>Duplicate the current palette</source>
-        <translation>Duplikat palet saat ini</translation>
+        <translation type="vanished">Duplikat palet saat ini</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="170"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="240"/>
         <source>Delete the current palette</source>
-        <translation>Hapus palet saat ini</translation>
+        <translation type="vanished">Hapus palet saat ini</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="181"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="243"/>
         <source>Revert changes to the current palette</source>
-        <translation>Kembalikan perubahan palet saat ini</translation>
+        <translation type="vanished">Kembalikan perubahan palet saat ini</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="192"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="246"/>
         <source>Save changes to the current palette</source>
-        <translation>Simpan perubahan palet saat ini</translation>
+        <translation type="vanished">Simpan perubahan palet saat ini</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="216"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="249"/>
         <source>Add a color to the palette</source>
-        <translation>Tambahkan warna pada palet</translation>
+        <translation type="vanished">Tambahkan warna pada palet</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.ui" line="227"/>
-        <location filename="../../build/_deps/qtcolorwidgets-build/QtColorWidgets_autogen/include/ui_color_palette_widget.h" line="252"/>
         <source>Remove the selected color from the palette</source>
-        <translation>Hapus warna yang terpilih dari palet</translation>
+        <translation type="vanished">Hapus warna yang terpilih dari palet</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="181"/>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="196"/>
         <source>New Palette</source>
-        <translation>Palet Baru</translation>
+        <translation type="vanished">Palet Baru</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="182"/>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="197"/>
         <source>Name</source>
-        <translation>Nama</translation>
+        <translation type="vanished">Nama</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="223"/>
         <source>GIMP Palettes (*.gpl)</source>
-        <translation>Palet GIMP (*.gpl)</translation>
+        <translation type="vanished">Palet GIMP (*.gpl)</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="224"/>
         <source>Palette Image (%1)</source>
-        <translation>Gambar Palet (%1)</translation>
+        <translation type="vanished">Gambar Palet (%1)</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="225"/>
         <source>All Files (*)</source>
-        <translation>Semua Berkas (*)</translation>
+        <translation type="vanished">Semua Berkas (*)</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="226"/>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="239"/>
         <source>Open Palette</source>
-        <translation>Buka Palet</translation>
+        <translation type="vanished">Buka Palet</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/color_palette_widget.cpp" line="240"/>
         <source>Failed to load the palette file
 %1</source>
-        <translation>Gagal memuat berkas palet
+        <translation type="vanished">Gagal memuat berkas palet
 %1</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::GradientEditor</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_editor.cpp" line="321"/>
         <source>Add Color</source>
-        <translation>Tambahkan Warna</translation>
+        <translation type="vanished">Tambahkan Warna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_editor.cpp" line="330"/>
         <source>Remove Color</source>
-        <translation>Hapus Warna</translation>
+        <translation type="vanished">Hapus Warna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_editor.cpp" line="338"/>
         <source>Edit Color...</source>
-        <translation>Ubah Warna...</translation>
+        <translation type="vanished">Ubah Warna...</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::GradientListModel</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/gradient_list_model.cpp" line="215"/>
         <source>%1 (%2 colors)</source>
-        <translation>%1 (warna %2)</translation>
+        <translation type="vanished">%1 (warna %2)</translation>
     </message>
 </context>
 <context>
     <name>color_widgets::Swatch</name>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/swatch.cpp" line="855"/>
         <source>Clear Color</source>
-        <translation>Hapus Warna</translation>
+        <translation type="vanished">Hapus Warna</translation>
     </message>
     <message>
-        <location filename="../../build/_deps/qtcolorwidgets-src/src/QtColorWidgets/swatch.cpp" line="864"/>
         <source>%1 (%2)</source>
-        <translation>%1 (%2)</translation>
+        <translation type="vanished">%1 (%2)</translation>
     </message>
 </context>
 </TS>
