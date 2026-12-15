@@ -209,6 +209,39 @@ print screen, Zshot
 **Copyright:** © 2026 Zprofile. Based on Flameshot © Flameshot Contributors.
 GPLv3.
 
+## Bản 1.1.4 / Version 1.1.4
+
+Gói: `Zshot_1.1.4.0_x64.msixupload` trong GitHub Release v1.1.4. Chưa nộp; các
+mục khác của hồ sơ giữ như bản 1.1.3. / Package in GitHub Release v1.1.4, not
+submitted yet; the rest of this listing stays as for 1.1.3.
+
+**What's new in 1.1.4:**
+- Zshot now starts in the language of your computer; a language you picked in
+  Settings is kept. Change it any time in Settings > Interface.
+- New languages: Hindi and Filipino.
+- Complete translations: Spanish, German, French, Indonesian, Brazilian
+  Portuguese and Simplified Chinese.
+- Standard buttons such as OK and Cancel follow the same language.
+
+**Ghi chú phiên bản 1.1.4:**
+- Zshot tự dùng ngôn ngữ của máy; ngôn ngữ bạn đã chọn trong Cài đặt được giữ
+  nguyên. Đổi lại trong Cài đặt > Giao diện.
+- Thêm tiếng Hindi và tiếng Filipino.
+- Dịch đủ tiếng Tây Ban Nha, Đức, Pháp, Indonesia, Bồ Đào Nha (Brazil) và
+  Trung giản thể.
+- Các nút như OK, Hủy hiện cùng ngôn ngữ.
+
+Khi nộp 1.1.4 / When submitting 1.1.4:
+- Gói khai báo 10 ngôn ngữ (vi-VN, en-US và 8 ngôn ngữ ở mục dưới), nên
+  Partner Center có thể tự thêm trang listing cho chúng. / The package declares
+  these 10 languages.
+- listing-hi-IN.md và listing-fil-PH.md: dùng câu thay về giao diện Hindi /
+  Filipino ở cuối mỗi tệp.
+- Mô tả tiếng Anh và tiếng Việt: thay «Vietnamese and English interface» bằng
+  «interface in 10 languages, including English and Vietnamese»; «giao diện
+  tiếng Việt và tiếng Anh» bằng «giao diện 10 ngôn ngữ, có tiếng Việt và tiếng
+  Anh».
+
 ## Các ngôn ngữ khác / Other languages
 
 Mỗi ngôn ngữ một tệp, cùng cấu trúc với hai mục trên (mô tả ngắn, mô tả, tính
@@ -239,8 +272,8 @@ năng, từ khoá, What's new, bản quyền, chú thích ảnh). Tên sản ph�
   Flameshot nhưng phần chữ riêng của Zshot còn tiếng Anh; bản dịch đầy đủ và
   tiếng Hindi, Filipino vào từ bản sau 1.1.3. Vì thế listing hi-IN và fil-PH
   chỉ ghi giao diện tiếng Anh và tiếng Việt, có sẵn câu thay khi bản mới lên
-  Store. Ngôn ngữ giao diện mặc định của Zshot là tiếng Việt; người dùng đổi
-  trong Cài đặt > Giao diện.
+  Store. Trong gói 1.1.3 giao diện mặc định là tiếng Việt; từ 1.1.4 Zshot theo
+  ngôn ngữ của máy.
 
 ## Ảnh chụp / Screenshots
 
