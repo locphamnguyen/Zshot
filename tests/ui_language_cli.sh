@@ -11,29 +11,33 @@ XDG_CONFIG_HOME=$HOME/.config
 trap 'rm -rf "$HOME"' EXIT
 fail=0
 
-# description of the program in the .ts of a language; "en" is the source
-description() {
-  python3 - "$1" <<'EOF'
-import sys
-import xml.etree.ElementTree as ET
-SOURCE = "Powerful yet simple to use screenshot software."
-if sys.argv[1] == "en":
-    print(SOURCE)
-    sys.exit()
-ts = f"data/translations/Internationalization_{sys.argv[1]}.ts"
-for message in ET.parse(ts).getroot().iter("message"):
-    if (message.findtext("source") == SOURCE
-            and message.find("translation").get("type") is None):
-        print(message.findtext("translation"))
-        break
-EOF
+CONFIG=$XDG_CONFIG_HOME/zshot/zshot.ini
+mkdir -p "$(dirname "$CONFIG")"
+
+help_text() { # <LANG> [LANGUAGE]
+  env -u LC_ALL -u LC_MESSAGES LANG="$1" LANGUAGE="${2:-}" \
+    QT_QPA_PLATFORM=offscreen "$ZSHOT" --help 2>/dev/null || true
 }
+
+# reference: the help text with each language chosen in the settings
+declare -A REF
+for l in en vi es pt_BR zh_CN zh_TW zh_HK fil hi id de_DE fr; do
+  printf '[General]\nuiLanguage=%s\n' "$l" > "$CONFIG"
+  REF[$l]=$(help_text C.UTF-8)
+  for other in "${!REF[@]}"; do
+    if [ -z "${REF[$l]}" ] ||
+      { [ "$other" != "$l" ] && [ "${REF[$other]}" = "${REF[$l]}" ]; }; then
+      echo "FAIL help text of $l is empty or the same as $other"
+      fail=1
+    fi
+  done
+done
+rm -f "$CONFIG"
 
 check() { # <expected language> <LANG> [LANGUAGE]
   local help
-  help=$(env -u LC_ALL -u LC_MESSAGES LANG="$2" LANGUAGE="${3:-}" \
-    QT_QPA_PLATFORM=offscreen "$ZSHOT" --help 2>/dev/null) || true
-  if grep -qF -- "$(description "$1")" <<< "$help"; then
+  help=$(help_text "$2" "${3:-}")
+  if [ "$help" = "${REF[$1]}" ]; then
     echo "ok   LANG=$2 LANGUAGE=${3:-} -> $1"
   else
     echo "FAIL LANG=$2 LANGUAGE=${3:-}: expected $1, got: $(head -3 <<< "$help")"
@@ -62,10 +66,9 @@ check fr is_IS.UTF-8 is:fr_CA:de
 check en vi_VN.UTF-8 en_US:vi
 
 echo "language chosen in the settings: kept, whatever the system"
-mkdir -p "$XDG_CONFIG_HOME/zshot"
-printf '[General]\nuiLanguage=vi\n' > "$XDG_CONFIG_HOME/zshot/zshot.ini"
+printf '[General]\nuiLanguage=vi\n' > "$CONFIG"
 check vi de_DE.UTF-8
 check vi en_US.UTF-8
-printf '[General]\nuiLanguage=auto\n' > "$XDG_CONFIG_HOME/zshot/zshot.ini"
+printf '[General]\nuiLanguage=auto\n' > "$CONFIG"
 check de_DE de_DE.UTF-8
 exit $fail
