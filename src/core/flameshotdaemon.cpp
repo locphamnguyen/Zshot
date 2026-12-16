@@ -14,6 +14,7 @@
 #include <QIODevice>
 #include <QPixmap>
 #include <QRect>
+#include <QTimer>
 
 #if !(defined(Q_OS_MACOS) || defined(Q_OS_WIN))
 #include <QDBusConnection>
@@ -88,6 +89,7 @@ FlameshotDaemon::FlameshotDaemon()
   : m_persist(false)
   , m_hostingClipboard(false)
   , m_clipboardSignalBlocked(false)
+  , m_clipboardWatchTimer(nullptr)
   , m_trayIcon(nullptr)
 #if !defined(DISABLE_UPDATE_CHECKER)
   , m_appLatestVersion(QStringLiteral(APP_VERSION).replace("v", ""))
@@ -102,6 +104,9 @@ FlameshotDaemon::FlameshotDaemon()
               return;
           }
           m_hostingClipboard = false;
+          if (m_clipboardWatchTimer) {
+              m_clipboardWatchTimer->stop();
+          }
           quitIfIdle();
       });
 
@@ -320,6 +325,44 @@ void FlameshotDaemon::quitIfIdle()
     }
 }
 
+/**
+ * @brief Poll clipboard ownership while the daemon hosts clipboard data.
+ *
+ * `QClipboard::dataChanged` is not reliably emitted when another application
+ * takes over the clipboard (e.g. some Wayland compositors), which would keep an
+ * auto-closing daemon alive forever. Polling `ownsClipboard()` is a fallback.
+ */
+void FlameshotDaemon::startClipboardOwnershipWatch()
+{
+    if (m_persist) {
+        return;
+    }
+    if (!m_clipboardWatchTimer) {
+        m_clipboardWatchTimer = new QTimer(this);
+        m_clipboardWatchTimer->setInterval(1500);
+        connect(m_clipboardWatchTimer,
+                &QTimer::timeout,
+                this,
+                &FlameshotDaemon::checkClipboardOwnership);
+    }
+    m_clipboardWatchTimer->start();
+}
+
+void FlameshotDaemon::checkClipboardOwnership()
+{
+    if (!m_hostingClipboard) {
+        m_clipboardWatchTimer->stop();
+        return;
+    }
+    QClipboard* clipboard = QApplication::clipboard();
+    if (clipboard->ownsClipboard()) {
+        return;
+    }
+    m_hostingClipboard = false;
+    m_clipboardWatchTimer->stop();
+    quitIfIdle();
+}
+
 // SERVICE METHODS
 
 void FlameshotDaemon::attachPin(const QPixmap& pixmap, QRect geometry)
@@ -345,6 +388,7 @@ void FlameshotDaemon::attachScreenshotToClipboard(const QPixmap& pixmap)
     m_clipboardSignalBlocked = true;
     saveToClipboard(pixmap);
     clipboard->blockSignals(false);
+    startClipboardOwnershipWatch();
 }
 
 // D-BUS / KDSingleApplication METHODS
@@ -386,6 +430,7 @@ void FlameshotDaemon::attachTextToClipboard(const QString& text,
     m_clipboardSignalBlocked = true;
     clipboard->setText(text);
     clipboard->blockSignals(false);
+    startClipboardOwnershipWatch();
 }
 
 void FlameshotDaemon::initTrayIcon()
