@@ -13,10 +13,10 @@
 #include <stdexcept>
 
 // Width (= height) and zoom level of the widget before the user clicks
-#define WIDTH1 77
+#define WIDTH1 121
 #define ZOOM1 11
 // Width (= height) and zoom level of the widget after the user clicks
-#define WIDTH2 165
+#define WIDTH2 255
 #define ZOOM2 15
 
 // NOTE: WIDTH1(2) should be divisible by ZOOM1(2) for best precision.

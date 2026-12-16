@@ -6,6 +6,7 @@
 #include "QtColorWidgets/color_wheel.hpp"
 #include "utils/confighandler.h"
 
+#include <QFrame>
 #include <QWidget>
 
 class ColorPickerEditMode;
@@ -40,6 +41,7 @@ private:
     QPushButton* m_updatePresetButton;
 
     QLineEdit* m_colorInput;
+    QFrame* m_colorPreview;
     QLabel* m_addPresetLabel;
     QPushButton* m_addPresetButton;
 
