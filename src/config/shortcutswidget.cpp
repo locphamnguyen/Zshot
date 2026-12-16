@@ -194,6 +194,8 @@ void ShortcutsWidget::loadShortcuts()
     appendShortcut("TYPE_SYM_RESIZE_DOWN",
                    tr("Symmetrically decrease height by 2px"));
     appendShortcut("TYPE_SELECT_ALL", tr("Select entire screen"));
+    appendShortcut("TYPE_PASTE_IMAGE",
+                   tr("Paste image from clipboard onto the screenshot"));
     appendShortcut("TYPE_MOVE_LEFT", tr("Move selection left 1px"));
     appendShortcut("TYPE_MOVE_RIGHT", tr("Move selection right 1px"));
     appendShortcut("TYPE_MOVE_UP", tr("Move selection up 1px"));
