@@ -51,6 +51,6 @@ private:
     bool isMsScreenclipRegistered();
     bool registerMsScreenclip();
     bool unregisterMsScreenclip();
-    QCheckBox* m_registerMsScreenclip;
+    QCheckBox* m_registerMsScreenclip = nullptr;
 #endif
 };
