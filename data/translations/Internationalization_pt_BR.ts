@@ -375,7 +375,7 @@
         <translation>salvar</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/backgroundwindow.cpp" line="220"/>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="222"/>
         <source>%1 x %2 px - fit - %3%</source>
         <translation>%1 × %2 px · ajustado · %3%</translation>
     </message>
@@ -2827,37 +2827,37 @@ Você pode ter que invalidar o sinal &apos;#&apos;, por exemplo &apos;\#FFF&apos
         <translation type="vanished">Excluir ferramenta atual</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="209"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="220"/>
         <source>Quit capture</source>
         <translation>Sair da captura</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="225"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="236"/>
         <source>Screenshot history</source>
         <translation>Histórico de captura de tela</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="220"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="231"/>
         <source>Capture screen</source>
         <translation>Captura de tela</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="233"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="244"/>
         <source>Show color picker</source>
         <translation>Mostrar seletor de cores</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="245"/>
         <source>Right Click</source>
         <translation>Clique direito</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="235"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="246"/>
         <source>Change the tool&apos;s size</source>
         <translation>Alterar o tamanho da ferramenta</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="236"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="247"/>
         <source>Mouse Wheel</source>
         <translation>Roda do mouse</translation>
     </message>
@@ -3269,148 +3269,169 @@ Se usa X11, ative o método antigo do X11 nas configurações gerais</translatio
 <context>
     <name>ShortcutsWidget</name>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="31"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="38"/>
         <source>Hot Keys</source>
         <translation>Teclas de atalho</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="61"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="72"/>
         <source>Available shortcuts in the screen capture mode.</source>
         <translation>Atalhos disponíveis no modo de captura de tela.</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="72"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="83"/>
         <source>Description</source>
         <translation>Descrição</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="72"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="83"/>
         <source>Key</source>
         <translation>Tecla</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="175"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="186"/>
         <source>Left Double-click</source>
         <translation>Clique Duplo com o Botão Esquerdo</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="182"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="193"/>
         <source>Toggle side panel</source>
         <translation>Alternar painel lateral</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="183"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="194"/>
         <source>Grab a color from the screen</source>
         <translation>Escolha uma cor da tela</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="184"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="195"/>
         <source>Resize selection left 1px</source>
         <translation>Redimensionar seleção para a esquerda em 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="185"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="196"/>
         <source>Resize selection right 1px</source>
         <translation>Redimensionar seleção para a direita em 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="186"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="197"/>
         <source>Resize selection up 1px</source>
         <translation>Redimensionar a seleção para cima em 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="187"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="198"/>
         <source>Resize selection down 1px</source>
         <translation>Redimensionar seleção para baixo em 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="189"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="200"/>
         <source>Symmetrically decrease width by 2px</source>
         <translation>Diminuir simetricamente a largura em 2px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="191"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="202"/>
         <source>Symmetrically increase width by 2px</source>
         <translation>Aumentar simetricamente a largura em 2px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="193"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="204"/>
         <source>Symmetrically increase height by 2px</source>
         <translation>Aumentar simetricamente a altura em 2px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="195"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="206"/>
         <source>Symmetrically decrease height by 2px</source>
         <translation>Diminuir simetricamente a altura em 2px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="196"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="207"/>
         <source>Select entire screen</source>
         <translation>Selecionar a tela inteira</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="197"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="208"/>
         <source>Move selection left 1px</source>
         <translation>Mover seleção para a esquerda em 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="198"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="209"/>
         <source>Move selection right 1px</source>
         <translation>Mover seleção para a direita em 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="199"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="210"/>
         <source>Move selection up 1px</source>
         <translation>Mover seleção para cima em 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="200"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="211"/>
         <source>Move selection down 1px</source>
         <translation>Mover seleção para baixo 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="201"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="212"/>
         <source>Commit text in text area</source>
         <translation>Confirmar texto na área de texto</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="203"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="214"/>
         <source>Delete selected drawn object</source>
         <translation>Excluir o objeto desenhado selecionado</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="204"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="215"/>
         <source>Cancel current selection</source>
         <translation>Cancelar seleção atual</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="206"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="217"/>
         <source>Close Active Pinned Window</source>
         <translation>Fechar a janela fixada ativa</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="269"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="287"/>
+        <source>Windows opens its own screenshot tool when the &apos;Print Screen&apos; key is pressed. To use the &apos;Print Screen&apos; key with Zshot, turn off &quot;Use the Print screen key to open screen capture&quot; in Windows Settings &gt; Bluetooth &amp; devices &gt; Keyboard (on older Windows versions: Accessibility &gt; Keyboard).</source>
+        <translation>O Windows abre a própria ferramenta de captura quando a tecla &apos;Print Screen&apos; é pressionada. Para usar a tecla &apos;Print Screen&apos; com o Zshot, desative &quot;Usar a tecla Print Screen para abrir a captura de tela&quot; em Configurações do Windows &gt; Bluetooth e dispositivos &gt; Teclado (em versões mais antigas do Windows: Acessibilidade &gt; Teclado).</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="297"/>
+        <source>If the &apos;Print Screen&apos; key still opens the Windows tool after that, sign out of Windows and sign in again.</source>
+        <translation>Se depois disso a tecla &apos;Print Screen&apos; ainda abrir a ferramenta do Windows, saia do Windows e entre novamente.</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="299"/>
+        <source>Open Windows Settings now?</source>
+        <translation>Abrir as Configurações do Windows agora?</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="300"/>
+        <source>Open Windows Settings</source>
+        <translation>Abrir Configurações do Windows</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="304"/>
         <source>It seems, that Windows forces to open its screenshot tool when the &apos;Print Screen&apos; key is pressed. Would you like to disable this so that Zshot can use the &apos;Print Screen&apos; key?</source>
         <translation>Parece que o Windows abre a própria ferramenta de captura quando a tecla &apos;Print Screen&apos; é pressionada. Deseja desativar isso para que o Zshot possa usar a tecla &apos;Print Screen&apos;?</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="274"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="294"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="309"/>
         <source>Zshot must be restarted for changes to take effect.</source>
         <translation>É preciso reiniciar o Zshot para que as alterações tenham efeito.</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="318"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="362"/>
         <source>Register Zshot as MS-SCREENCLIP application (administrator privileges required)</source>
         <translation>Registrar o Zshot como aplicativo MS-SCREENCLIP (requer privilégios de administrador)</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="322"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="366"/>
         <source>After registering, you can select Zshot as the default screenshot application in Windows Settings.</source>
         <translation>Depois de registrar, você pode escolher o Zshot como aplicativo de captura de tela padrão nas Configurações do Windows.</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="335"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="345"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="379"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="389"/>
         <source>You may start Zshot as administrator ONCE and try again!</source>
         <translation>Inicie o Zshot como administrador UMA VEZ e tente novamente!</translation>
     </message>
@@ -3423,14 +3444,14 @@ Se usa X11, ative o método antigo do X11 nas configurações gerais</translatio
         <translation type="vanished">O Flameshot deve ser reiniciado para que as alterações entrem em vigor.</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="279"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="315"/>
         <source>No, don&apos;t ask again</source>
         <translation>Não perguntar de novo</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="287"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="334"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="344"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="331"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="378"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="388"/>
         <source>The registry could not be changed!</source>
         <translation>O registro não pôde ser alterado!</translation>
     </message>
@@ -3451,13 +3472,13 @@ Se usa X11, ative o método antigo do X11 nas configurações gerais</translatio
         <translation type="vanished">Excluir ferramenta atual</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="214"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="223"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="225"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
         <source>Capture screen</source>
         <translation>Tela de captura</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="216"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="227"/>
         <source>Screenshot history</source>
         <translation>Histórico de captura de tela</translation>
     </message>
@@ -3939,12 +3960,12 @@ Se usa X11, ative o método antigo do X11 nas configurações gerais</translatio
 <context>
     <name>UtilityPanel</name>
     <message>
-        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="197"/>
+        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="203"/>
         <source>Close</source>
         <translation>Fechar</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="207"/>
+        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="213"/>
         <source>&lt;Empty&gt;</source>
         <translation>&lt;Vazio&gt;</translation>
     </message>
@@ -3987,12 +4008,12 @@ Se usa X11, ative o método antigo do X11 nas configurações gerais</translatio
         <translation>Idioma do sistema (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="130"/>
+        <location filename="../../src/config/visualseditor.cpp" line="129"/>
         <source>Configuration</source>
         <translation>Configuração</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="131"/>
+        <location filename="../../src/config/visualseditor.cpp" line="130"/>
         <source>Zshot must be restarted to apply these changes!</source>
         <translation>É preciso reiniciar o Zshot para aplicar estas alterações!</translation>
     </message>

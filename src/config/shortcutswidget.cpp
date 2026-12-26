@@ -23,6 +23,13 @@
 #include <QVBoxLayout>
 #include <QVector>
 
+#if defined(Q_OS_WIN)
+#include "utils/winpackage.h"
+#include <QDesktopServices>
+#include <QSysInfo>
+#include <QUrl>
+#endif
+
 ShortcutsWidget::ShortcutsWidget(QWidget* parent)
   : QWidget(parent)
 {
@@ -49,7 +56,11 @@ ShortcutsWidget::ShortcutsWidget(QWidget* parent)
             &ShortcutsWidget::populateInfoTable);
 
 #if defined(Q_OS_WIN)
-    initMsScreenclipCheckbox();
+    // A packaged app cannot write HKLM, and its HKCU writes stay inside the
+    // package, so the MS-SCREENCLIP registration cannot work there.
+    if (!isRunningFromPackage()) {
+        initMsScreenclipCheckbox();
+    }
 #endif
 
     show();
@@ -263,17 +274,42 @@ void ShortcutsWidget::checkPrintScreenForcesSnipping()
 {
     if (!isPrintScreenKeyForSnippingDisabled() &&
         !ConfigHandler().ignorePrntScrForcesSnipping()) {
+        // In the MSIX package the registry write below would only change the
+        // package's private copy of HKCU (issue #28), so the user turns the
+        // option off in Windows Settings instead.
+        const bool packaged = isRunningFromPackage();
         QMessageBox msgBox;
         msgBox.setWindowTitle("Zshot");
         msgBox.setIcon(QMessageBox::Question);
-        msgBox.setText(tr("It seems, that Windows forces to open its screenshot"
-                          " tool when the 'Print Screen' key is pressed. Would "
-                          "you like to disable this so that Zshot can use "
-                          "the 'Print Screen' key?") +
-                       "\n\n" +
-                       tr("Zshot must be restarted for changes to take "
-                          "effect."));
-        QPushButton* yesBtn = msgBox.addButton(QMessageBox::Yes);
+        QPushButton* yesBtn = nullptr;
+        if (packaged) {
+            msgBox.setText(
+              tr("Windows opens its own screenshot tool when the "
+                 "'Print Screen' key is pressed. To use the 'Print Screen' "
+                 "key with Zshot, turn off \"Use the Print screen key to "
+                 "open screen capture\" in Windows Settings > Bluetooth & "
+                 "devices > Keyboard (on older Windows versions: "
+                 "Accessibility > Keyboard).") +
+              "\n\n" +
+              tr("Zshot must be restarted for changes to take "
+                 "effect.") +
+              " " +
+              tr("If the 'Print Screen' key still opens the Windows tool "
+                 "after that, sign out of Windows and sign in again.") +
+              "\n\n" + tr("Open Windows Settings now?"));
+            yesBtn = msgBox.addButton(tr("Open Windows Settings"),
+                                      QMessageBox::AcceptRole);
+        } else {
+            msgBox.setText(
+              tr("It seems, that Windows forces to open its screenshot"
+                 " tool when the 'Print Screen' key is pressed. Would "
+                 "you like to disable this so that Zshot can use "
+                 "the 'Print Screen' key?") +
+              "\n\n" +
+              tr("Zshot must be restarted for changes to take "
+                 "effect."));
+            yesBtn = msgBox.addButton(QMessageBox::Yes);
+        }
         QPushButton* noBtn = msgBox.addButton(QMessageBox::No);
         QPushButton* noDontAskAgainBtn =
           new QPushButton(tr("No, don't ask again"));
@@ -281,7 +317,15 @@ void ShortcutsWidget::checkPrintScreenForcesSnipping()
         msgBox.setDefaultButton(yesBtn);
         msgBox.exec();
 
-        if (msgBox.clickedButton() == yesBtn) {
+        if (msgBox.clickedButton() == yesBtn && packaged) {
+            // Windows 11 24H2 moved the option from Accessibility >
+            // Keyboard to Bluetooth & devices > Keyboard.
+            const bool newPage =
+              QSysInfo::kernelVersion().section('.', 2, 2).toInt() >= 26100;
+            QDesktopServices::openUrl(QUrl(
+              newPage ? QStringLiteral("ms-settings:devices-keyboard")
+                      : QStringLiteral("ms-settings:easeofaccess-keyboard")));
+        } else if (msgBox.clickedButton() == yesBtn) {
             if (!disablePrintScreenKeyForSnipping()) {
                 QMessageBox::warning(
                   this, "Zshot", tr("The registry could not be changed!"));

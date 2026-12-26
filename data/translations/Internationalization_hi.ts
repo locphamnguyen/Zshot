@@ -356,7 +356,7 @@
         <translation>सहेजें</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/backgroundwindow.cpp" line="220"/>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="222"/>
         <source>%1 x %2 px - fit - %3%</source>
         <translation>%1 × %2 px · फ़िट · %3%</translation>
     </message>
@@ -1813,37 +1813,37 @@ Click to select</source>
         <translation>डिफ़ॉल्ट रूप से Zshot को बैकग्राउंड में चलाता है और कॉन्फ़िगरेशन के लिए ट्रे आइकन जोड़ता है।</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="209"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="220"/>
         <source>Quit capture</source>
         <translation>कैप्चर बंद करें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="220"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="231"/>
         <source>Capture screen</source>
         <translation>स्क्रीन कैप्चर करें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="225"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="236"/>
         <source>Screenshot history</source>
         <translation>स्क्रीनशॉट इतिहास</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="233"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="244"/>
         <source>Show color picker</source>
         <translation>कलर पिकर दिखाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="245"/>
         <source>Right Click</source>
         <translation>राइट क्लिक</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="235"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="246"/>
         <source>Change the tool&apos;s size</source>
         <translation>टूल का आकार बदलें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="236"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="247"/>
         <source>Mouse Wheel</source>
         <translation>माउस व्हील</translation>
     </message>
@@ -2474,171 +2474,192 @@ X11 पर हों तो सामान्य सेटिंग्स म�
 <context>
     <name>ShortcutsWidget</name>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="31"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="38"/>
         <source>Hot Keys</source>
         <translation>हॉट कीज़</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="61"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="72"/>
         <source>Available shortcuts in the screen capture mode.</source>
         <translation>स्क्रीन कैप्चर मोड में उपलब्ध शॉर्टकट।</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="72"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="83"/>
         <source>Description</source>
         <translation>विवरण</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="72"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="83"/>
         <source>Key</source>
         <translation>कुंजी</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="175"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="186"/>
         <source>Left Double-click</source>
         <translation>लेफ़्ट डबल-क्लिक</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="182"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="193"/>
         <source>Toggle side panel</source>
         <translation>साइड पैनल दिखाएँ/छिपाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="183"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="194"/>
         <source>Grab a color from the screen</source>
         <translation>स्क्रीन से रंग उठाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="184"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="195"/>
         <source>Resize selection left 1px</source>
         <translation>चयन को बाईं ओर 1px बदलें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="185"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="196"/>
         <source>Resize selection right 1px</source>
         <translation>चयन को दाईं ओर 1px बदलें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="186"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="197"/>
         <source>Resize selection up 1px</source>
         <translation>चयन को ऊपर 1px बदलें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="187"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="198"/>
         <source>Resize selection down 1px</source>
         <translation>चयन को नीचे 1px बदलें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="189"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="200"/>
         <source>Symmetrically decrease width by 2px</source>
         <translation>चौड़ाई दोनों ओर से समान रूप से 2px घटाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="191"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="202"/>
         <source>Symmetrically increase width by 2px</source>
         <translation>चौड़ाई दोनों ओर से समान रूप से 2px बढ़ाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="193"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="204"/>
         <source>Symmetrically increase height by 2px</source>
         <translation>ऊँचाई दोनों ओर से समान रूप से 2px बढ़ाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="195"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="206"/>
         <source>Symmetrically decrease height by 2px</source>
         <translation>ऊँचाई दोनों ओर से समान रूप से 2px घटाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="196"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="207"/>
         <source>Select entire screen</source>
         <translation>पूरी स्क्रीन चुनें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="197"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="208"/>
         <source>Move selection left 1px</source>
         <translation>चयन को बाईं ओर 1px खिसकाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="198"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="209"/>
         <source>Move selection right 1px</source>
         <translation>चयन को दाईं ओर 1px खिसकाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="199"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="210"/>
         <source>Move selection up 1px</source>
         <translation>चयन को ऊपर 1px खिसकाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="200"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="211"/>
         <source>Move selection down 1px</source>
         <translation>चयन को नीचे 1px खिसकाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="201"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="212"/>
         <source>Commit text in text area</source>
         <translation>टेक्स्ट क्षेत्र का टेक्स्ट पक्का करें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="203"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="214"/>
         <source>Delete selected drawn object</source>
         <translation>चुनी गई ड्रॉइंग हटाएँ</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="204"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="215"/>
         <source>Cancel current selection</source>
         <translation>वर्तमान चयन रद्द करें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="206"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="217"/>
         <source>Close Active Pinned Window</source>
         <translation>सक्रिय पिन की गई विंडो बंद करें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="214"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="223"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="225"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
         <source>Capture screen</source>
         <translation>स्क्रीन कैप्चर करें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="216"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="227"/>
         <source>Screenshot history</source>
         <translation>स्क्रीनशॉट इतिहास</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="269"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="287"/>
+        <source>Windows opens its own screenshot tool when the &apos;Print Screen&apos; key is pressed. To use the &apos;Print Screen&apos; key with Zshot, turn off &quot;Use the Print screen key to open screen capture&quot; in Windows Settings &gt; Bluetooth &amp; devices &gt; Keyboard (on older Windows versions: Accessibility &gt; Keyboard).</source>
+        <translation>&apos;Print Screen&apos; कुंजी दबाने पर Windows अपना स्क्रीनशॉट टूल खोलता है। Zshot के साथ &apos;Print Screen&apos; कुंजी इस्तेमाल करने के लिए Windows सेटिंग्स &gt; Bluetooth &amp; devices &gt; Keyboard (पुराने Windows में: Accessibility &gt; Keyboard) में &quot;Use the Print screen key to open screen capture&quot; बंद करें।</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="297"/>
+        <source>If the &apos;Print Screen&apos; key still opens the Windows tool after that, sign out of Windows and sign in again.</source>
+        <translation>अगर इसके बाद भी &apos;Print Screen&apos; कुंजी Windows का टूल खोलती है, तो Windows से साइन आउट करके फिर से साइन इन करें।</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="299"/>
+        <source>Open Windows Settings now?</source>
+        <translation>क्या Windows सेटिंग्स अभी खोलें?</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="300"/>
+        <source>Open Windows Settings</source>
+        <translation>Windows सेटिंग्स खोलें</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="304"/>
         <source>It seems, that Windows forces to open its screenshot tool when the &apos;Print Screen&apos; key is pressed. Would you like to disable this so that Zshot can use the &apos;Print Screen&apos; key?</source>
         <translation>लगता है कि &apos;Print Screen&apos; कुंजी दबाने पर Windows अपना स्क्रीनशॉट टूल खोल देता है। क्या आप इसे बंद करना चाहेंगे ताकि Zshot &apos;Print Screen&apos; कुंजी इस्तेमाल कर सके?</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="274"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="294"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="309"/>
         <source>Zshot must be restarted for changes to take effect.</source>
         <translation>बदलाव लागू करने के लिए Zshot को फिर से शुरू करना होगा।</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="279"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="315"/>
         <source>No, don&apos;t ask again</source>
         <translation>नहीं, दोबारा न पूछें</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="287"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="334"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="344"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="331"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="378"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="388"/>
         <source>The registry could not be changed!</source>
         <translation>रजिस्ट्री नहीं बदली जा सकी!</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="318"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="362"/>
         <source>Register Zshot as MS-SCREENCLIP application (administrator privileges required)</source>
         <translation>Zshot को MS-SCREENCLIP ऐप्लिकेशन के रूप में रजिस्टर करें (एडमिनिस्ट्रेटर अधिकार ज़रूरी)</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="322"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="366"/>
         <source>After registering, you can select Zshot as the default screenshot application in Windows Settings.</source>
         <translation>रजिस्टर करने के बाद, आप Windows सेटिंग्स में Zshot को डिफ़ॉल्ट स्क्रीनशॉट ऐप्लिकेशन चुन सकते हैं।</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="335"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="345"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="379"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="389"/>
         <source>You may start Zshot as administrator ONCE and try again!</source>
         <translation>Zshot को एक बार एडमिनिस्ट्रेटर के रूप में चलाएँ और फिर से कोशिश करें!</translation>
     </message>
@@ -3077,12 +3098,12 @@ X11 पर हों तो सामान्य सेटिंग्स म�
 <context>
     <name>UtilityPanel</name>
     <message>
-        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="197"/>
+        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="203"/>
         <source>Close</source>
         <translation>बंद करें</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="207"/>
+        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="213"/>
         <source>&lt;Empty&gt;</source>
         <translation>&lt;खाली&gt;</translation>
     </message>
@@ -3125,12 +3146,12 @@ X11 पर हों तो सामान्य सेटिंग्स म�
         <translation>सिस्टम की भाषा (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="130"/>
+        <location filename="../../src/config/visualseditor.cpp" line="129"/>
         <source>Configuration</source>
         <translation>कॉन्फ़िगरेशन</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="131"/>
+        <location filename="../../src/config/visualseditor.cpp" line="130"/>
         <source>Zshot must be restarted to apply these changes!</source>
         <translation>ये बदलाव लागू करने के लिए Zshot को फिर से शुरू करना होगा!</translation>
     </message>

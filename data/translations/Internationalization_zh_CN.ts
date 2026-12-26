@@ -375,7 +375,7 @@
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/backgroundwindow.cpp" line="220"/>
+        <location filename="../../src/widgets/backgroundwindow.cpp" line="222"/>
         <source>%1 x %2 px - fit - %3%</source>
         <translation>%1 × %2 px · 适应 · %3%</translation>
     </message>
@@ -2832,37 +2832,37 @@ You may need to escape the &apos;#&apos; sign as in &apos;\#FFF&apos;</source>
         <translation type="vanished">删除当前工具</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="209"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="220"/>
         <source>Quit capture</source>
         <translation>退出捕获</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="225"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="236"/>
         <source>Screenshot history</source>
         <translation>屏幕截图历史</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="220"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="231"/>
         <source>Capture screen</source>
         <translation>捕获屏幕</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="233"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="244"/>
         <source>Show color picker</source>
         <translation>显示颜色选择器</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="245"/>
         <source>Right Click</source>
         <translation>右键单击</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="235"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="246"/>
         <source>Change the tool&apos;s size</source>
         <translation>更改工具大小</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="236"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="247"/>
         <source>Mouse Wheel</source>
         <translation>鼠标滚轮</translation>
     </message>
@@ -3274,148 +3274,169 @@ If on X11 enable Legacy X11 method in the General Settings</source>
 <context>
     <name>ShortcutsWidget</name>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="31"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="38"/>
         <source>Hot Keys</source>
         <translation>热键</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="61"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="72"/>
         <source>Available shortcuts in the screen capture mode.</source>
         <translation>屏幕捕捉模式中的可用快捷键。</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="72"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="83"/>
         <source>Description</source>
         <translation>描述</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="72"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="83"/>
         <source>Key</source>
         <translation>键</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="175"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="186"/>
         <source>Left Double-click</source>
         <translation>左键双击</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="182"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="193"/>
         <source>Toggle side panel</source>
         <translation>切换侧面板</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="183"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="194"/>
         <source>Grab a color from the screen</source>
         <translation>从屏幕上抓取颜色</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="184"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="195"/>
         <source>Resize selection left 1px</source>
         <translation>将选区大小向左调整 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="185"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="196"/>
         <source>Resize selection right 1px</source>
         <translation>将选区大小向右调整 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="186"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="197"/>
         <source>Resize selection up 1px</source>
         <translation>将选区大小向上调整 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="187"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="198"/>
         <source>Resize selection down 1px</source>
         <translation>将选区大小向下调整 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="189"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="200"/>
         <source>Symmetrically decrease width by 2px</source>
         <translation>对称地将宽度减少2px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="191"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="202"/>
         <source>Symmetrically increase width by 2px</source>
         <translation>对称地增加宽度 2 px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="193"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="204"/>
         <source>Symmetrically increase height by 2px</source>
         <translation>对称地增加高度 2 px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="195"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="206"/>
         <source>Symmetrically decrease height by 2px</source>
         <translation>对称地减少高度 2 px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="196"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="207"/>
         <source>Select entire screen</source>
         <translation>选择整个屏幕</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="197"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="208"/>
         <source>Move selection left 1px</source>
         <translation>将选区向左移动 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="198"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="209"/>
         <source>Move selection right 1px</source>
         <translation>将选区向右移动 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="199"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="210"/>
         <source>Move selection up 1px</source>
         <translation>将选区向上移动 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="200"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="211"/>
         <source>Move selection down 1px</source>
         <translation>将选区向下移动 1px</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="201"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="212"/>
         <source>Commit text in text area</source>
         <translation>在文本区域提交文本</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="203"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="214"/>
         <source>Delete selected drawn object</source>
         <translation>删除选定的绘制对象</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="204"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="215"/>
         <source>Cancel current selection</source>
         <translation>取消当前选择</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="206"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="217"/>
         <source>Close Active Pinned Window</source>
         <translation>关闭当前钉住的窗口</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="269"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="287"/>
+        <source>Windows opens its own screenshot tool when the &apos;Print Screen&apos; key is pressed. To use the &apos;Print Screen&apos; key with Zshot, turn off &quot;Use the Print screen key to open screen capture&quot; in Windows Settings &gt; Bluetooth &amp; devices &gt; Keyboard (on older Windows versions: Accessibility &gt; Keyboard).</source>
+        <translation>按下“Print Screen”键时，Windows 会打开自带的截图工具。要在 Zshot 中使用“Print Screen”键，请在 Windows 设置 &gt; 蓝牙和其他设备 &gt; 键盘（较旧的 Windows 版本：辅助功能 &gt; 键盘）中关闭“使用 Print Screen 键打开屏幕截图”。</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="297"/>
+        <source>If the &apos;Print Screen&apos; key still opens the Windows tool after that, sign out of Windows and sign in again.</source>
+        <translation>如果之后按“Print Screen”键仍会打开 Windows 的工具，请注销 Windows 后重新登录。</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="299"/>
+        <source>Open Windows Settings now?</source>
+        <translation>现在打开 Windows 设置？</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="300"/>
+        <source>Open Windows Settings</source>
+        <translation>打开 Windows 设置</translation>
+    </message>
+    <message>
+        <location filename="../../src/config/shortcutswidget.cpp" line="304"/>
         <source>It seems, that Windows forces to open its screenshot tool when the &apos;Print Screen&apos; key is pressed. Would you like to disable this so that Zshot can use the &apos;Print Screen&apos; key?</source>
         <translation>按下 &apos;Print Screen&apos; 键时，Windows 似乎会强制打开它自己的截图工具。是否禁用此行为，让 Zshot 使用 &apos;Print Screen&apos; 键？</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="274"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="294"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="309"/>
         <source>Zshot must be restarted for changes to take effect.</source>
         <translation>需要重启 Zshot 才能使更改生效。</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="318"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="362"/>
         <source>Register Zshot as MS-SCREENCLIP application (administrator privileges required)</source>
         <translation>将 Zshot 注册为 MS-SCREENCLIP 应用（需要管理员权限）</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="322"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="366"/>
         <source>After registering, you can select Zshot as the default screenshot application in Windows Settings.</source>
         <translation>注册后，可以在 Windows 设置中将 Zshot 选为默认截图应用。</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="335"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="345"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="379"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="389"/>
         <source>You may start Zshot as administrator ONCE and try again!</source>
         <translation>请以管理员身份运行 Zshot 一次，然后重试！</translation>
     </message>
@@ -3428,14 +3449,14 @@ If on X11 enable Legacy X11 method in the General Settings</source>
         <translation type="vanished">Flameshot必须重新启动以使修改生效。</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="279"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="315"/>
         <source>No, don&apos;t ask again</source>
         <translation>不再询问</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="287"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="334"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="344"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="331"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="378"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="388"/>
         <source>The registry could not be changed!</source>
         <translation>注册表修改失败！</translation>
     </message>
@@ -3456,13 +3477,13 @@ If on X11 enable Legacy X11 method in the General Settings</source>
         <translation type="vanished">删除当前工具</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="214"/>
-        <location filename="../../src/config/shortcutswidget.cpp" line="223"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="225"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="234"/>
         <source>Capture screen</source>
         <translation>捕获屏幕</translation>
     </message>
     <message>
-        <location filename="../../src/config/shortcutswidget.cpp" line="216"/>
+        <location filename="../../src/config/shortcutswidget.cpp" line="227"/>
         <source>Screenshot history</source>
         <translation>屏幕截图历史</translation>
     </message>
@@ -3944,12 +3965,12 @@ If on X11 enable Legacy X11 method in the General Settings</source>
 <context>
     <name>UtilityPanel</name>
     <message>
-        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="197"/>
+        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="203"/>
         <source>Close</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="207"/>
+        <location filename="../../src/widgets/panel/utilitypanel.cpp" line="213"/>
         <source>&lt;Empty&gt;</source>
         <translation>&lt;空&gt;</translation>
     </message>
@@ -3992,12 +4013,12 @@ If on X11 enable Legacy X11 method in the General Settings</source>
         <translation>系统语言 (%1)</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="130"/>
+        <location filename="../../src/config/visualseditor.cpp" line="129"/>
         <source>Configuration</source>
         <translation>设置</translation>
     </message>
     <message>
-        <location filename="../../src/config/visualseditor.cpp" line="131"/>
+        <location filename="../../src/config/visualseditor.cpp" line="130"/>
         <source>Zshot must be restarted to apply these changes!</source>
         <translation>需要重启 Zshot 才能应用这些更改！</translation>
     </message>
