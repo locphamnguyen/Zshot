@@ -463,7 +463,8 @@ void Flameshot::requestCapture(const CaptureRequest& request)
 
 void Flameshot::exportCapture(const QPixmap& rawCapture,
                               QRect& selection,
-                              const CaptureRequest& req)
+                              const CaptureRequest& req,
+                              const QPixmap& original)
 {
     using CR = CaptureRequest;
     int tasks = req.tasks(), mode = req.captureMode();
@@ -524,9 +525,9 @@ void Flameshot::exportCapture(const QPixmap& rawCapture,
 
     if (tasks & CR::SAVE) {
         if (req.path().isEmpty()) {
-            saveToFilesystemGUI(capture);
+            saveToFilesystemGUI(capture, original);
         } else {
-            saveToFilesystem(capture, path);
+            saveToFilesystem(capture, path, "", original);
         }
     }
 
