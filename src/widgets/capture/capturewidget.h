@@ -88,6 +88,7 @@ private slots:
     void onMoveCaptureToolUp(int captureToolIndex);
     void onMoveCaptureToolDown(int captureToolIndex);
     void selectAll();
+    void pasteImage();
     void xywhTick();
     void onDisplayGridChanged(bool display);
     void onGridSizeChanged(int size);
