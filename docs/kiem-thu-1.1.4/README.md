@@ -29,7 +29,7 @@ nên bản 1.1.4 đọc và ghi `zshot.ini` riêng. Đã kiểm lại: tệp `%A
 | 4e | Copy vào clipboard: `screen --region 320x200+0+0 -c`, `full -c -p` | **Đạt**: clipboard nhận ảnh 320x200 và 1920x1080, `full -c -p` lưu cả tệp; xem ghi chú 2 |
 | 4f | Chụp vùng tương tác `gui` | **Đạt (máy ảo, 26/12)**: `gui -p`, kéo vùng, Enter ⇒ PNG 700x450; lớp chụp qua `Win+Shift+X`: nút Copy và Save đều đúng |
 | 4g | Chụp **cửa sổ** | **Không có tính năng này**: Zshot/Flameshot không có lệnh hay chế độ chụp một cửa sổ (chỉ có `gui`, `screen`, `full`, `launcher`) |
-| 4h | Phím tắt toàn cục | **`Win+Shift+X` Đạt; PrtSc LỖI (máy ảo, 26/12)**: trong gói MSIX, PrtSc vẫn mở Snipping Tool dù đã bấm Yes ở câu hỏi tắt; [issue #28](https://github.com/locphamnguyen/Zshot/issues/28) |
+| 4h | Phím tắt toàn cục | **`Win+Shift+X` Đạt. PrtSc: lỗi ở gói 1.1.4 gốc, đã sửa (máy ảo, 26/12)**: [issue #28](https://github.com/locphamnguyen/Zshot/issues/28), xem V11 và V14 |
 | 5 | WACK (`appcert.exe` 10.0.26100.7705) | **Đã chạy trong máy ảo (26/12)**: xem mục WACK bên dưới |
 | 6 | Cài/gỡ gói MSIX thật | **Đạt (máy ảo, 26/12)**: ký thử, cài, chạy từ Start và bí danh `zshot`, gỡ sạch |
 
@@ -99,13 +99,14 @@ Phần trên chưa thử được trên máy thật, nên tôi làm trong một 
 | V8 | Chụp tương tác bằng phím tắt `Win+Shift+X` | **Đạt**: lớp chụp hiện bảng trợ giúp tiếng Anh; kéo vùng thì thanh công cụ hiện ra | [vm-06](vm-06-win-shift-x.jpg), [vm-07](vm-07-chon-vung.jpg) |
 | V9 | Lưu từ lớp chụp | **Đạt**: nút Copy ⇒ clipboard 800x500; nút Save ⇒ hộp «Save screenshot» mở ở Pictures ⇒ `2026-12-26_13-49.png` 800x500 | [vm-08](vm-08-hop-luu.jpg) |
 | V10 | `zshot gui -p <tệp>` | **Đạt**: kéo vùng, Enter ⇒ PNG 700x450, tiến trình tự thoát | [vm-09](vm-09-gui-p.jpg) |
-| V11 | Phím **PrtSc** | **LỖI**: lần đầu mở Configuration, Zshot hỏi có tắt PrtSc của Windows không; bấm Yes, Zshot không báo lỗi. Khởi động lại Zshot, bấm PrtSc thì **Snipping Tool của Windows** vẫn mở. Nguyên nhân: gói MSIX ảo hoá lệnh ghi vào HKCU, nên giá trị `PrintScreenKeyForSnippingEnabled` thật không đổi. [Issue #28](https://github.com/locphamnguyen/Zshot/issues/28) | [vm-03](vm-03-hoi-prtsc.jpg), [vm-05](vm-05-prtsc-mo-snipping-tool.jpg) |
+| V11 | Phím **PrtSc** (gói 1.1.4 gốc) | **LỖI, đã sửa ở V14**: lần đầu mở Configuration, Zshot hỏi có tắt PrtSc của Windows không. Bấm Yes thì không báo lỗi, nhưng khởi động lại Zshot và bấm PrtSc vẫn mở **Snipping Tool**. Nguyên nhân: gói MSIX ảo hoá lệnh ghi HKCU, nên `PrintScreenKeyForSnippingEnabled` thật không đổi. [Issue #28](https://github.com/locphamnguyen/Zshot/issues/28) | [vm-03](vm-03-hoi-prtsc.jpg), [vm-05](vm-05-prtsc-mo-snipping-tool.jpg) |
 | V12 | Nơi lưu cấu hình | **Đạt** (đúng kiểu MSIX): `zshot.ini` nằm ở `%LOCALAPPDATA%\Packages\Zprofile.ZshotScreenCapture_v5h70wkd8ymxr\LocalCache\Roaming\zshot\`; thư mục `%APPDATA%\zshot` thật không có | |
 | V13 | Gỡ gói (`Remove-AppxPackage`) | **Đạt, gỡ sạch**: không còn gói (kể cả `-AllUsers`), mục Start, bí danh `zshot.exe`, thư mục `Packages\<PFN>` hay thư mục trong `WindowsApps`; không còn tiến trình zshot. Ảnh đã chụp trong Pictures vẫn giữ (đúng ý: dữ liệu của người dùng) | |
+| V14 | **Sửa PrtSc** (gói dựng lại từ nhánh PR #27, cùng phiên bản 1.1.4) | **Đạt**. Khi chạy trong gói, Zshot không ghi registry nữa. Câu hỏi đổi thành hướng dẫn tắt «Use the Print screen key to open screen capture», kèm nút **Open Windows Settings**; nút này mở đúng trang Bluetooth & devices › Keyboard (`ms-settings:devices-keyboard`; Windows cũ hơn build 26100 thì mở Accessibility › Keyboard). Gạt tắt ở đó thì giá trị thật thành 0. Khởi động lại Zshot, bấm PrtSc ⇒ lớp chụp của Zshot hiện ra. Trong gói, trang Shortcuts không còn ô MS-SCREENCLIP (ô đó ghi HKLM, không chạy được trong gói) | [vm-12](vm-12-sua-prtsc-truoc.jpg) trước khi tắt, [vm-13](vm-13-sua-prtsc-hoi.jpg), [vm-14](vm-14-sua-prtsc-settings.jpg), [vm-15](vm-15-sua-prtsc-zshot.jpg) |
 
 **Chưa thử trong máy ảo:**
 - Bật/tắt startupTask `ZshotStartup` qua Settings › Apps › Startup.
-- Ô «Register Zshot as MS-SCREENCLIP application». Ô này đòi quyền quản trị và nhiều khả năng cũng bị ảo hoá registry (xem issue #28).
+- Ô «Register Zshot as MS-SCREENCLIP application»: từ bản sửa, ô này ẩn khi chạy trong gói.
 - Máy nhiều màn hình.
 
 ### WACK (Windows App Certification Kit)
@@ -124,6 +125,6 @@ Lần chạy đầu, máy ảo chưa có siêu dữ liệu nền tảng (`UnionM
 
 ## Còn lại trước khi nộp
 
-- Lỗi PrtSc trong gói MSIX: [issue #28](https://github.com/locphamnguyen/Zshot/issues/28). Không chặn nộp vì `Win+Shift+X` vẫn chạy, nhưng người dùng bản Store sẽ thấy PrtSc mở Snipping Tool. Nên sửa, hoặc ghi rõ phím mặc định trong mô tả Store.
+- Lỗi PrtSc trong gói MSIX ([issue #28](https://github.com/locphamnguyen/Zshot/issues/28)): đã sửa trên nhánh của PR #27 và kiểm trong máy ảo (V14). Cần dựng lại `.msixupload` 1.1.4 từ nhánh này trước khi nộp; gói đã gắn ở bản phát hành v1.1.4 vẫn là bản lỗi. Người dùng Store 1.1.3 từng bấm Yes ở bản cũ: giá trị 0 nằm trong bản sao registry riêng của gói, nên Zshot tưởng đã tắt và không hỏi lại. Họ vẫn tự tắt được trong Settings
 - Có thể thêm PerMonitorV2 vào manifest của `zshot.exe` để hết cảnh báo DPI của WACK (không bắt buộc).
 - Chưa thử: startupTask, ô MS-SCREENCLIP, máy nhiều màn hình.
